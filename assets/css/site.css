@@ -131,3 +131,16 @@ section { padding: 72px 0; }
 .foot a:hover { text-decoration: underline; color: #fff; }
 .foot .brand { color: #ECEBF8; font-size: 1.15rem; }
 .foot .brand img { width: 32px; height: 32px; }
+
+/* حزم الأسئلة */
+#store-list { align-items: start; }
+.pkg { display: flex; flex-direction: column; gap: 4px; }
+.pkg .meta { line-height: 1.6; }
+.pkg-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.pkg-top h3 { margin: 0; }
+.pkg .meta { margin: 0; }
+.pkg .ver { margin-top: auto; padding-top: 8px; }
+.chip { flex: none; font-size: .9rem; font-weight: 700; padding: 2px 12px; border-radius: 999px; }
+.chip.free { background: var(--success-container); color: var(--success); }
+.chip.soon { background: var(--accent-container); color: var(--on-accent-container); }
+.units { margin: 4px 0 0; padding-inline-start: 1.1em; font-size: .95rem; color: var(--muted); }
