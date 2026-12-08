@@ -1,14 +1,14 @@
 {
   "teacher": {
-    "versionCode": 3,
-    "versionName": "0.3.0",
-    "url": "https://github.com/salbalkhi/himma/releases/download/teacher-v0.3.0/himma-teacher-0.3.0.apk",
-    "sha256": "13d44e699de6ae8b021faafc0fe930562b0a0877b7eed6d7b8bae70868d1b092",
+    "versionCode": 4,
+    "versionName": "0.3.1",
+    "url": "https://github.com/salbalkhi/himma/releases/download/teacher-v0.3.1/himma-teacher-0.3.1.apk",
+    "sha256": "21cd4c92f444711c22dc2e1875ce4456f9af06bf3af922c0f385e126bf1868e6",
     "size": 12387186,
     "notes": [
-      "«المتجر»: حزم الأسئلة المنشورة مجاناً، تُنزَّل وتُستورد بضغطة بعد التحقق من بصمتها.",
-      "سهم تحديث حين يصدر إصدار أحدث من حزمة مستوردة، ويبقى سجل الصيغ المرسلة للطلبة.",
-      "استيراد ملف حزمة من المتجر يدوياً أيضاً، للعمل دون إنترنت."
+      "الحزم من «المتجر» فقط: أُلغي زر استيراد حزمة من ملف.",
+      "قسم «الحزم المثبتة» بدل «حزمي».",
+      "إصلاح توقف التطبيق على أندرويد 8 عند فتح الخادم والتحديثات."
     ]
   },
   "student": {
