@@ -55,6 +55,33 @@
       "size": 89530,
       "sha256": "6a821b91e23573901b0927e48bfd8d9453c2817a17e296f50b9aea71516ef6eb",
       "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_French-v1/G12S_French-v1.himma"
+    },
+    {
+      "id": "G9_Algebra",
+      "status": "available",
+      "price": "free",
+      "title": "الرياضيات – الجبر – التاسع الأساسي",
+      "grade": "G9",
+      "family": "math",
+      "subject": "الرياضيات – الجبر",
+      "units": [
+        "الأعداد والكسور",
+        "قوى الأعداد العادية - الحساب بالرموز",
+        "معادلات ومتراجحات",
+        "جمل المعادلات"
+      ],
+      "pages": [
+        6,
+        76
+      ],
+      "mcq": 170,
+      "essay": 8,
+      "version": 1,
+      "content_id": "abed3a067ba1f3ea26b3eab8449f673583a0abdf218dfe029dc0a0a3bb8ef9ac",
+      "date": "2026-12-08",
+      "size": 256192,
+      "sha256": "31a8ece506a5cdaa6aef76bf8d34694ef6bc6d39144828e03ec329bf08e9cd51",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Algebra-v1/G9_Algebra-v1.himma"
     }
   ]
 }
