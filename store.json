@@ -28,6 +28,33 @@
       "size": 81764,
       "sha256": "f028f4773056f403ffb123d38d5e554f47f573853e53d25518b3d8e93937d652",
       "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_English-v1/G12S_English-v1.himma"
+    },
+    {
+      "id": "G12S_French",
+      "status": "available",
+      "price": "free",
+      "title": "اللغة الفرنسية – البكالوريا العلمي",
+      "grade": "G12S",
+      "family": "language",
+      "subject": "اللغة الفرنسية",
+      "units": [
+        "Unité 1 : On fête ensemble…",
+        "Unité 2 : Chacun pour tous",
+        "Unité 3 : Le salon, un espace culturel",
+        "Unité 4 : La femme dans la littérature"
+      ],
+      "pages": [
+        6,
+        76
+      ],
+      "mcq": 160,
+      "essay": 8,
+      "version": 1,
+      "content_id": "a1f1e33fc63a13f305d0a42fbd0ea9c157039fa0387a436e3b4b420fa79da996",
+      "date": "2026-12-08",
+      "size": 89530,
+      "sha256": "6a821b91e23573901b0927e48bfd8d9453c2817a17e296f50b9aea71516ef6eb",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_French-v1/G12S_French-v1.himma"
     }
   ]
 }
