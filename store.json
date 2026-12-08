@@ -82,6 +82,33 @@
       "size": 256192,
       "sha256": "31a8ece506a5cdaa6aef76bf8d34694ef6bc6d39144828e03ec329bf08e9cd51",
       "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Algebra-v1/G9_Algebra-v1.himma"
+    },
+    {
+      "id": "G9_Geometry",
+      "status": "available",
+      "price": "free",
+      "title": "الرياضيات – الهندسة – التاسع الأساسي",
+      "grade": "G9",
+      "family": "math",
+      "subject": "الرياضيات – الهندسة",
+      "units": [
+        "النسب المثلثية لزاوية حادة",
+        "مبرهنة النسب الثلاث",
+        "الزوايا والمضلعات في الدائرة، المضلعات المنتظمة",
+        "مجسمات ومقاطع"
+      ],
+      "pages": [
+        4,
+        84
+      ],
+      "mcq": 228,
+      "essay": 12,
+      "version": 1,
+      "content_id": "c80793bb5bab8d83831a05413ba9588afd1450828b1979594f61194b09bc82da",
+      "date": "2026-12-08",
+      "size": 8887331,
+      "sha256": "3b6dda8b2887769755ec6e8dac0b7c453e914cd2f77ed988ecb337dbfe8d9e9b",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Geometry-v1/G9_Geometry-v1.himma"
     }
   ]
 }
