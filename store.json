@@ -109,6 +109,31 @@
       "size": 8887331,
       "sha256": "3b6dda8b2887769755ec6e8dac0b7c453e914cd2f77ed988ecb337dbfe8d9e9b",
       "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Geometry-v1/G9_Geometry-v1.himma"
+    },
+    {
+      "id": "G12S_Physics",
+      "status": "available",
+      "price": "free",
+      "title": "الفيزياء – البكالوريا العلمي",
+      "grade": "G12S",
+      "family": "physics",
+      "subject": "الفيزياء",
+      "units": [
+        "الحركة والتحريك",
+        "الكهرباء والمغناطيسية"
+      ],
+      "pages": [
+        3,
+        131
+      ],
+      "mcq": 170,
+      "essay": 9,
+      "version": 1,
+      "content_id": "440055eaa889b1c0d1d2b0d1ff3492b04a140631000e2cb6e330b1b15924ccb9",
+      "date": "2026-12-08",
+      "size": 83862,
+      "sha256": "bcd04f9a19525424ab6108e3362ad1e9329424a22599e3938579b5adab61212c",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Physics-v1/G12S_Physics-v1.himma"
     }
   ]
 }
