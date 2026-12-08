@@ -1,0 +1,33 @@
+{
+  "format": "himma-store",
+  "format_version": 1,
+  "packages": [
+    {
+      "id": "G12S_English",
+      "status": "available",
+      "price": "free",
+      "title": "اللغة الإنكليزية – البكالوريا العلمي",
+      "grade": "G12S",
+      "subject": "اللغة الإنكليزية",
+      "units": [
+        "Unit 1: Life Choices",
+        "Unit 2: Success",
+        "Unit 3: Medicine",
+        "Unit 4: Engineering",
+        "Unit 5: Civil Rights"
+      ],
+      "pages": [
+        8,
+        58
+      ],
+      "mcq": 200,
+      "essay": 5,
+      "version": 1,
+      "content_id": "670b825c34fec2a0773153792d1b581a2f552c00e8f44c5d67323e990c88c49f",
+      "date": "2026-12-08",
+      "size": 81764,
+      "sha256": "f028f4773056f403ffb123d38d5e554f47f573853e53d25518b3d8e93937d652",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_English-v1/G12S_English-v1.himma"
+    }
+  ]
+}
