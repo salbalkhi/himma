@@ -202,7 +202,12 @@
         <h2>حزم الأسئلة</h2>
         <p class="muted">حزم أسئلة جاهزة من الكتب المقررة، تُنزَّل من داخل تطبيق المدرس في تبويب «المتجر»، وكلها مجانية الآن.</p>
       </div>
-      <p class="note" id="store-empty">لا حزم منشورة بعد. تظهر هنا عند نشرها، وتصل إلى تطبيق المدرس مباشرة.</p>
+      <p class="meta" id="store-loading" role="status">جارٍ تحميل قائمة الحزم…</p>
+      <p class="note" id="store-empty" hidden>لا حزم منشورة بعد. تظهر هنا عند نشرها، وتصل إلى تطبيق المدرس مباشرة.</p>
+      <div class="store-error" id="store-error" role="alert" hidden>
+        <p>تعذّر تحميل قائمة الحزم. تحقّق من اتصالك بالإنترنت، ثم أعد المحاولة.</p>
+        <button class="btn btn-ghost" id="store-retry" type="button">أعد المحاولة</button>
+      </div>
       <div class="grid" id="store-list" hidden></div>
     </div>
   </section>

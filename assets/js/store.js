@@ -3,6 +3,8 @@
   "use strict";
   var list = document.getElementById("store-list");
   var empty = document.getElementById("store-empty");
+  var loading = document.getElementById("store-loading");
+  var error = document.getElementById("store-error");
   if (!list) return;
 
   function text(s) { return typeof s === "string" ? s : ""; }
@@ -27,6 +29,22 @@
     return lines;
   }
 
+  // "2026-12-08" -> "8/12" (the design rules' date format); the year is added only when it is not this year.
+  function day(s) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(text(s));
+    if (!m) return "";
+    var d = +m[3] + "/" + +m[2];
+    return +m[1] === new Date().getFullYear() ? d : d + "/" + m[1];
+  }
+
+  // One of the four states: loading, empty, error, or the list.
+  function show(state) {
+    loading.hidden = state !== "loading";
+    empty.hidden = state !== "empty";
+    error.hidden = state !== "error";
+    list.hidden = state !== "list";
+  }
+
   function card(p) {
     var soon = p.status === "soon";
     var c = el("article", "card pkg");
@@ -46,23 +64,33 @@
     }
     if (int(p.version) !== null) {
       var v = el("p", "meta ver", "الإصدار " + p.version);
-      if (text(p.date)) { v.appendChild(document.createTextNode(" · ")); v.appendChild(el("bdi", null, p.date)); }
+      if (day(p.date)) { v.appendChild(document.createTextNode(" · ")); v.appendChild(el("bdi", null, day(p.date))); }
       c.appendChild(v);
     }
     return c;
   }
 
-  fetch("store.json", { cache: "no-cache" })
-    .then(function (r) { return r.ok ? r.json() : null; })
-    .then(function (store) {
-      if (!store || store.format !== "himma-store" || !store.packages) return;
-      var shown = 0;
-      store.packages.forEach(function (p) {
-        if (!p || (p.status !== "available" && p.status !== "soon") || !text(p.title)) return;
-        list.appendChild(card(p));
-        shown++;
-      });
-      if (shown) { list.hidden = false; empty.hidden = true; }
-    })
-    .catch(function () {});
+  function load() {
+    show("loading");
+    while (list.firstChild) list.removeChild(list.firstChild);
+    fetch("store.json", { cache: "no-cache" })
+      .then(function (r) {
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        return r.json();
+      })
+      .then(function (store) {
+        if (!store || store.format !== "himma-store" || !store.packages) throw new Error("bad store.json");
+        var shown = 0;
+        store.packages.forEach(function (p) {
+          if (!p || (p.status !== "available" && p.status !== "soon") || !text(p.title)) return;
+          list.appendChild(card(p));
+          shown++;
+        });
+        show(shown ? "list" : "empty");
+      })
+      .catch(function () { show("error"); });
+  }
+
+  document.getElementById("store-retry").addEventListener("click", load);
+  load();
 })();
