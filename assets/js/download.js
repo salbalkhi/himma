@@ -13,7 +13,8 @@
     card.querySelector('[data-field="version"]').textContent =
       "النسخة " + release.versionName + " · " + size(release.size);
     var link = card.querySelector('[data-field="link"]');
-    link.href = release.url;
+    // The site mirror (dl/) holds the same file; it reaches networks that block GitHub's downloads.
+    link.href = "dl/" + release.url.slice(DOWNLOADS.length).split("/").pop();
     link.setAttribute("download", "");
     var notes = card.querySelector('[data-field="notes"]');
     (release.notes || []).forEach(function (line) {
