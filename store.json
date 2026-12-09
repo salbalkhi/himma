@@ -134,6 +134,71 @@
       "size": 83862,
       "sha256": "bcd04f9a19525424ab6108e3362ad1e9329424a22599e3938579b5adab61212c",
       "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Physics-v1/G12S_Physics-v1.himma"
+    },
+    {
+      "id": "G9_Islamic",
+      "status": "available",
+      "price": "free",
+      "title": "التربية الإسلامية – التاسع الأساسي",
+      "grade": "G9",
+      "family": "religion",
+      "subject": "التربية الإسلامية",
+      "units": [
+        "القرآن الكريم (تلاوة)",
+        "القرآن الكريم (استحفاظ)",
+        "الحديث النبوي الشريف",
+        "العقيدة الإسلامية",
+        "العبادات",
+        "الأخلاق والتهذيب",
+        "السيرة النبوية والأعلام"
+      ],
+      "pages": [
+        8,
+        127
+      ],
+      "mcq": 140,
+      "essay": 7,
+      "version": 1,
+      "content_id": "9749d1e6e3a96f49934c980e50b4bc1a97f2612c3013b85c167d1ee442004f9d",
+      "date": "2026-12-09",
+      "size": 100987,
+      "sha256": "bd724467a5b58b3d507b7bae699c6b36879c1e3951b3471722bb5b06802450d9",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Islamic-v1/G9_Islamic-v1.himma"
     }
-  ]
+  ],
+  "families": [
+    {
+      "id": "math",
+      "label": "رياضيات"
+    },
+    {
+      "id": "physics",
+      "label": "فيزياء"
+    },
+    {
+      "id": "chemistry",
+      "label": "كيمياء"
+    },
+    {
+      "id": "biology",
+      "label": "علوم وأحياء"
+    },
+    {
+      "id": "language",
+      "label": "لغات"
+    },
+    {
+      "id": "social",
+      "label": "اجتماعيات"
+    },
+    {
+      "id": "religion",
+      "label": "تربية دينية"
+    },
+    {
+      "id": "other",
+      "label": "أخرى"
+    }
+  ],
+  "gemini_model": "gemini-3.5-flash"
 }
