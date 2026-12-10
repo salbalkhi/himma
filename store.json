@@ -8,6 +8,7 @@
       "price": "free",
       "title": "اللغة الإنكليزية – البكالوريا العلمي",
       "grade": "G12S",
+      "family": "language",
       "subject": "اللغة الإنكليزية",
       "units": [
         "Unit 1: Life Choices",
@@ -22,12 +23,12 @@
       ],
       "mcq": 200,
       "essay": 5,
-      "version": 1,
-      "content_id": "670b825c34fec2a0773153792d1b581a2f552c00e8f44c5d67323e990c88c49f",
-      "date": "2026-12-08",
-      "size": 81764,
-      "sha256": "f028f4773056f403ffb123d38d5e554f47f573853e53d25518b3d8e93937d652",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_English-v1/G12S_English-v1.himma"
+      "version": 2,
+      "content_id": "9dd85668ae82ffa8999ebde079361e40ae493efba030f5ea8fed1b373f6232bc",
+      "date": "2026-12-10",
+      "size": 81265,
+      "sha256": "563fa3f0e54a4f2e19d80f6dc2a3f1f3d9665ce9aa026a12ea09ba9c9f1a704e",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_English-v2/G12S_English-v2.himma"
     },
     {
       "id": "G12S_French",
