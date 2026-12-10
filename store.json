@@ -193,6 +193,34 @@
       "size": 116860,
       "sha256": "18dc4df898bb917f9698de561f830c3960fb7fdd383e9bb4a29e9a0ee729d291",
       "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Islamic-v1/G12S_Islamic-v1.himma"
+    },
+    {
+      "id": "G12S_Math1",
+      "status": "available",
+      "price": "free",
+      "title": "الرياضيات – الجزء الأول – البكالوريا العلمي",
+      "grade": "G12S",
+      "family": "math",
+      "subject": "الرياضيات – الجزء الأول",
+      "units": [
+        "تذكرة بالمتتاليات، والإثبات بالتدريج",
+        "التوابع: النهايات والاستمرار",
+        "التوابع: الاشتقاق",
+        "نهاية متتالية",
+        "التابع اللوغاريتمي"
+      ],
+      "pages": [
+        12,
+        146
+      ],
+      "mcq": 210,
+      "essay": 6,
+      "version": 1,
+      "content_id": "75616bdced051d3194f49a22462e1a70347dd26cf6ac30d9e5b22225761c32c4",
+      "date": "2026-12-10",
+      "size": 86381,
+      "sha256": "cecc84ba798d306e071428645c17b24b3a05e88c5a8dfa3b4e3a7d21d1c2b4ca",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Math1-v1/G12S_Math1-v1.himma"
     }
   ],
   "families": [
