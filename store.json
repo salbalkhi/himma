@@ -23,12 +23,12 @@
       ],
       "mcq": 200,
       "essay": 5,
-      "version": 2,
-      "content_id": "9dd85668ae82ffa8999ebde079361e40ae493efba030f5ea8fed1b373f6232bc",
+      "version": 3,
+      "content_id": "0e75befc1a5f009f7765a4fa24ff3dca0ed50d9869b2a7c2cf4760024e9ab443",
       "date": "2026-12-10",
-      "size": 81265,
-      "sha256": "563fa3f0e54a4f2e19d80f6dc2a3f1f3d9665ce9aa026a12ea09ba9c9f1a704e",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_English-v2/G12S_English-v2.himma"
+      "size": 88019,
+      "sha256": "2017f6ae54da4b5be0d0e74b0217dd191fbf7ce92883defd2400ec516f1e8fee",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_English-v3/G12S_English-v3.himma"
     },
     {
       "id": "G12S_French",
