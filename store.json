@@ -50,12 +50,12 @@
       ],
       "mcq": 160,
       "essay": 8,
-      "version": 1,
-      "content_id": "a1f1e33fc63a13f305d0a42fbd0ea9c157039fa0387a436e3b4b420fa79da996",
-      "date": "2026-12-08",
-      "size": 89530,
-      "sha256": "6a821b91e23573901b0927e48bfd8d9453c2817a17e296f50b9aea71516ef6eb",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_French-v1/G12S_French-v1.himma"
+      "version": 2,
+      "content_id": "7f7f704ae790e015b01f51863397147a8f3900ba2326535648f5c80b58e4e077",
+      "date": "2026-12-10",
+      "size": 89045,
+      "sha256": "c1a7a0bbf438fd0abeacf05b424e67124cd746c936ec7b4f9a72dbb80d2b7f5e",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_French-v2/G12S_French-v2.himma"
     },
     {
       "id": "G9_Algebra",
