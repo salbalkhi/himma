@@ -1,25 +1,24 @@
 {
   "teacher": {
-    "versionCode": 25,
-    "versionName": "0.8.2",
-    "url": "https://github.com/salbalkhi/himma/releases/download/teacher-v0.8.2/himma-teacher-0.8.2.apk",
-    "sha256": "e951556869f4adf4615e96866d334f132053c06161dbe4e89f37aa8bd3c51b07",
-    "size": 12946994,
+    "versionCode": 26,
+    "versionName": "0.8.3",
+    "url": "https://github.com/salbalkhi/himma/releases/download/teacher-v0.8.3/himma-teacher-0.8.3.apk",
+    "sha256": "a81aba7d5b965892dd4d0612eb9e4da33e9c8e9d896bbb6bac584f023c9870ce",
+    "size": 12947982,
     "notes": [
-      "يرسل إلى الطالب علامته من مجموع علامات الامتحان مع النسبة المئوية، ويحمل تطبيق الطالب 0.13.2 لتُحدَّث أجهزة الطلبة منه ذاتياً."
+      "بعد التحديث يعود خادم الامتحانات وشبكة الامتحان للعمل وحدهما إن كانا يعملان قبله، ويظهر إشعار «تم التحديث». ويحمل تطبيق الطالب 0.13.3 لتُحدَّث أجهزة الطلبة منه ذاتياً."
     ],
     "min_client_api": 1,
     "min_versionCode": 0
   },
   "student": {
-    "versionCode": 24,
-    "versionName": "0.13.2",
-    "url": "https://github.com/salbalkhi/himma/releases/download/student-v0.13.2/himma-student-0.13.2.apk",
-    "sha256": "a4178b78d773bf7c2cd2bda8329a9bdffc242244dbd36df49ba752a729c0d708",
-    "size": 2166552,
+    "versionCode": 25,
+    "versionName": "0.13.3",
+    "url": "https://github.com/salbalkhi/himma/releases/download/student-v0.13.3/himma-student-0.13.3.apk",
+    "sha256": "934d8615a12d852bebbcd10f6458b97be904a5230abce85060f524efd38edd98",
+    "size": 2167297,
     "notes": [
-      "النتيجة أوضح: ترى علامتك من مجموع علامات الامتحان (مثل 28 من 50) ونسبتك المئوية (56%)، في شاشة النتيجة وبعد التسليم وفي بطاقة الامتحان.",
-      "إصلاح: عناصر الشريط العلوي في الامتحان (البطارية والساعة والوقت المتبقي) لم تعد متلاصقة على الأجهزة القديمة."
+      "بعد التحديث يفتح التطبيق نفسه وحده (أندرويد 9 وما قبله)، أو يظهر إشعار يفتحه بلمسة (أندرويد 10 وما بعده)."
     ]
   }
 }
