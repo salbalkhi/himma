@@ -243,14 +243,14 @@
         1,
         235
       ],
-      "mcq": 340,
-      "essay": 68,
-      "version": 1,
-      "content_id": "a1da29570a7b661cd2281648c3e3424f2dfef581356e58ea1c9aaa6445483577",
+      "mcq": 487,
+      "essay": 74,
+      "version": 2,
+      "content_id": "70092185e435be654606ccace6afe46dc293e576f32ae83dce37658f76a55708",
       "date": "2026-12-11",
-      "size": 268022,
-      "sha256": "c8b211cf8bd5681d43260674e822d5e29c5e51135e5906dd98068f551e143888",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_IslamicGuide-v1/G12S_IslamicGuide-v1.himma"
+      "size": 339265,
+      "sha256": "5850810525dca383cecf76313092c591d3014a3c6a50edcd968ca54dfd5a8775",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_IslamicGuide-v2/G12S_IslamicGuide-v2.himma"
     }
   ],
   "families": [
