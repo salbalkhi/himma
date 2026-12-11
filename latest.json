@@ -1,24 +1,24 @@
 {
   "teacher": {
-    "versionCode": 26,
-    "versionName": "0.8.3",
-    "url": "https://github.com/salbalkhi/himma/releases/download/teacher-v0.8.3/himma-teacher-0.8.3.apk",
-    "sha256": "a81aba7d5b965892dd4d0612eb9e4da33e9c8e9d896bbb6bac584f023c9870ce",
-    "size": 12947982,
+    "versionCode": 27,
+    "versionName": "0.9.0",
+    "url": "https://github.com/salbalkhi/himma/releases/download/teacher-v0.9.0/himma-teacher-0.9.0.apk",
+    "sha256": "db5bde3236abdf6a846bb274c408ccd0ad5526483db348827ddbc2c54cd5e982",
+    "size": 13015490,
     "notes": [
-      "بعد التحديث يعود خادم الامتحانات وشبكة الامتحان للعمل وحدهما إن كانا يعملان قبله، ويظهر إشعار «تم التحديث». ويحمل تطبيق الطالب 0.13.3 لتُحدَّث أجهزة الطلبة منه ذاتياً."
+      "المحادثة مع الطلبة: محادثة خاصة مع كل طالب وإعلانات تصل الجميع، بنص وصور، مع إشعار وعدّاد للرسائل الجديدة وعلامة «قُرئت». خيار جديد في معالج الامتحان يسمح بالمحادثة أثناء الامتحان أو يمنعها. ويحمل تطبيق الطالب 0.14.0 لتُحدَّث أجهزة الطلبة منه ذاتياً."
     ],
     "min_client_api": 1,
     "min_versionCode": 0
   },
   "student": {
-    "versionCode": 25,
-    "versionName": "0.13.3",
-    "url": "https://github.com/salbalkhi/himma/releases/download/student-v0.13.3/himma-student-0.13.3.apk",
-    "sha256": "934d8615a12d852bebbcd10f6458b97be904a5230abce85060f524efd38edd98",
-    "size": 2167297,
+    "versionCode": 26,
+    "versionName": "0.14.0",
+    "url": "https://github.com/salbalkhi/himma/releases/download/student-v0.14.0/himma-student-0.14.0.apk",
+    "sha256": "2028106f91a11e4cfb08297df3a5d148be8361d10834acb59b2a8bc1e694f0a9",
+    "size": 2185053,
     "notes": [
-      "بعد التحديث يفتح التطبيق نفسه وحده (أندرويد 9 وما قبله)، أو يظهر إشعار يفتحه بلمسة (أندرويد 10 وما بعده)."
+      "المحادثة مع المدرس: أيقونة في اللوحة عليها عدد الرسائل الجديدة، وزر «محادثة» في شاشة الامتحان إن سمح المدرس، مع تنبيه واهتزاز عند وصول رسالة. ترسل نصاً أو صورة، وتصلك إعلانات المدرس دائماً."
     ]
   }
 }
