@@ -221,6 +221,36 @@
       "size": 86381,
       "sha256": "cecc84ba798d306e071428645c17b24b3a05e88c5a8dfa3b4e3a7d21d1c2b4ca",
       "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Math1-v1/G12S_Math1-v1.himma"
+    },
+    {
+      "id": "G12S_IslamicGuide",
+      "status": "available",
+      "price": "free",
+      "title": "التربية الإسلامية – البكالوريا العلمي",
+      "grade": "G12S",
+      "family": "religion",
+      "subject": "التربية الإسلامية",
+      "units": [
+        "القرآن الكريم (التلاوة والاستحفاظ)",
+        "الحديث النبوي الشريف",
+        "التربية الإنسانية",
+        "التربية الأسرية والاجتماعية",
+        "التربية الاقتصادية والمالية",
+        "العلاقات الدولية",
+        "السيرة النبوية والأعلام"
+      ],
+      "pages": [
+        1,
+        235
+      ],
+      "mcq": 340,
+      "essay": 68,
+      "version": 1,
+      "content_id": "a1da29570a7b661cd2281648c3e3424f2dfef581356e58ea1c9aaa6445483577",
+      "date": "2026-12-11",
+      "size": 268022,
+      "sha256": "c8b211cf8bd5681d43260674e822d5e29c5e51135e5906dd98068f551e143888",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_IslamicGuide-v1/G12S_IslamicGuide-v1.himma"
     }
   ],
   "families": [
