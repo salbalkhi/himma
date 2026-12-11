@@ -1,24 +1,24 @@
 {
   "teacher": {
-    "versionCode": 27,
-    "versionName": "0.9.0",
-    "url": "https://github.com/salbalkhi/himma/releases/download/teacher-v0.9.0/himma-teacher-0.9.0.apk",
-    "sha256": "db5bde3236abdf6a846bb274c408ccd0ad5526483db348827ddbc2c54cd5e982",
-    "size": 13015490,
+    "versionCode": 28,
+    "versionName": "0.9.1",
+    "url": "https://github.com/salbalkhi/himma/releases/download/teacher-v0.9.1/himma-teacher-0.9.1.apk",
+    "sha256": "f157d2282205b3f7fa1e15b5bc693a24268c02cf55c1e6a8e3a40ede1cb0f5f2",
+    "size": 13038290,
     "notes": [
-      "المحادثة مع الطلبة: محادثة خاصة مع كل طالب وإعلانات تصل الجميع، بنص وصور، مع إشعار وعدّاد للرسائل الجديدة وعلامة «قُرئت». خيار جديد في معالج الامتحان يسمح بالمحادثة أثناء الامتحان أو يمنعها. ويحمل تطبيق الطالب 0.14.0 لتُحدَّث أجهزة الطلبة منه ذاتياً."
+      "يحمل تطبيق الطالب 0.15.0: لقطة شاشة محرَّرة يرسلها الطالب في المحادثة (قص، تكبير، كتابة بخط اليد، ملاحظة، تلوين منطقة)، وتصل إليك صورةً كالمعتاد. تُحدَّث أجهزة الطلبة منه ذاتياً."
     ],
     "min_client_api": 1,
     "min_versionCode": 0
   },
   "student": {
-    "versionCode": 26,
-    "versionName": "0.14.0",
-    "url": "https://github.com/salbalkhi/himma/releases/download/student-v0.14.0/himma-student-0.14.0.apk",
-    "sha256": "2028106f91a11e4cfb08297df3a5d148be8361d10834acb59b2a8bc1e694f0a9",
-    "size": 2185053,
+    "versionCode": 27,
+    "versionName": "0.15.0",
+    "url": "https://github.com/salbalkhi/himma/releases/download/student-v0.15.0/himma-student-0.15.0.apk",
+    "sha256": "84fada26aa705d08c39593383fad0a90809a0ab783a5bcef311653f5da0d6c74",
+    "size": 2208054,
     "notes": [
-      "المحادثة مع المدرس: أيقونة في اللوحة عليها عدد الرسائل الجديدة، وزر «محادثة» في شاشة الامتحان إن سمح المدرس، مع تنبيه واهتزاز عند وصول رسالة. ترسل نصاً أو صورة، وتصلك إعلانات المدرس دائماً."
+      "لقطة شاشة في المحادثة: زر «لقطة» يخفي المحادثة لتلتقط شاشة التطبيق (الامتحان أو اللوحة)، ثم تحرّرها: قص، وتكبير، وكتابة بخط اليد بثلاثة ألوان، وملاحظة من لوحة المفاتيح، وتلوين منطقة، مع «تراجع». بعد «موافق» تظهر اللقطة في المحادثة لترسلها أو تلغيها."
     ]
   }
 }
