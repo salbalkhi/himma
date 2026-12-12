@@ -1,27 +1,28 @@
 {
   "teacher": {
-    "versionCode": 30,
-    "versionName": "0.10.1",
-    "url": "https://github.com/salbalkhi/himma/releases/download/teacher-v0.10.1/himma-teacher-0.10.1.apk",
-    "sha256": "78b4a3af3dbd05306c958bef91c4bfb11a319495f86b8746f76e0e3ab11dd416",
-    "size": 14096748,
+    "versionCode": 31,
+    "versionName": "0.11.0",
+    "url": "https://github.com/salbalkhi/himma/releases/download/teacher-v0.11.0/himma-teacher-0.11.0.apk",
+    "sha256": "cdc462e4af53b8a4b45268b702c41f0a8d87236515bb6cc517ea9a7b5eeb74a4",
+    "size": 14098220,
     "notes": [
-      "لا يتعطل التطبيق عند فتح المتجر أو الحزم بعد تنزيل حزمة كبيرة (مثل دليل التربية الإسلامية للبكالوريا).",
-      "يحمل تطبيق الطالب 0.16.0 دون تغيير."
+      "خيار «لم أدرسه بعد» في خطوة المسموح والممنوع بالوزرد، مغلق افتراضياً.",
+      "يراجع المدرس الأسئلة المعلَّمة بعد التسليم في شاشة التصحيح: «اقبل» يُخرج السؤال من علامة الطالب ويُسجّل الدرس «لم يدرسه بعد»، و«ارفض» يحسبه بلا إجابة.",
+      "ينبّه الوزرد إن شمل الامتحان درساً لم يدرسه طالب مختار، ويزيل المدرس العلامة من ملف الطالب بزر «شرحته».",
+      "يحمل تطبيق الطالب 0.17.0، وتُحدَّث أجهزة الطلبة منه ذاتياً."
     ],
     "min_client_api": 1,
     "min_versionCode": 0
   },
   "student": {
-    "versionCode": 28,
-    "versionName": "0.16.0",
-    "url": "https://github.com/salbalkhi/himma/releases/download/student-v0.16.0/himma-student-0.16.0.apk",
-    "sha256": "44d16caacd09c6cb366209b202b40e11326138de4f0a51a2deaa760421a1d018",
-    "size": 2214602,
+    "versionCode": 29,
+    "versionName": "0.17.0",
+    "url": "https://github.com/salbalkhi/himma/releases/download/student-v0.17.0/himma-student-0.17.0.apk",
+    "sha256": "0d60366403b3b9ff930145242d7577cabeee4c452c698b51a2b380f8ec2cbf5b",
+    "size": 2216726,
     "notes": [
-      "أدوات الامتحان صارت زراً عائماً لا يحجب السؤال.",
-      "سؤال المناقشة يُفتح على الجوال وحده.",
-      "في امتحان بقفل إلزامي لا يظهر الامتحان إلا بعد تثبيت الشاشة."
+      "زر «لم أدرسه بعد» تحت السؤال حين يسمح به الامتحان؛ يمحو الجواب، والإجابة تلغيه.",
+      "تُظهر النتيجة الأسئلة التي قبلها المدرس «خارج علامتك»."
     ]
   }
 }
