@@ -187,12 +187,12 @@
       ],
       "mcq": 180,
       "essay": 8,
-      "version": 1,
-      "content_id": "bc50cb0632d311a9a94ae5015a3e705931bcb545aee4dfbed9b9ebac677240fb",
-      "date": "2026-12-10",
-      "size": 116860,
-      "sha256": "18dc4df898bb917f9698de561f830c3960fb7fdd383e9bb4a29e9a0ee729d291",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Islamic-v1/G12S_Islamic-v1.himma"
+      "version": 2,
+      "content_id": "59d78f88a753e92003a4fd1884b2157abac4a5396d8ca732d8b66f027c32095b",
+      "date": "2026-12-12",
+      "size": 117565,
+      "sha256": "af9520d4cc15df2f064c173bbe75d02d3099c665efd5a15ddbfbb9be2f68856e",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Islamic-v2/G12S_Islamic-v2.himma"
     },
     {
       "id": "G12S_Math1",
