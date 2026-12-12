@@ -84,11 +84,11 @@ section { padding: 72px 0; }
 .ico svg { width: 26px; height: 26px; }
 
 /* لمن */
-.who { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.who { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .who .card { display: flex; gap: 18px; align-items: flex-start; }
 .who img { width: 64px; height: 64px; flex: none; }
 .who ul { margin: 0; padding-inline-start: 1.1em; }
-@media (max-width: 760px) { .who { grid-template-columns: 1fr; } }
+@media (max-width: 1000px) { .who { grid-template-columns: 1fr; } }
 
 /* صور الشاشات */
 .shots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
@@ -106,7 +106,7 @@ section { padding: 72px 0; }
 .steps p { margin: 0; color: var(--muted); }
 
 /* التنزيل */
-.dl { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.dl { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .dl .card { display: flex; flex-direction: column; gap: 14px; }
 .dl .row { display: flex; align-items: center; gap: 14px; }
 .dl .row img { width: 56px; height: 56px; }
@@ -115,7 +115,7 @@ section { padding: 72px 0; }
 .notes { margin: 0; padding-inline-start: 1.1em; font-size: 1rem; }
 .note { background: var(--accent-container); color: var(--on-accent-container); border-radius: var(--radius-sm); padding: 10px 14px; font-size: .98rem; }
 .dl .btn { align-self: flex-start; }
-@media (max-width: 760px) { .dl { grid-template-columns: 1fr; } }
+@media (max-width: 1000px) { .dl { grid-template-columns: 1fr; } }
 /* Narrow phones: the download button takes the full card width so its label stays on one line. */
 @media (max-width: 400px) { .dl .btn { align-self: stretch; justify-content: center; padding-inline: 12px; } }
 
