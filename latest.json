@@ -1,14 +1,13 @@
 {
   "teacher": {
-    "versionCode": 41,
-    "versionName": "0.18.2",
-    "url": "https://github.com/salbalkhi/himma/releases/download/teacher-v0.18.2/himma-teacher-0.18.2.apk",
-    "sha256": "47da7f1fa38c1bebb69c1ab6b788daa8c3ed00f02de501d2cb5f03383bcfcd2b",
-    "size": 16037290,
+    "versionCode": 42,
+    "versionName": "0.19.0",
+    "url": "https://github.com/salbalkhi/himma/releases/download/teacher-v0.19.0/himma-teacher-0.19.0.apk",
+    "sha256": "b5a7034f6ef742c6816b23bde849e3b111a5be59a1921f25bb25bb6bcdd7a76f",
+    "size": 16037746,
     "notes": [
-      "شاشة الصف أسرع: تقيس حجم الخط بأربع محاولات بدل عشرين، ولا تعيد القياس بلا حاجة.",
-      "سهما «المزيد» يظهران فوق الحافة التي يقصّها التلفاز.",
-      "مؤقت التفكير حلقة تفرغ مع الوقت: تنبض كل ثانية في آخر عشر ثوانٍ، وعند الانتهاء تمتلئ حمراء وتنبض ثلاث مرات مع «انتهى الوقت» ثم تختفي وحدها بعد 5 ثوانٍ. زر OK بعد الانتهاء يخفيها."
+      "شاشة الصف تتبع الجوال فوراً: يردّ الجوال على التلفاز لحظة تغيّر السؤال أو كشف الجواب أو ضغطة الريموت، بدل انتظار سؤال التلفاز كل ثانيتين.",
+      "إجابات الطلبة تظهر على الشاشة خلال ثانية."
     ],
     "min_client_api": 1,
     "min_versionCode": 0
@@ -25,13 +24,13 @@
     ]
   },
   "screen": {
-    "versionCode": 6,
-    "versionName": "0.6.0",
-    "url": "https://github.com/salbalkhi/himma/releases/download/screen-v0.6.0/himma-screen-0.6.0.apk",
-    "sha256": "bb0fe2cf5bdf5138a9108055368d7556cbc4a672a2e09ea9003e697a60c483f7",
+    "versionCode": 7,
+    "versionName": "0.7.0",
+    "url": "https://github.com/salbalkhi/himma/releases/download/screen-v0.7.0/himma-screen-0.7.0.apk",
+    "sha256": "46cb322bd69854423aef28458b27271c1b80febb511a417462630c9257a6c32b",
     "size": 1463329,
     "notes": [
-      "أصوات السبّورة تعمل على التلفاز دون لمس."
+      "التلفاز يُبقي اتصاله بجوال المدرس مفتوحاً، فتصل الشاشة الجديدة وضغطات الريموت أسرع."
     ]
   },
   "desk": {
