@@ -251,6 +251,33 @@
       "size": 339265,
       "sha256": "5850810525dca383cecf76313092c591d3014a3c6a50edcd968ca54dfd5a8775",
       "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_IslamicGuide-v2/G12S_IslamicGuide-v2.himma"
+    },
+    {
+      "id": "G12S_Math2",
+      "status": "available",
+      "price": "free",
+      "title": "الرياضيات – الجزء الثاني – البكالوريا العلمي",
+      "grade": "G12S",
+      "family": "math",
+      "subject": "الرياضيات – الجزء الثاني",
+      "units": [
+        "الأشعة في الفراغ",
+        "الجداء السلمي في الفراغ"
+      ],
+      "pages": [
+        6,
+        63
+      ],
+      "mcq": 104,
+      "essay": 3,
+      "version": 1,
+      "content_id": "2b2c4034f932bcc973a0a6b64e14a751bcd13a67907875a795daa31664fedb9d",
+      "date": "2026-12-13",
+      "size": 338251,
+      "sha256": "ca269af7bdad3e9f83b80641426b189be6fb3d8abf518f310c5867ad4336bade",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Math2-v1/G12S_Math2-v1.himma",
+      "numeric": 26,
+      "min_teacher": 15
     }
   ],
   "families": [
