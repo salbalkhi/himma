@@ -1,50 +1,45 @@
 {
   "teacher": {
-    "versionCode": 36,
-    "versionName": "0.15.1",
-    "url": "https://github.com/salbalkhi/himma/releases/download/teacher-v0.15.1/himma-teacher-0.15.1.apk",
-    "sha256": "fcc041463074dc38da38bde72979afe1e0a3bd8eaf8ada1280e67585ae9b55ce",
-    "size": 15882533,
+    "versionCode": 37,
+    "versionName": "0.16.0",
+    "url": "https://github.com/salbalkhi/himma/releases/download/teacher-v0.16.0/himma-teacher-0.16.0.apk",
+    "sha256": "db8ae16997e3c7a8064466c036876befcd8ff1d99a9fe7c16eca8d18f22b52a1",
+    "size": 16010266,
     "notes": [
-      "يحمل نسخة التلفاز 0.3.0 مرة أخيرة: بعدها يتحدّث التلفاز من الموقع مباشرة، دون جوال المدرس.",
-      "قائمة «⋮» لكل حزمة مثبتة في «المتجر»: إنشاء امتحان بها مباشرة، وإعادة تسميتها على جوالك، وأرشفتها، وحذفها.",
-      "لا تُحذف حزمة استعملها امتحان، لأن امتحاناتها وتقاريرها تقرأ أسئلتها منها؛ تُقترح أرشفتها بدلاً من ذلك.",
-      "«مراجعة» الحزمة قريباً."
+      "هوية جديدة: أزرق الحبر وأصفر الزعفران، وعناوين بخط ريم كوفي، وزوايا أهدأ للأزرار والبطاقات.",
+      "يحمل نسخة الطالب 0.19.0 ونسخة التلفاز 0.4.0 بالهوية الجديدة."
     ],
     "min_client_api": 1,
     "min_versionCode": 0
   },
   "student": {
-    "versionCode": 30,
-    "versionName": "0.18.0",
-    "url": "https://github.com/salbalkhi/himma/releases/download/student-v0.18.0/himma-student-0.18.0.apk",
-    "sha256": "35893956fb4291877bafa8536cf296d471f687e38c32cb5deac1256860649aaf",
-    "size": 2242312,
+    "versionCode": 31,
+    "versionName": "0.19.0",
+    "url": "https://github.com/salbalkhi/himma/releases/download/student-v0.19.0/himma-student-0.19.0.apk",
+    "sha256": "888dfea445f4b85dcd9b352d941d9f68cf634e3083b797806ff7ade60d34720f",
+    "size": 2259947,
     "notes": [
-      "اسم التطبيق «هِمّة»، بأيقونة الشعلة وشارة قلم.",
-      "«لم أدرسه بعد» يرسل لقطة من الشاشة لحظة الضغط، ليرى المدرس السؤال كما ظهر لك.",
-      "تُحفظ صورة المحادثة في الاستديو، ويمكنك تعديلها بأدوات اللقطة ثم إرسالها."
+      "هوية جديدة: أزرق الحبر وأصفر الزعفران، وعناوين بخط ريم كوفي، وزوايا أهدأ.",
+      "إن وقع خطأ برمجي في صفحة الامتحان يُسجَّل في سجل الأخطاء على الجوال، ليصل إلى المدرس ونصلحه."
     ]
   },
   "screen": {
-    "versionCode": 3,
-    "versionName": "0.3.0",
-    "url": "https://github.com/salbalkhi/himma/releases/download/screen-v0.3.0/himma-screen-0.3.0.apk",
-    "sha256": "364ef4331e663ed1484c56078b169953a7f7b1eb788d071ec51987d3c29eda5d",
-    "size": 1421137,
+    "versionCode": 4,
+    "versionName": "0.4.0",
+    "url": "https://github.com/salbalkhi/himma/releases/download/screen-v0.4.0/himma-screen-0.4.0.apk",
+    "sha256": "74c0ec64917c914946cd5430136898983254597adc8c9647521513decc454f57",
+    "size": 1463313,
     "notes": [
-      "يتحدّث التطبيق من موقع «هِمّة» مباشرة، لا من جوال المدرس: يبحث عن نسخة أحدث عند تشغيله ومرة كل يوم، وتؤكّد التثبيت بالريموت.",
-      "يحتاج التلفاز إلى الإنترنت للتحديث فقط؛ السبّورة تبقى على شبكة البيت."
+      "هوية جديدة: أزرق الحبر وأصفر الزعفران، وعناوين بخط ريم كوفي."
     ]
   },
   "desk": {
-    "versionName": "0.4.0",
-    "url": "https://github.com/salbalkhi/himma/releases/download/desk-v0.4.0/himma-desk-0.4.0-mac.dmg",
-    "sha256": "ac03c3340cef9e8c59cdbafd84f7a871630d2d592cb7505cc8f81a2f9581bfe7",
-    "size": 73988138,
+    "versionName": "0.5.0",
+    "url": "https://github.com/salbalkhi/himma/releases/download/desk-v0.5.0/himma-desk-0.5.0-mac.dmg",
+    "sha256": "73180bb4393862264dc8abb11017a6d41a01955997558f99f7b15249b02e6414",
+    "size": 73999660,
     "notes": [
-      "يبحث التطبيق عن نسخة أحدث في موقع «هِمّة» عند فتحه ومرة كل يوم، ويعرض شريطاً فيه زرّ «تنزيل».",
-      "التثبيت يدوي: افتح الملف المنزَّل واسحب التطبيق إلى مجلد التطبيقات ليحلّ محل القديم."
+      "هوية جديدة: أزرق الحبر وأصفر الزعفران، وعناوين بخط ريم كوفي، وزوايا أهدأ للأزرار والبطاقات."
     ]
   }
 }
