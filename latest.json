@@ -1,14 +1,14 @@
 {
   "teacher": {
-    "versionCode": 38,
-    "versionName": "0.17.0",
-    "url": "https://github.com/salbalkhi/himma/releases/download/teacher-v0.17.0/himma-teacher-0.17.0.apk",
-    "sha256": "251143df3c9c674fdb850ca0a398da46a48a6f87c32001106bb661613efac82e",
-    "size": 16032422,
+    "versionCode": 39,
+    "versionName": "0.18.0",
+    "url": "https://github.com/salbalkhi/himma/releases/download/teacher-v0.18.0/himma-teacher-0.18.0.apk",
+    "sha256": "bd3796036bafd125fa9ac41ac023c274bd504d6d052d53cc112f46e59a9efcc4",
+    "size": 16035278,
     "notes": [
-      "إن وقع خطأ برمجي في جوال المدرس أو أجهزة الطلبة أو التلفاز يُرسَل تلقائياً إلى المطوّر عند توفر الإنترنت، ويمكن إيقاف ذلك من «سجل الأخطاء».",
-      "لا تُرسَل أسماء الطلبة ولا الأسئلة ولا الإجابات ولا مفاتيح المزوّد.",
-      "يحمل نسخة التلفاز 0.5.0."
+      "شاشة التلفاز: نص السؤال كبير ومقروء ويملأ الشاشة، والشريط العلوي في سطر واحد، وهامش أمان عند حواف التلفاز.",
+      "البدائل الطويلة تظهر في عمودين حتى يتسع السؤال كله.",
+      "تجربة: حركة خفيفة عند تغيّر العرض، وأصوات قصيرة هادئة للسؤال الجديد وكشف الإجابة وتسليم الطالب ونهاية مؤقّت التفكير."
     ],
     "min_client_api": 1,
     "min_versionCode": 0
@@ -25,13 +25,13 @@
     ]
   },
   "screen": {
-    "versionCode": 5,
-    "versionName": "0.5.0",
-    "url": "https://github.com/salbalkhi/himma/releases/download/screen-v0.5.0/himma-screen-0.5.0.apk",
-    "sha256": "b546c990428d9756248a7b3e24ad416a893d4452647ed5cfea65cf07157da8a0",
+    "versionCode": 6,
+    "versionName": "0.6.0",
+    "url": "https://github.com/salbalkhi/himma/releases/download/screen-v0.6.0/himma-screen-0.6.0.apk",
+    "sha256": "bb0fe2cf5bdf5138a9108055368d7556cbc4a672a2e09ea9003e697a60c483f7",
     "size": 1463329,
     "notes": [
-      "إن وقع خطأ برمجي في تطبيق التلفاز يُسجَّل ويُسلَّم إلى جوال المدرس."
+      "أصوات السبّورة تعمل على التلفاز دون لمس."
     ]
   },
   "desk": {
