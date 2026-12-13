@@ -1,13 +1,14 @@
 {
   "teacher": {
-    "versionCode": 37,
-    "versionName": "0.16.0",
-    "url": "https://github.com/salbalkhi/himma/releases/download/teacher-v0.16.0/himma-teacher-0.16.0.apk",
-    "sha256": "db8ae16997e3c7a8064466c036876befcd8ff1d99a9fe7c16eca8d18f22b52a1",
-    "size": 16010266,
+    "versionCode": 38,
+    "versionName": "0.17.0",
+    "url": "https://github.com/salbalkhi/himma/releases/download/teacher-v0.17.0/himma-teacher-0.17.0.apk",
+    "sha256": "251143df3c9c674fdb850ca0a398da46a48a6f87c32001106bb661613efac82e",
+    "size": 16032422,
     "notes": [
-      "هوية جديدة: أزرق الحبر وأصفر الزعفران، وعناوين بخط ريم كوفي، وزوايا أهدأ للأزرار والبطاقات.",
-      "يحمل نسخة الطالب 0.19.0 ونسخة التلفاز 0.4.0 بالهوية الجديدة."
+      "إن وقع خطأ برمجي في جوال المدرس أو أجهزة الطلبة أو التلفاز يُرسَل تلقائياً إلى المطوّر عند توفر الإنترنت، ويمكن إيقاف ذلك من «سجل الأخطاء».",
+      "لا تُرسَل أسماء الطلبة ولا الأسئلة ولا الإجابات ولا مفاتيح المزوّد.",
+      "يحمل نسخة التلفاز 0.5.0."
     ],
     "min_client_api": 1,
     "min_versionCode": 0
@@ -24,22 +25,22 @@
     ]
   },
   "screen": {
-    "versionCode": 4,
-    "versionName": "0.4.0",
-    "url": "https://github.com/salbalkhi/himma/releases/download/screen-v0.4.0/himma-screen-0.4.0.apk",
-    "sha256": "74c0ec64917c914946cd5430136898983254597adc8c9647521513decc454f57",
-    "size": 1463313,
+    "versionCode": 5,
+    "versionName": "0.5.0",
+    "url": "https://github.com/salbalkhi/himma/releases/download/screen-v0.5.0/himma-screen-0.5.0.apk",
+    "sha256": "b546c990428d9756248a7b3e24ad416a893d4452647ed5cfea65cf07157da8a0",
+    "size": 1463329,
     "notes": [
-      "هوية جديدة: أزرق الحبر وأصفر الزعفران، وعناوين بخط ريم كوفي."
+      "إن وقع خطأ برمجي في تطبيق التلفاز يُسجَّل ويُسلَّم إلى جوال المدرس."
     ]
   },
   "desk": {
-    "versionName": "0.5.0",
-    "url": "https://github.com/salbalkhi/himma/releases/download/desk-v0.5.0/himma-desk-0.5.0-mac.dmg",
-    "sha256": "73180bb4393862264dc8abb11017a6d41a01955997558f99f7b15249b02e6414",
-    "size": 73999660,
+    "versionName": "0.6.0",
+    "url": "https://github.com/salbalkhi/himma/releases/download/desk-v0.6.0/himma-desk-0.6.0-mac.dmg",
+    "sha256": "75223a3dc300b995b953c6b97096f45bc9f92d6be0dbf494125c274d21c5c89d",
+    "size": 74048505,
     "notes": [
-      "هوية جديدة: أزرق الحبر وأصفر الزعفران، وعناوين بخط ريم كوفي، وزوايا أهدأ للأزرار والبطاقات."
+      "قائمة «سجل الأخطاء»: إرسال الأخطاء إلى المطوّر بضغطة أو تلقائياً عند توفر الإنترنت."
     ]
   }
 }
