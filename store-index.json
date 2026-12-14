@@ -6,7 +6,7 @@
       "id": "G9",
       "label": "التاسع الأساسي",
       "file": "store-G9.json",
-      "rev": "ab825946fa20ea4f",
+      "rev": "32c2260d03fc0792",
       "count": 3
     },
     {
@@ -41,12 +41,13 @@
     {
       "id": "G9_Algebra",
       "status": "available",
-      "title": "الرياضيات – الجبر – التاسع الأساسي",
+      "title": "الرياضيات – الجبر",
       "subject": "الرياضيات – الجبر",
       "grade": "G9",
       "family": "math",
-      "version": 1,
-      "date": "2026-12-08"
+      "version": 2,
+      "date": "2026-12-14",
+      "specialist_reviewed": false
     },
     {
       "id": "G9_Geometry",

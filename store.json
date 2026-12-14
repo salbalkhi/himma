@@ -61,7 +61,7 @@
       "id": "G9_Algebra",
       "status": "available",
       "price": "free",
-      "title": "الرياضيات – الجبر – التاسع الأساسي",
+      "title": "الرياضيات – الجبر",
       "grade": "G9",
       "family": "math",
       "subject": "الرياضيات – الجبر",
@@ -75,14 +75,36 @@
         6,
         76
       ],
+      "book_pages": 116,
+      "review": [
+        {
+          "kind": "auto",
+          "reviewer": "محرك الحزم",
+          "scope": "الحزمة كاملة",
+          "result": "0 أخطاء و0 تحذيرات في 178 سؤالاً؛ المستويات 19/50/31 (الهدف 20/50/30)؛ الأنماط 50/15/14/21 (الهدف 50/15/15/20)"
+        }
+      ],
+      "specialist_reviewed": false,
       "mcq": 170,
       "essay": 8,
-      "version": 1,
+      "version": 2,
       "content_id": "abed3a067ba1f3ea26b3eab8449f673583a0abdf218dfe029dc0a0a3bb8ef9ac",
-      "date": "2026-12-08",
-      "size": 256192,
-      "sha256": "31a8ece506a5cdaa6aef76bf8d34694ef6bc6d39144828e03ec329bf08e9cd51",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Algebra-v1/G9_Algebra-v1.himma"
+      "date": "2026-12-14",
+      "size": 256311,
+      "sha256": "c48c4e5cc7ba34a51b38b0d8f626d820c52269f5f6b0a655903892cf03d05b5c",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Algebra-v2/G9_Algebra-v2.himma",
+      "changes": "تحديث الاسم أو سجل المراجعة.",
+      "history": [
+        {
+          "version": 2,
+          "date": "2026-12-14",
+          "changes": "تحديث الاسم أو سجل المراجعة."
+        },
+        {
+          "version": 1,
+          "date": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "G9_Geometry",
