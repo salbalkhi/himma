@@ -13,7 +13,7 @@
       "id": "G12S",
       "label": "البكالوريا العلمي",
       "file": "store-G12S.json",
-      "rev": "1a64a7c43124b400",
+      "rev": "d17f2be96919002c",
       "count": 7
     }
   ],
@@ -21,12 +21,13 @@
     {
       "id": "G12S_English",
       "status": "available",
-      "title": "اللغة الإنكليزية – البكالوريا العلمي",
+      "title": "Emar – English Series",
       "subject": "اللغة الإنكليزية",
       "grade": "G12S",
       "family": "language",
-      "version": 3,
-      "date": "2026-12-10"
+      "version": 4,
+      "date": "2026-12-14",
+      "specialist_reviewed": false
     },
     {
       "id": "G12S_French",

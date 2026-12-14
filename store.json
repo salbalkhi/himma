@@ -6,7 +6,7 @@
       "id": "G12S_English",
       "status": "available",
       "price": "free",
-      "title": "اللغة الإنكليزية – البكالوريا العلمي",
+      "title": "Emar – English Series",
       "grade": "G12S",
       "family": "language",
       "subject": "اللغة الإنكليزية",
@@ -21,14 +21,36 @@
         8,
         58
       ],
+      "book_pages": 128,
+      "review": [
+        {
+          "kind": "auto",
+          "reviewer": "محرك الحزم",
+          "scope": "الحزمة كاملة",
+          "result": "0 أخطاء و0 تحذيرات في 205 سؤالاً؛ المستويات 20/51/29 (الهدف 20/50/30)؛ الأنماط 51/15/15/20 (الهدف 50/15/15/20)"
+        }
+      ],
+      "specialist_reviewed": false,
       "mcq": 200,
       "essay": 5,
-      "version": 3,
+      "version": 4,
       "content_id": "0e75befc1a5f009f7765a4fa24ff3dca0ed50d9869b2a7c2cf4760024e9ab443",
-      "date": "2026-12-10",
-      "size": 88019,
-      "sha256": "2017f6ae54da4b5be0d0e74b0217dd191fbf7ce92883defd2400ec516f1e8fee",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_English-v3/G12S_English-v3.himma"
+      "date": "2026-12-14",
+      "size": 88135,
+      "sha256": "0d49efb9850735b5ebe50c560f6d895dec49c638af6dfd5e42453dd41d683f7b",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_English-v4/G12S_English-v4.himma",
+      "changes": "تحديث الاسم أو سجل المراجعة.",
+      "history": [
+        {
+          "version": 4,
+          "date": "2026-12-14",
+          "changes": "تحديث الاسم أو سجل المراجعة."
+        },
+        {
+          "version": 3,
+          "date": "2026-12-10"
+        }
+      ]
     },
     {
       "id": "G12S_French",
