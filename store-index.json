@@ -6,7 +6,7 @@
       "id": "G9",
       "label": "التاسع الأساسي",
       "file": "store-G9.json",
-      "rev": "ac2881bb72f4ed97",
+      "rev": "cc5b212ac130877a",
       "count": 4
     },
     {
@@ -47,8 +47,9 @@
       "subject": "الرياضيات – الجبر",
       "grade": "G9",
       "family": "math",
-      "version": 2,
+      "version": 3,
       "date": "2026-12-14",
+      "min_teacher": 15,
       "specialist_reviewed": false
     },
     {
