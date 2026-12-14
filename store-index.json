@@ -13,7 +13,7 @@
       "id": "G12S",
       "label": "البكالوريا العلمي",
       "file": "store-G12S.json",
-      "rev": "d17f2be96919002c",
+      "rev": "cb9259685b99d44c",
       "count": 7
     }
   ],
@@ -32,12 +32,13 @@
     {
       "id": "G12S_French",
       "status": "available",
-      "title": "اللغة الفرنسية – البكالوريا العلمي",
+      "title": "Imar – Méthode de français",
       "subject": "اللغة الفرنسية",
       "grade": "G12S",
       "family": "language",
-      "version": 3,
-      "date": "2026-12-10"
+      "version": 4,
+      "date": "2026-12-14",
+      "specialist_reviewed": false
     },
     {
       "id": "G9_Algebra",

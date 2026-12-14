@@ -56,7 +56,7 @@
       "id": "G12S_French",
       "status": "available",
       "price": "free",
-      "title": "اللغة الفرنسية – البكالوريا العلمي",
+      "title": "Imar – Méthode de français",
       "grade": "G12S",
       "family": "language",
       "subject": "اللغة الفرنسية",
@@ -70,14 +70,36 @@
         6,
         76
       ],
+      "book_pages": 120,
+      "review": [
+        {
+          "kind": "auto",
+          "reviewer": "محرك الحزم",
+          "scope": "الحزمة كاملة",
+          "result": "0 أخطاء و0 تحذيرات في 168 سؤالاً؛ المستويات 19/50/31 (الهدف 20/50/30)؛ الأنماط 50/14/14/21 (الهدف 50/15/15/20)"
+        }
+      ],
+      "specialist_reviewed": false,
       "mcq": 160,
       "essay": 8,
-      "version": 3,
+      "version": 4,
       "content_id": "ba5435ca2ccbf6367ef4f82805bcbe1c462689c5f56f23775aaed744e1f8fb54",
-      "date": "2026-12-10",
-      "size": 98332,
-      "sha256": "c5c586481cb1764228974def210a4a09222662afea15f90257535364c3f38257",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_French-v3/G12S_French-v3.himma"
+      "date": "2026-12-14",
+      "size": 98462,
+      "sha256": "7b422f7c73176921b4a7fa696cf3f5c5ddcf602eacff5b738d24a35f8eafed8b",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_French-v4/G12S_French-v4.himma",
+      "changes": "تحديث الاسم أو سجل المراجعة.",
+      "history": [
+        {
+          "version": 4,
+          "date": "2026-12-14",
+          "changes": "تحديث الاسم أو سجل المراجعة."
+        },
+        {
+          "version": 3,
+          "date": "2026-12-10"
+        }
+      ]
     },
     {
       "id": "G9_Algebra",
