@@ -6,7 +6,7 @@
       "id": "G9",
       "label": "التاسع الأساسي",
       "file": "store-G9.json",
-      "rev": "32c2260d03fc0792",
+      "rev": "2875fe64c4fb057b",
       "count": 3
     },
     {
@@ -52,12 +52,13 @@
     {
       "id": "G9_Geometry",
       "status": "available",
-      "title": "الرياضيات – الهندسة – التاسع الأساسي",
+      "title": "الرياضيات – الهندسة",
       "subject": "الرياضيات – الهندسة",
       "grade": "G9",
       "family": "math",
-      "version": 1,
-      "date": "2026-12-08"
+      "version": 2,
+      "date": "2026-12-14",
+      "specialist_reviewed": false
     },
     {
       "id": "G12S_Physics",

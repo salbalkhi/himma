@@ -110,7 +110,7 @@
       "id": "G9_Geometry",
       "status": "available",
       "price": "free",
-      "title": "الرياضيات – الهندسة – التاسع الأساسي",
+      "title": "الرياضيات – الهندسة",
       "grade": "G9",
       "family": "math",
       "subject": "الرياضيات – الهندسة",
@@ -124,14 +124,36 @@
         4,
         84
       ],
+      "book_pages": 84,
+      "review": [
+        {
+          "kind": "auto",
+          "reviewer": "محرك الحزم",
+          "scope": "الحزمة كاملة",
+          "result": "0 أخطاء و0 تحذيرات في 240 سؤالاً؛ المستويات 20/50/30 (الهدف 20/50/30)؛ الأنماط 50/15/15/20 (الهدف 50/15/15/20)"
+        }
+      ],
+      "specialist_reviewed": false,
       "mcq": 228,
       "essay": 12,
-      "version": 1,
+      "version": 2,
       "content_id": "c80793bb5bab8d83831a05413ba9588afd1450828b1979594f61194b09bc82da",
-      "date": "2026-12-08",
-      "size": 8887331,
-      "sha256": "3b6dda8b2887769755ec6e8dac0b7c453e914cd2f77ed988ecb337dbfe8d9e9b",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Geometry-v1/G9_Geometry-v1.himma"
+      "date": "2026-12-14",
+      "size": 8887441,
+      "sha256": "3d17d9048445468448f7858f7d06d1ae985c1030e0586faa5d958d846be9026e",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Geometry-v2/G9_Geometry-v2.himma",
+      "changes": "تحديث الاسم أو سجل المراجعة.",
+      "history": [
+        {
+          "version": 2,
+          "date": "2026-12-14",
+          "changes": "تحديث الاسم أو سجل المراجعة."
+        },
+        {
+          "version": 1,
+          "date": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "G12S_Physics",
