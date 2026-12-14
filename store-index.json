@@ -6,7 +6,7 @@
       "id": "G9",
       "label": "التاسع الأساسي",
       "file": "store-G9.json",
-      "rev": "2875fe64c4fb057b",
+      "rev": "9452bf41abd47307",
       "count": 3
     },
     {
@@ -73,12 +73,13 @@
     {
       "id": "G9_Islamic",
       "status": "available",
-      "title": "التربية الإسلامية – التاسع الأساسي",
+      "title": "التربية الإسلامية",
       "subject": "التربية الإسلامية",
       "grade": "G9",
       "family": "religion",
-      "version": 1,
-      "date": "2026-12-09"
+      "version": 2,
+      "date": "2026-12-14",
+      "specialist_reviewed": false
     },
     {
       "id": "G12S_Islamic",

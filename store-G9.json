@@ -105,7 +105,7 @@
       "id": "G9_Islamic",
       "status": "available",
       "price": "free",
-      "title": "التربية الإسلامية – التاسع الأساسي",
+      "title": "التربية الإسلامية",
       "grade": "G9",
       "family": "religion",
       "subject": "التربية الإسلامية",
@@ -122,14 +122,36 @@
         8,
         127
       ],
+      "book_pages": 140,
+      "review": [
+        {
+          "kind": "auto",
+          "reviewer": "محرك الحزم",
+          "scope": "الحزمة كاملة",
+          "result": "0 أخطاء و0 تحذيرات في 147 سؤالاً؛ المستويات 19/52/29 (الهدف 20/50/30)؛ الأنماط 52/14/14/20 (الهدف 50/15/15/20)؛ الآيات منقولة آلياً من المصدر العثماني ومطابَقة حرفاً بحرف"
+        }
+      ],
+      "specialist_reviewed": false,
       "mcq": 140,
       "essay": 7,
-      "version": 1,
+      "version": 2,
       "content_id": "9749d1e6e3a96f49934c980e50b4bc1a97f2612c3013b85c167d1ee442004f9d",
-      "date": "2026-12-09",
-      "size": 100987,
-      "sha256": "bd724467a5b58b3d507b7bae699c6b36879c1e3951b3471722bb5b06802450d9",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Islamic-v1/G9_Islamic-v1.himma"
+      "date": "2026-12-14",
+      "size": 101102,
+      "sha256": "e1636be6f4db3010f0f6e9f8eede019e3da45227ab77f62f043164789247fa7a",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Islamic-v2/G9_Islamic-v2.himma",
+      "changes": "تحديث الاسم أو سجل المراجعة.",
+      "history": [
+        {
+          "version": 2,
+          "date": "2026-12-14",
+          "changes": "تحديث الاسم أو سجل المراجعة."
+        },
+        {
+          "version": 1,
+          "date": "2026-12-09"
+        }
+      ]
     }
   ]
 }
