@@ -13,7 +13,7 @@
       "id": "G12S",
       "label": "البكالوريا العلمي",
       "file": "store-G12S.json",
-      "rev": "c9347159093690a9",
+      "rev": "1a64a7c43124b400",
       "count": 7
     }
   ],
@@ -107,12 +107,13 @@
     {
       "id": "G12S_IslamicGuide",
       "status": "available",
-      "title": "التربية الإسلامية – البكالوريا العلمي",
+      "title": "التربية الإسلامية – دليل البكالوريا 2026",
       "subject": "التربية الإسلامية",
       "grade": "G12S",
       "family": "religion",
-      "version": 2,
-      "date": "2026-12-11"
+      "version": 3,
+      "date": "2026-12-14",
+      "specialist_reviewed": false
     },
     {
       "id": "G12S_Math2",

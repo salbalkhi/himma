@@ -358,7 +358,7 @@
       "id": "G12S_IslamicGuide",
       "status": "available",
       "price": "free",
-      "title": "التربية الإسلامية – البكالوريا العلمي",
+      "title": "التربية الإسلامية – دليل البكالوريا 2026",
       "grade": "G12S",
       "family": "religion",
       "subject": "التربية الإسلامية",
@@ -375,14 +375,36 @@
         1,
         235
       ],
+      "book_pages": 235,
+      "review": [
+        {
+          "kind": "auto",
+          "reviewer": "محرك الحزم",
+          "scope": "الحزمة كاملة",
+          "result": "0 أخطاء و0 تحذيرات في 561 سؤالاً؛ المستويات 20/49/30 (الهدف 20/50/30)؛ الأنماط 53/11/12/23 (الهدف 50/15/15/20)؛ الآيات منقولة آلياً من المصدر العثماني ومطابَقة حرفاً بحرف"
+        }
+      ],
+      "specialist_reviewed": false,
       "mcq": 487,
       "essay": 74,
-      "version": 2,
+      "version": 3,
       "content_id": "70092185e435be654606ccace6afe46dc293e576f32ae83dce37658f76a55708",
-      "date": "2026-12-11",
-      "size": 339265,
-      "sha256": "5850810525dca383cecf76313092c591d3014a3c6a50edcd968ca54dfd5a8775",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_IslamicGuide-v2/G12S_IslamicGuide-v2.himma"
+      "date": "2026-12-14",
+      "size": 339475,
+      "sha256": "98f5f410608aaa5bdf99cbe19dde94cd13085f6e097c701f071f829b2aa4a0fe",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_IslamicGuide-v3/G12S_IslamicGuide-v3.himma",
+      "changes": "تحديث الاسم أو سجل المراجعة.",
+      "history": [
+        {
+          "version": 3,
+          "date": "2026-12-14",
+          "changes": "تحديث الاسم أو سجل المراجعة."
+        },
+        {
+          "version": 2,
+          "date": "2026-12-11"
+        }
+      ]
     },
     {
       "id": "G12S_Math2",
