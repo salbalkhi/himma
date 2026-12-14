@@ -1,16 +1,12 @@
 {
   "teacher": {
-    "versionCode": 45,
-    "versionName": "0.21.0",
-    "url": "https://github.com/salbalkhi/himma/releases/download/teacher-v0.21.0/himma-teacher-0.21.0.apk",
-    "sha256": "2423f990176eea97e7b5a6c5e051506a5d2b9ca2770341c88e01ffb5d0355e89",
+    "versionCode": 46,
+    "versionName": "0.21.1",
+    "url": "https://github.com/salbalkhi/himma/releases/download/teacher-v0.21.1/himma-teacher-0.21.1.apk",
+    "sha256": "3b7a4ac23f07225e45b4134ac4f99a4c2fa8fb66a556e611bc46439bcb2735dd",
     "size": 14691022,
     "notes": [
-      "نوع جديد من الأسئلة: «صح أو خطأ». في المعالج حقل «منها صح أو خطأ» يظهر حين تحوي الحزمة أسئلة من هذا النوع، ويوازن التطبيق بين العبارات الصحيحة والخاطئة.",
-      "في إجابات الطالب يظهر «صح» أو «خطأ» بالكلمات، ومعه سبب خطأ العبارة الخاطئة.",
-      "يحفظ التطبيق نسخة احتياطية قبل كل تحديث، ونسخة من قاعدة البيانات قبل ترقيتها، ويعرض شاشة آمنة إن تعذّرت الترقية.",
-      "تحديث تطبيق الطالب ضروري لامتحانات «صح أو خطأ»؛ الامتحانات الأخرى تعمل على الإصدارات السابقة.",
-      "العناوين بخط تجوّل العريض."
+      "يحمل تطبيق التلفاز 0.8.1 بنص أوضح لشاشة «لا اتصال»."
     ],
     "min_client_api": 1,
     "min_versionCode": 0
@@ -28,14 +24,13 @@
     ]
   },
   "screen": {
-    "versionCode": 8,
-    "versionName": "0.8.0",
-    "url": "https://github.com/salbalkhi/himma/releases/download/screen-v0.8.0/himma-screen-0.8.0.apk",
-    "sha256": "711235d7c0ad4afc7ea7e6bd27c81efbb7a4e16f299e08067021a61e387c7fc2",
+    "versionCode": 9,
+    "versionName": "0.8.1",
+    "url": "https://github.com/salbalkhi/himma/releases/download/screen-v0.8.1/himma-screen-0.8.1.apk",
+    "sha256": "60c2ef3944266fb7aced02463301db47496a4adca2e7b54d5a0c920af0c48914",
     "size": 1421173,
     "notes": [
-      "شاشة «لا اتصال» أوضح وأكبر، وتذكر اسم جوال المدرس.",
-      "العناوين بخط تجوّل العريض."
+      "نص أوضح في شاشة «لا اتصال»: حالة إعادة الاتصال، ثم خطوتان مرقّمتان لما يفعله المدرس."
     ]
   },
   "desk": {
