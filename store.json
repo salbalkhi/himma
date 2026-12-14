@@ -256,7 +256,7 @@
       "id": "G12S_Math2",
       "status": "available",
       "price": "free",
-      "title": "الرياضيات – الجزء الثاني – البكالوريا العلمي",
+      "title": "الرياضيات – الجزء الثاني",
       "grade": "G12S",
       "family": "math",
       "subject": "الرياضيات – الجزء الثاني",
@@ -268,16 +268,54 @@
         6,
         63
       ],
+      "book_pages": 196,
+      "review": [
+        {
+          "kind": "auto",
+          "reviewer": "محرك الحزم",
+          "scope": "الحزمة كاملة",
+          "result": "0 أخطاء و0 تحذيرات في 133 سؤالاً؛ المستويات 20/51/29 (الهدف 20/50/30)؛ الأنماط 51/15/14/20 (الهدف 50/15/15/20)"
+        },
+        {
+          "version": 1,
+          "date": "2026-12-11",
+          "kind": "ai",
+          "reviewer": "Claude (وكيلا مراجعة مستقلان)",
+          "scope": "الوحدة الأولى (ص 6–37)",
+          "result": "صُحّحت كل الملاحظات، ودُقّق كل مفتاح بالتعويض"
+        },
+        {
+          "version": 1,
+          "date": "2026-12-12",
+          "kind": "ai",
+          "reviewer": "Claude (مراجعتان مستقلتان)",
+          "scope": "الوحدة الثانية (ص 38–63)",
+          "result": "صُحّحت كل الملاحظات، ومفاتيح الصيغ كلها صحيحة"
+        }
+      ],
+      "specialist_reviewed": false,
       "mcq": 104,
       "essay": 3,
-      "version": 1,
+      "version": 2,
       "content_id": "2b2c4034f932bcc973a0a6b64e14a751bcd13a67907875a795daa31664fedb9d",
-      "date": "2026-12-13",
-      "size": 338251,
-      "sha256": "ca269af7bdad3e9f83b80641426b189be6fb3d8abf518f310c5867ad4336bade",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Math2-v1/G12S_Math2-v1.himma",
+      "date": "2026-12-14",
+      "size": 338546,
+      "sha256": "c0705fab9c3e6e026587c9dc1b3589d983b694396baaf7fc7c394723324b555a",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Math2-v2/G12S_Math2-v2.himma",
       "numeric": 26,
-      "min_teacher": 15
+      "min_teacher": 15,
+      "changes": "تحديث الاسم أو سجل المراجعة.",
+      "history": [
+        {
+          "version": 2,
+          "date": "2026-12-14",
+          "changes": "تحديث الاسم أو سجل المراجعة."
+        },
+        {
+          "version": 1,
+          "date": "2026-12-13"
+        }
+      ]
     }
   ],
   "families": [

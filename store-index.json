@@ -1,0 +1,159 @@
+{
+  "format": "himma-store-index",
+  "format_version": 1,
+  "grades": [
+    {
+      "id": "G9",
+      "label": "التاسع الأساسي",
+      "file": "store-G9.json",
+      "rev": "ab825946fa20ea4f",
+      "count": 3
+    },
+    {
+      "id": "G12S",
+      "label": "البكالوريا العلمي",
+      "file": "store-G12S.json",
+      "rev": "ab3a67921de82a6e",
+      "count": 7
+    }
+  ],
+  "packages": [
+    {
+      "id": "G12S_English",
+      "status": "available",
+      "title": "اللغة الإنكليزية – البكالوريا العلمي",
+      "subject": "اللغة الإنكليزية",
+      "grade": "G12S",
+      "family": "language",
+      "version": 3,
+      "date": "2026-12-10"
+    },
+    {
+      "id": "G12S_French",
+      "status": "available",
+      "title": "اللغة الفرنسية – البكالوريا العلمي",
+      "subject": "اللغة الفرنسية",
+      "grade": "G12S",
+      "family": "language",
+      "version": 3,
+      "date": "2026-12-10"
+    },
+    {
+      "id": "G9_Algebra",
+      "status": "available",
+      "title": "الرياضيات – الجبر – التاسع الأساسي",
+      "subject": "الرياضيات – الجبر",
+      "grade": "G9",
+      "family": "math",
+      "version": 1,
+      "date": "2026-12-08"
+    },
+    {
+      "id": "G9_Geometry",
+      "status": "available",
+      "title": "الرياضيات – الهندسة – التاسع الأساسي",
+      "subject": "الرياضيات – الهندسة",
+      "grade": "G9",
+      "family": "math",
+      "version": 1,
+      "date": "2026-12-08"
+    },
+    {
+      "id": "G12S_Physics",
+      "status": "available",
+      "title": "الفيزياء – البكالوريا العلمي",
+      "subject": "الفيزياء",
+      "grade": "G12S",
+      "family": "physics",
+      "version": 1,
+      "date": "2026-12-08"
+    },
+    {
+      "id": "G9_Islamic",
+      "status": "available",
+      "title": "التربية الإسلامية – التاسع الأساسي",
+      "subject": "التربية الإسلامية",
+      "grade": "G9",
+      "family": "religion",
+      "version": 1,
+      "date": "2026-12-09"
+    },
+    {
+      "id": "G12S_Islamic",
+      "status": "available",
+      "title": "التربية الإسلامية – البكالوريا العلمي",
+      "subject": "التربية الإسلامية",
+      "grade": "G12S",
+      "family": "religion",
+      "version": 2,
+      "date": "2026-12-12"
+    },
+    {
+      "id": "G12S_Math1",
+      "status": "available",
+      "title": "الرياضيات – الجزء الأول – البكالوريا العلمي",
+      "subject": "الرياضيات – الجزء الأول",
+      "grade": "G12S",
+      "family": "math",
+      "version": 1,
+      "date": "2026-12-10"
+    },
+    {
+      "id": "G12S_IslamicGuide",
+      "status": "available",
+      "title": "التربية الإسلامية – البكالوريا العلمي",
+      "subject": "التربية الإسلامية",
+      "grade": "G12S",
+      "family": "religion",
+      "version": 2,
+      "date": "2026-12-11"
+    },
+    {
+      "id": "G12S_Math2",
+      "status": "available",
+      "title": "الرياضيات – الجزء الثاني",
+      "subject": "الرياضيات – الجزء الثاني",
+      "grade": "G12S",
+      "family": "math",
+      "version": 2,
+      "date": "2026-12-14",
+      "min_teacher": 15,
+      "specialist_reviewed": false
+    }
+  ],
+  "families": [
+    {
+      "id": "math",
+      "label": "رياضيات"
+    },
+    {
+      "id": "physics",
+      "label": "فيزياء"
+    },
+    {
+      "id": "chemistry",
+      "label": "كيمياء"
+    },
+    {
+      "id": "biology",
+      "label": "علوم وأحياء"
+    },
+    {
+      "id": "language",
+      "label": "لغات"
+    },
+    {
+      "id": "social",
+      "label": "اجتماعيات"
+    },
+    {
+      "id": "religion",
+      "label": "تربية دينية"
+    },
+    {
+      "id": "other",
+      "label": "أخرى"
+    }
+  ],
+  "gemini_model": "gemini-3.5-flash"
+}

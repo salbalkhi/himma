@@ -1,0 +1,238 @@
+{
+  "format": "himma-store-grade",
+  "format_version": 1,
+  "grade": "G12S",
+  "packages": [
+    {
+      "id": "G12S_English",
+      "status": "available",
+      "price": "free",
+      "title": "اللغة الإنكليزية – البكالوريا العلمي",
+      "grade": "G12S",
+      "family": "language",
+      "subject": "اللغة الإنكليزية",
+      "units": [
+        "Unit 1: Life Choices",
+        "Unit 2: Success",
+        "Unit 3: Medicine",
+        "Unit 4: Engineering",
+        "Unit 5: Civil Rights"
+      ],
+      "pages": [
+        8,
+        58
+      ],
+      "mcq": 200,
+      "essay": 5,
+      "version": 3,
+      "content_id": "0e75befc1a5f009f7765a4fa24ff3dca0ed50d9869b2a7c2cf4760024e9ab443",
+      "date": "2026-12-10",
+      "size": 88019,
+      "sha256": "2017f6ae54da4b5be0d0e74b0217dd191fbf7ce92883defd2400ec516f1e8fee",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_English-v3/G12S_English-v3.himma"
+    },
+    {
+      "id": "G12S_French",
+      "status": "available",
+      "price": "free",
+      "title": "اللغة الفرنسية – البكالوريا العلمي",
+      "grade": "G12S",
+      "family": "language",
+      "subject": "اللغة الفرنسية",
+      "units": [
+        "Unité 1 : On fête ensemble…",
+        "Unité 2 : Chacun pour tous",
+        "Unité 3 : Le salon, un espace culturel",
+        "Unité 4 : La femme dans la littérature"
+      ],
+      "pages": [
+        6,
+        76
+      ],
+      "mcq": 160,
+      "essay": 8,
+      "version": 3,
+      "content_id": "ba5435ca2ccbf6367ef4f82805bcbe1c462689c5f56f23775aaed744e1f8fb54",
+      "date": "2026-12-10",
+      "size": 98332,
+      "sha256": "c5c586481cb1764228974def210a4a09222662afea15f90257535364c3f38257",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_French-v3/G12S_French-v3.himma"
+    },
+    {
+      "id": "G12S_Physics",
+      "status": "available",
+      "price": "free",
+      "title": "الفيزياء – البكالوريا العلمي",
+      "grade": "G12S",
+      "family": "physics",
+      "subject": "الفيزياء",
+      "units": [
+        "الحركة والتحريك",
+        "الكهرباء والمغناطيسية"
+      ],
+      "pages": [
+        3,
+        131
+      ],
+      "mcq": 170,
+      "essay": 9,
+      "version": 1,
+      "content_id": "440055eaa889b1c0d1d2b0d1ff3492b04a140631000e2cb6e330b1b15924ccb9",
+      "date": "2026-12-08",
+      "size": 83862,
+      "sha256": "bcd04f9a19525424ab6108e3362ad1e9329424a22599e3938579b5adab61212c",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Physics-v1/G12S_Physics-v1.himma"
+    },
+    {
+      "id": "G12S_Islamic",
+      "status": "available",
+      "price": "free",
+      "title": "التربية الإسلامية – البكالوريا العلمي",
+      "grade": "G12S",
+      "family": "religion",
+      "subject": "التربية الإسلامية",
+      "units": [
+        "القرآن الكريم (التلاوة والاستحفاظ)",
+        "الحديث النبوي الشريف",
+        "التربية الإنسانية",
+        "التربية الأسرية والاجتماعية",
+        "السيرة النبوية والأعلام"
+      ],
+      "pages": [
+        8,
+        159
+      ],
+      "mcq": 180,
+      "essay": 8,
+      "version": 2,
+      "content_id": "59d78f88a753e92003a4fd1884b2157abac4a5396d8ca732d8b66f027c32095b",
+      "date": "2026-12-12",
+      "size": 117565,
+      "sha256": "af9520d4cc15df2f064c173bbe75d02d3099c665efd5a15ddbfbb9be2f68856e",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Islamic-v2/G12S_Islamic-v2.himma"
+    },
+    {
+      "id": "G12S_Math1",
+      "status": "available",
+      "price": "free",
+      "title": "الرياضيات – الجزء الأول – البكالوريا العلمي",
+      "grade": "G12S",
+      "family": "math",
+      "subject": "الرياضيات – الجزء الأول",
+      "units": [
+        "تذكرة بالمتتاليات، والإثبات بالتدريج",
+        "التوابع: النهايات والاستمرار",
+        "التوابع: الاشتقاق",
+        "نهاية متتالية",
+        "التابع اللوغاريتمي"
+      ],
+      "pages": [
+        12,
+        146
+      ],
+      "mcq": 210,
+      "essay": 6,
+      "version": 1,
+      "content_id": "75616bdced051d3194f49a22462e1a70347dd26cf6ac30d9e5b22225761c32c4",
+      "date": "2026-12-10",
+      "size": 86381,
+      "sha256": "cecc84ba798d306e071428645c17b24b3a05e88c5a8dfa3b4e3a7d21d1c2b4ca",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Math1-v1/G12S_Math1-v1.himma"
+    },
+    {
+      "id": "G12S_IslamicGuide",
+      "status": "available",
+      "price": "free",
+      "title": "التربية الإسلامية – البكالوريا العلمي",
+      "grade": "G12S",
+      "family": "religion",
+      "subject": "التربية الإسلامية",
+      "units": [
+        "القرآن الكريم (التلاوة والاستحفاظ)",
+        "الحديث النبوي الشريف",
+        "التربية الإنسانية",
+        "التربية الأسرية والاجتماعية",
+        "التربية الاقتصادية والمالية",
+        "العلاقات الدولية",
+        "السيرة النبوية والأعلام"
+      ],
+      "pages": [
+        1,
+        235
+      ],
+      "mcq": 487,
+      "essay": 74,
+      "version": 2,
+      "content_id": "70092185e435be654606ccace6afe46dc293e576f32ae83dce37658f76a55708",
+      "date": "2026-12-11",
+      "size": 339265,
+      "sha256": "5850810525dca383cecf76313092c591d3014a3c6a50edcd968ca54dfd5a8775",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_IslamicGuide-v2/G12S_IslamicGuide-v2.himma"
+    },
+    {
+      "id": "G12S_Math2",
+      "status": "available",
+      "price": "free",
+      "title": "الرياضيات – الجزء الثاني",
+      "grade": "G12S",
+      "family": "math",
+      "subject": "الرياضيات – الجزء الثاني",
+      "units": [
+        "الأشعة في الفراغ",
+        "الجداء السلمي في الفراغ"
+      ],
+      "pages": [
+        6,
+        63
+      ],
+      "book_pages": 196,
+      "review": [
+        {
+          "kind": "auto",
+          "reviewer": "محرك الحزم",
+          "scope": "الحزمة كاملة",
+          "result": "0 أخطاء و0 تحذيرات في 133 سؤالاً؛ المستويات 20/51/29 (الهدف 20/50/30)؛ الأنماط 51/15/14/20 (الهدف 50/15/15/20)"
+        },
+        {
+          "version": 1,
+          "date": "2026-12-11",
+          "kind": "ai",
+          "reviewer": "Claude (وكيلا مراجعة مستقلان)",
+          "scope": "الوحدة الأولى (ص 6–37)",
+          "result": "صُحّحت كل الملاحظات، ودُقّق كل مفتاح بالتعويض"
+        },
+        {
+          "version": 1,
+          "date": "2026-12-12",
+          "kind": "ai",
+          "reviewer": "Claude (مراجعتان مستقلتان)",
+          "scope": "الوحدة الثانية (ص 38–63)",
+          "result": "صُحّحت كل الملاحظات، ومفاتيح الصيغ كلها صحيحة"
+        }
+      ],
+      "specialist_reviewed": false,
+      "mcq": 104,
+      "essay": 3,
+      "version": 2,
+      "content_id": "2b2c4034f932bcc973a0a6b64e14a751bcd13a67907875a795daa31664fedb9d",
+      "date": "2026-12-14",
+      "size": 338546,
+      "sha256": "c0705fab9c3e6e026587c9dc1b3589d983b694396baaf7fc7c394723324b555a",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Math2-v2/G12S_Math2-v2.himma",
+      "numeric": 26,
+      "min_teacher": 15,
+      "changes": "تحديث الاسم أو سجل المراجعة.",
+      "history": [
+        {
+          "version": 2,
+          "date": "2026-12-14",
+          "changes": "تحديث الاسم أو سجل المراجعة."
+        },
+        {
+          "version": 1,
+          "date": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

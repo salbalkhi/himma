@@ -1,0 +1,91 @@
+{
+  "format": "himma-store-grade",
+  "format_version": 1,
+  "grade": "G9",
+  "packages": [
+    {
+      "id": "G9_Algebra",
+      "status": "available",
+      "price": "free",
+      "title": "الرياضيات – الجبر – التاسع الأساسي",
+      "grade": "G9",
+      "family": "math",
+      "subject": "الرياضيات – الجبر",
+      "units": [
+        "الأعداد والكسور",
+        "قوى الأعداد العادية - الحساب بالرموز",
+        "معادلات ومتراجحات",
+        "جمل المعادلات"
+      ],
+      "pages": [
+        6,
+        76
+      ],
+      "mcq": 170,
+      "essay": 8,
+      "version": 1,
+      "content_id": "abed3a067ba1f3ea26b3eab8449f673583a0abdf218dfe029dc0a0a3bb8ef9ac",
+      "date": "2026-12-08",
+      "size": 256192,
+      "sha256": "31a8ece506a5cdaa6aef76bf8d34694ef6bc6d39144828e03ec329bf08e9cd51",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Algebra-v1/G9_Algebra-v1.himma"
+    },
+    {
+      "id": "G9_Geometry",
+      "status": "available",
+      "price": "free",
+      "title": "الرياضيات – الهندسة – التاسع الأساسي",
+      "grade": "G9",
+      "family": "math",
+      "subject": "الرياضيات – الهندسة",
+      "units": [
+        "النسب المثلثية لزاوية حادة",
+        "مبرهنة النسب الثلاث",
+        "الزوايا والمضلعات في الدائرة، المضلعات المنتظمة",
+        "مجسمات ومقاطع"
+      ],
+      "pages": [
+        4,
+        84
+      ],
+      "mcq": 228,
+      "essay": 12,
+      "version": 1,
+      "content_id": "c80793bb5bab8d83831a05413ba9588afd1450828b1979594f61194b09bc82da",
+      "date": "2026-12-08",
+      "size": 8887331,
+      "sha256": "3b6dda8b2887769755ec6e8dac0b7c453e914cd2f77ed988ecb337dbfe8d9e9b",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Geometry-v1/G9_Geometry-v1.himma"
+    },
+    {
+      "id": "G9_Islamic",
+      "status": "available",
+      "price": "free",
+      "title": "التربية الإسلامية – التاسع الأساسي",
+      "grade": "G9",
+      "family": "religion",
+      "subject": "التربية الإسلامية",
+      "units": [
+        "القرآن الكريم (تلاوة)",
+        "القرآن الكريم (استحفاظ)",
+        "الحديث النبوي الشريف",
+        "العقيدة الإسلامية",
+        "العبادات",
+        "الأخلاق والتهذيب",
+        "السيرة النبوية والأعلام"
+      ],
+      "pages": [
+        8,
+        127
+      ],
+      "mcq": 140,
+      "essay": 7,
+      "version": 1,
+      "content_id": "9749d1e6e3a96f49934c980e50b4bc1a97f2612c3013b85c167d1ee442004f9d",
+      "date": "2026-12-09",
+      "size": 100987,
+      "sha256": "bd724467a5b58b3d507b7bae699c6b36879c1e3951b3471722bb5b06802450d9",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Islamic-v1/G9_Islamic-v1.himma"
+    }
+  ]
+}
