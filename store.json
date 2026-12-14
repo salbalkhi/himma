@@ -264,7 +264,7 @@
       "id": "G12S_Math1",
       "status": "available",
       "price": "free",
-      "title": "الرياضيات – الجزء الأول – البكالوريا العلمي",
+      "title": "الرياضيات – الجزء الأول",
       "grade": "G12S",
       "family": "math",
       "subject": "الرياضيات – الجزء الأول",
@@ -279,14 +279,36 @@
         12,
         146
       ],
+      "book_pages": 232,
+      "review": [
+        {
+          "kind": "auto",
+          "reviewer": "محرك الحزم",
+          "scope": "الحزمة كاملة",
+          "result": "0 أخطاء و0 تحذيرات في 216 سؤالاً؛ المستويات 19/49/32 (الهدف 20/50/30)؛ الأنماط 51/15/14/19 (الهدف 50/15/15/20)"
+        }
+      ],
+      "specialist_reviewed": false,
       "mcq": 210,
       "essay": 6,
-      "version": 1,
+      "version": 2,
       "content_id": "75616bdced051d3194f49a22462e1a70347dd26cf6ac30d9e5b22225761c32c4",
-      "date": "2026-12-10",
-      "size": 86381,
-      "sha256": "cecc84ba798d306e071428645c17b24b3a05e88c5a8dfa3b4e3a7d21d1c2b4ca",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Math1-v1/G12S_Math1-v1.himma"
+      "date": "2026-12-14",
+      "size": 86509,
+      "sha256": "547aba11f8d774ac9858d13d6e6a5392d42bf955ac09bdf0fda69b6dfaefddc7",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Math1-v2/G12S_Math1-v2.himma",
+      "changes": "تحديث الاسم أو سجل المراجعة.",
+      "history": [
+        {
+          "version": 2,
+          "date": "2026-12-14",
+          "changes": "تحديث الاسم أو سجل المراجعة."
+        },
+        {
+          "version": 1,
+          "date": "2026-12-10"
+        }
+      ]
     },
     {
       "id": "G12S_IslamicGuide",
