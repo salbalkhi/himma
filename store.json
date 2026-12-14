@@ -181,20 +181,27 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 240 سؤالاً؛ المستويات 20/50/30 (الهدف 20/50/30)؛ الأنماط 50/15/15/20 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 271 سؤالاً؛ المستويات 20/49/31 (الهدف 20/50/30)؛ الأنماط 51/15/13/21 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
       "mcq": 228,
-      "essay": 12,
-      "version": 2,
-      "content_id": "c80793bb5bab8d83831a05413ba9588afd1450828b1979594f61194b09bc82da",
+      "essay": 16,
+      "version": 3,
+      "content_id": "a45f03f3255dbbbbd21b75e8f55dd296d2e02b6d9412b598b9a0a051f6649243",
       "date": "2026-12-14",
-      "size": 8887441,
-      "sha256": "3d17d9048445468448f7858f7d06d1ae985c1030e0586faa5d958d846be9026e",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Geometry-v2/G9_Geometry-v2.himma",
-      "changes": "تحديث الاسم أو سجل المراجعة.",
+      "size": 9089873,
+      "sha256": "451c1d1bf605bf3504ad009bba589af49295ead4a382c4ce53eeebbcd3a3a06a",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Geometry-v3/G9_Geometry-v3.himma",
+      "numeric": 27,
+      "min_teacher": 15,
+      "changes": "271 سؤالاً (كانت 240).",
       "history": [
+        {
+          "version": 3,
+          "date": "2026-12-14",
+          "changes": "271 سؤالاً (كانت 240)."
+        },
         {
           "version": 2,
           "date": "2026-12-14",
