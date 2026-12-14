@@ -13,7 +13,7 @@
       "id": "G12S",
       "label": "البكالوريا العلمي",
       "file": "store-G12S.json",
-      "rev": "7f4a790bd4f20867",
+      "rev": "9285e1a90ab6dea4",
       "count": 7
     }
   ],
@@ -63,12 +63,13 @@
     {
       "id": "G12S_Physics",
       "status": "available",
-      "title": "الفيزياء – البكالوريا العلمي",
+      "title": "الفيزياء",
       "subject": "الفيزياء",
       "grade": "G12S",
       "family": "physics",
-      "version": 1,
-      "date": "2026-12-08"
+      "version": 2,
+      "date": "2026-12-14",
+      "specialist_reviewed": false
     },
     {
       "id": "G9_Islamic",

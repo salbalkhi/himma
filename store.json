@@ -159,7 +159,7 @@
       "id": "G12S_Physics",
       "status": "available",
       "price": "free",
-      "title": "الفيزياء – البكالوريا العلمي",
+      "title": "الفيزياء",
       "grade": "G12S",
       "family": "physics",
       "subject": "الفيزياء",
@@ -171,14 +171,36 @@
         3,
         131
       ],
+      "book_pages": 268,
+      "review": [
+        {
+          "kind": "auto",
+          "reviewer": "محرك الحزم",
+          "scope": "الحزمة كاملة",
+          "result": "0 أخطاء و0 تحذيرات في 179 سؤالاً؛ المستويات 19/50/31 (الهدف 20/50/30)؛ الأنماط 51/15/14/20 (الهدف 50/15/15/20)"
+        }
+      ],
+      "specialist_reviewed": false,
       "mcq": 170,
       "essay": 9,
-      "version": 1,
+      "version": 2,
       "content_id": "440055eaa889b1c0d1d2b0d1ff3492b04a140631000e2cb6e330b1b15924ccb9",
-      "date": "2026-12-08",
-      "size": 83862,
-      "sha256": "bcd04f9a19525424ab6108e3362ad1e9329424a22599e3938579b5adab61212c",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Physics-v1/G12S_Physics-v1.himma"
+      "date": "2026-12-14",
+      "size": 83964,
+      "sha256": "a182c991e8f4f01da1a2af647838d4999415b771f06e2e4637b3aada438f9c07",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Physics-v2/G12S_Physics-v2.himma",
+      "changes": "تحديث الاسم أو سجل المراجعة.",
+      "history": [
+        {
+          "version": 2,
+          "date": "2026-12-14",
+          "changes": "تحديث الاسم أو سجل المراجعة."
+        },
+        {
+          "version": 1,
+          "date": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "G9_Islamic",
