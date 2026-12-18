@@ -570,6 +570,51 @@
           "changes": "الإصدار الأول: الصفحات 3–37، 119 سؤالاً."
         }
       ]
+    },
+    {
+      "id": "G12S_Chemistry",
+      "status": "available",
+      "price": "free",
+      "title": "الكيمياء",
+      "grade": "G12S",
+      "family": "chemistry",
+      "subject": "الكيمياء",
+      "units": [
+        "الكيمياء النّوويّة"
+      ],
+      "pages": [
+        3,
+        19
+      ],
+      "book_pages": 184,
+      "review": [
+        {
+          "kind": "auto",
+          "reviewer": "محرك الحزم",
+          "scope": "الحزمة كاملة",
+          "result": "0 أخطاء و0 تحذيرات في 30 سؤالاً؛ المستويات 20/50/30 (الهدف 20/50/30)؛ الأنماط 50/17/13/20 (الهدف 50/15/15/20)"
+        }
+      ],
+      "specialist_reviewed": false,
+      "mcq": 20,
+      "essay": 1,
+      "version": 1,
+      "content_id": "88bb2771b5f5f696125649ef3dff1d25533f0430d3d046d00f315592c6dffdd9",
+      "date": "2026-12-18",
+      "size": 335582,
+      "sha256": "72a90fc22ea704d6aaefa5d7178ff492214ad22e9f1468f90301adfd7bdd97b7",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Chemistry-v1/G12S_Chemistry-v1.himma",
+      "numeric": 6,
+      "min_teacher": 46,
+      "truefalse": 3,
+      "changes": "الإصدار الأول: الصفحات 3–19، 30 سؤالاً.",
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-18",
+          "changes": "الإصدار الأول: الصفحات 3–19، 30 سؤالاً."
+        }
+      ]
     }
   ],
   "families": [
