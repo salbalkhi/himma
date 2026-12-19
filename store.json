@@ -580,11 +580,12 @@
       "family": "chemistry",
       "subject": "الكيمياء",
       "units": [
-        "الكيمياء النّوويّة"
+        "الكيمياء النّوويّة",
+        "الغازات"
       ],
       "pages": [
         3,
-        19
+        37
       ],
       "book_pages": 184,
       "review": [
@@ -592,23 +593,28 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 30 سؤالاً؛ المستويات 20/50/30 (الهدف 20/50/30)؛ الأنماط 50/17/13/20 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 60 سؤالاً؛ المستويات 20/50/30 (الهدف 20/50/30)؛ الأنماط 50/17/13/20 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
-      "mcq": 20,
-      "essay": 1,
-      "version": 1,
-      "content_id": "88bb2771b5f5f696125649ef3dff1d25533f0430d3d046d00f315592c6dffdd9",
-      "date": "2026-12-18",
-      "size": 335582,
-      "sha256": "72a90fc22ea704d6aaefa5d7178ff492214ad22e9f1468f90301adfd7bdd97b7",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Chemistry-v1/G12S_Chemistry-v1.himma",
-      "numeric": 6,
+      "mcq": 40,
+      "essay": 2,
+      "version": 2,
+      "content_id": "19f44f63b147c9ad29c2d31e49e56b498b9e371f7e29da3c9554df191f28cd1e",
+      "date": "2026-12-19",
+      "size": 913859,
+      "sha256": "3ee2a7a1f422c7047cf7a369b140fd75badff77275453497bab2b64e39e78b86",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Chemistry-v2/G12S_Chemistry-v2.himma",
+      "numeric": 12,
       "min_teacher": 46,
-      "truefalse": 3,
-      "changes": "الإصدار الأول: الصفحات 3–19، 30 سؤالاً.",
+      "truefalse": 6,
+      "changes": "أُضيفت: الغازات؛ الصفحات 3–37 (كانت 3–19)؛ 60 سؤالاً (كانت 30).",
       "history": [
+        {
+          "version": 2,
+          "date": "2026-12-19",
+          "changes": "أُضيفت: الغازات؛ الصفحات 3–37 (كانت 3–19)؛ 60 سؤالاً (كانت 30)."
+        },
         {
           "version": 1,
           "date": "2026-12-18",
