@@ -416,6 +416,59 @@
           "changes": "الإصدار الأول: الصفحات 3–19، 30 سؤالاً."
         }
       ]
+    },
+    {
+      "id": "G12S_EnglishWriting",
+      "status": "available",
+      "price": "free",
+      "title": "مواضيع التعبير – اللغة الإنكليزية",
+      "grade": "G12S",
+      "family": "language",
+      "subject": "اللغة الإنكليزية",
+      "units": [
+        "Unit 1: Life Choices",
+        "Unit 2: Success",
+        "Unit 3: Medicine",
+        "Unit 4: Engineering",
+        "Unit 5: Civil Rights",
+        "Unit 6: The United Nations",
+        "Unit 7: Microorganisms",
+        "Unit 8: The Human Body",
+        "Unit 9: Citizenship",
+        "Unit 10: Culture Shock",
+        "Unit 11: Artificial Intelligence",
+        "Unit 12: Digital Literacy"
+      ],
+      "pages": [
+        8,
+        123
+      ],
+      "book_pages": 128,
+      "review": [
+        {
+          "kind": "auto",
+          "reviewer": "محرك الحزم",
+          "scope": "الحزمة كاملة",
+          "result": "0 أخطاء و0 تحذيرات في 27 سؤالاً؛ المستويات 0/81/19 (الهدف 20/50/30)؛ الأنماط 100/0/0/0 (الهدف 50/15/15/20)"
+        }
+      ],
+      "specialist_reviewed": false,
+      "mcq": 0,
+      "essay": 27,
+      "version": 1,
+      "content_id": "e5eddf3130450468b198eab4294c1aff179098a7eb42074510599f6bcecf7e6a",
+      "date": "2026-12-19",
+      "size": 22445,
+      "sha256": "89e11a135b62e58f96169e2bc10c2250c6fdee87f988d1683c6f19f3672394af",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_EnglishWriting-v1/G12S_EnglishWriting-v1.himma",
+      "changes": "الإصدار الأول: الصفحات 8–123، 27 سؤالاً.",
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-19",
+          "changes": "الإصدار الأول: الصفحات 8–123، 27 سؤالاً."
+        }
+      ]
     }
   ]
 }
