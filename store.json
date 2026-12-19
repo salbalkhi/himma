@@ -680,6 +680,50 @@
           "changes": "الإصدار الأول: الصفحات 8–123، 27 سؤالاً."
         }
       ]
+    },
+    {
+      "id": "G12S_Biology",
+      "status": "available",
+      "price": "free",
+      "title": "علم الأحياء",
+      "grade": "G12S",
+      "family": "biology",
+      "subject": "علم الأحياء",
+      "units": [
+        "الوحدة الأولى"
+      ],
+      "pages": [
+        8,
+        65
+      ],
+      "book_pages": 287,
+      "review": [
+        {
+          "kind": "auto",
+          "reviewer": "محرك الحزم",
+          "scope": "الحزمة كاملة",
+          "result": "0 أخطاء و0 تحذيرات في 132 سؤالاً؛ المستويات 18/45/36 (الهدف 20/50/30)؛ الأنماط 55/14/14/18 (الهدف 50/15/15/20)"
+        }
+      ],
+      "specialist_reviewed": false,
+      "mcq": 96,
+      "essay": 12,
+      "version": 1,
+      "content_id": "e03520eacf2c36fd5eee40151f896d29143a924374fb7dc407a7e837e651b608",
+      "date": "2026-12-19",
+      "size": 955709,
+      "sha256": "293551f4e1302d3e71f6b991edfdb172787ad5eac87fc4b0cf8e77cafc92ebc0",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Biology-v1/G12S_Biology-v1.himma",
+      "truefalse": 24,
+      "min_teacher": 46,
+      "changes": "الإصدار الأول: الصفحات 8–65، 132 سؤالاً.",
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-19",
+          "changes": "الإصدار الأول: الصفحات 8–65، 132 سؤالاً."
+        }
+      ]
     }
   ],
   "families": [
