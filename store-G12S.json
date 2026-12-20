@@ -376,11 +376,12 @@
       "subject": "الكيمياء",
       "units": [
         "الكيمياء النّوويّة",
-        "الغازات"
+        "الغازات",
+        "حركيّة التّفاعلات الكيميائيّة"
       ],
       "pages": [
         3,
-        37
+        75
       ],
       "book_pages": 184,
       "review": [
@@ -388,23 +389,28 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 60 سؤالاً؛ المستويات 20/50/30 (الهدف 20/50/30)؛ الأنماط 50/17/13/20 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 167 سؤالاً؛ المستويات 16/46/39 (الهدف 20/50/30)؛ الأنماط 49/17/11/23 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
-      "mcq": 40,
-      "essay": 2,
-      "version": 2,
-      "content_id": "19f44f63b147c9ad29c2d31e49e56b498b9e371f7e29da3c9554df191f28cd1e",
-      "date": "2026-12-19",
-      "size": 913859,
-      "sha256": "3ee2a7a1f422c7047cf7a369b140fd75badff77275453497bab2b64e39e78b86",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Chemistry-v2/G12S_Chemistry-v2.himma",
-      "numeric": 12,
+      "mcq": 87,
+      "essay": 42,
+      "version": 3,
+      "content_id": "d70a74bb1eccad45366715441e089b6c5b515a1febb539d5ba05955f9e3677ed",
+      "date": "2026-12-20",
+      "size": 1605502,
+      "sha256": "c05cda43bfe0a7740525342084c845773a094dbc0c5bab9dff1943da0a330e61",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Chemistry-v3/G12S_Chemistry-v3.himma",
+      "numeric": 25,
       "min_teacher": 46,
-      "truefalse": 6,
-      "changes": "أُضيفت: الغازات؛ الصفحات 3–37 (كانت 3–19)؛ 60 سؤالاً (كانت 30).",
+      "truefalse": 13,
+      "changes": "أُضيفت: حركيّة التّفاعلات الكيميائيّة؛ الصفحات 3–75 (كانت 3–37)؛ 167 سؤالاً (كانت 60).",
       "history": [
+        {
+          "version": 3,
+          "date": "2026-12-20",
+          "changes": "أُضيفت: حركيّة التّفاعلات الكيميائيّة؛ الصفحات 3–75 (كانت 3–37)؛ 167 سؤالاً (كانت 60)."
+        },
         {
           "version": 2,
           "date": "2026-12-19",

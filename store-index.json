@@ -13,7 +13,7 @@
       "id": "G12S",
       "label": "البكالوريا العلمي",
       "file": "store-G12S.json",
-      "rev": "d2b9c49133c334f9",
+      "rev": "c5a7387e4f7ba367",
       "count": 10
     }
   ],
@@ -149,8 +149,8 @@
       "subject": "الكيمياء",
       "grade": "G12S",
       "family": "chemistry",
-      "version": 2,
-      "date": "2026-12-19",
+      "version": 3,
+      "date": "2026-12-20",
       "min_teacher": 46,
       "specialist_reviewed": false
     },
