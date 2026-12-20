@@ -214,6 +214,51 @@
           "changes": "الإصدار الأول: الصفحات 3–37، 119 سؤالاً."
         }
       ]
+    },
+    {
+      "id": "G9_Physics",
+      "status": "available",
+      "price": "free",
+      "title": "الفيزياء",
+      "grade": "G9",
+      "family": "physics",
+      "subject": "الفيزياء",
+      "units": [
+        "الكهرباء والمغناطيسيّة"
+      ],
+      "pages": [
+        3,
+        26
+      ],
+      "book_pages": 94,
+      "review": [
+        {
+          "kind": "auto",
+          "reviewer": "محرك الحزم",
+          "scope": "الحزمة كاملة",
+          "result": "0 أخطاء و0 تحذيرات في 120 سؤالاً؛ المستويات 20/50/30 (الهدف 20/50/30)؛ الأنماط 50/15/15/20 (الهدف 50/15/15/20)"
+        }
+      ],
+      "specialist_reviewed": false,
+      "mcq": 83,
+      "essay": 4,
+      "version": 1,
+      "content_id": "d785aa5cea34b6de20b9ec8f53e02757eda338b85220bd5d9495471e6c32b179",
+      "date": "2026-12-20",
+      "size": 495335,
+      "sha256": "dff60041de7e2d0b03d7388a29255abe3413cdaa38336dedc05706e43ce1c518",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Physics-v1/G9_Physics-v1.himma",
+      "numeric": 16,
+      "min_teacher": 46,
+      "truefalse": 17,
+      "changes": "الإصدار الأول: الصفحات 3–26، 120 سؤالاً.",
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-20",
+          "changes": "الإصدار الأول: الصفحات 3–26، 120 سؤالاً."
+        }
+      ]
     }
   ]
 }
