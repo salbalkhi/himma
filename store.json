@@ -287,22 +287,27 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 202 سؤالاً؛ المستويات 20/54/26 (الهدف 20/50/30)؛ الأنماط 56/13/13/17 (الهدف 50/15/15/20)؛ الآيات منقولة آلياً من المصدر العثماني ومطابَقة حرفاً بحرف"
+          "result": "0 أخطاء و0 تحذيرات في 228 سؤالاً؛ المستويات 23/53/25 (الهدف 20/50/30)؛ الأنماط 58/13/13/17 (الهدف 50/15/15/20)؛ الآيات منقولة آلياً من المصدر العثماني ومطابَقة حرفاً بحرف"
         }
       ],
       "specialist_reviewed": false,
-      "mcq": 163,
-      "essay": 27,
-      "version": 4,
-      "content_id": "8fa3de0b3bd674441530ca281260b30f5ebcd9656b913152b525ef48f0fb0580",
+      "mcq": 172,
+      "essay": 38,
+      "version": 5,
+      "content_id": "91cb431c6def92f26bf29c827f475e76d8f5c619d9337762025e6f4699c653ba",
       "date": "2026-12-21",
-      "size": 129254,
-      "sha256": "2160fff062739ceade46cfd39bc89c6aa85ae9ced1a834abbe22e2dbafc84cce",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Islamic-v4/G9_Islamic-v4.himma",
-      "truefalse": 12,
+      "size": 140751,
+      "sha256": "2dab836097a97dd5ba0d9d5ff6daec1ed1aea0591b218e240a63d2fc7a7c5b57",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Islamic-v5/G9_Islamic-v5.himma",
+      "truefalse": 18,
       "min_teacher": 46,
-      "changes": "202 سؤالاً (كانت 173).",
+      "changes": "228 سؤالاً (كانت 202).",
       "history": [
+        {
+          "version": 5,
+          "date": "2026-12-21",
+          "changes": "228 سؤالاً (كانت 202)."
+        },
         {
           "version": 4,
           "date": "2026-12-21",
