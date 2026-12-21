@@ -549,16 +549,21 @@
       "specialist_reviewed": false,
       "mcq": 304,
       "essay": 33,
-      "version": 3,
-      "content_id": "c1460e04da97d83af487c201f910a76bdc0b86eb9f81e2826751863beffeba88",
+      "version": 4,
+      "content_id": "bfdc24594a17a97573edfd4afab4ba43126e6b8a349cd0fec3d361a46f2e79ce",
       "date": "2026-12-21",
-      "size": 240220,
-      "sha256": "b6827ad63931c820a49484fbdd860355e69a35fbc29be233570c983c902dff6b",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Arabic-v3/G12S_Arabic-v3.himma",
+      "size": 240588,
+      "sha256": "f6e2c9f9e9f6d02e12b18a7b256e7d39d9bd2ff663252920f2c17e02c691876f",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Arabic-v4/G12S_Arabic-v4.himma",
       "truefalse": 36,
       "min_teacher": 46,
-      "changes": "أُضيفت: فنّ الرواية؛ الصفحات 3–56 (كانت 3–37)؛ 373 سؤالاً (كانت 276).",
+      "changes": "تصحيحات في الأسئلة.",
       "history": [
+        {
+          "version": 4,
+          "date": "2026-12-21",
+          "changes": "تصحيحات في الأسئلة."
+        },
         {
           "version": 3,
           "date": "2026-12-21",
