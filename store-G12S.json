@@ -530,11 +530,12 @@
       "subject": "اللغة العربية",
       "units": [
         "قضايا وطنيّة وقوميّة",
-        "الغربة والاغتراب في الأدب المهجريّ"
+        "الغربة والاغتراب في الأدب المهجريّ",
+        "فنّ الرواية"
       ],
       "pages": [
         3,
-        37
+        56
       ],
       "book_pages": 110,
       "review": [
@@ -542,22 +543,27 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 276 سؤالاً؛ المستويات 18/51/31 (الهدف 20/50/30)؛ الأنماط 53/14/13/20 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 373 سؤالاً؛ المستويات 18/51/31 (الهدف 20/50/30)؛ الأنماط 53/14/14/20 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
-      "mcq": 224,
-      "essay": 26,
-      "version": 2,
-      "content_id": "fa2ff8604f6aab2373c10e33cd4e2754480b8b4dc326e9823a796efe08b7e232",
+      "mcq": 304,
+      "essay": 33,
+      "version": 3,
+      "content_id": "c1460e04da97d83af487c201f910a76bdc0b86eb9f81e2826751863beffeba88",
       "date": "2026-12-21",
-      "size": 180678,
-      "sha256": "8dfa5a975c28220c5f0cbe7ec376f73c141a084d91d3e89f8122a3384a8992e7",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Arabic-v2/G12S_Arabic-v2.himma",
-      "truefalse": 26,
+      "size": 240220,
+      "sha256": "b6827ad63931c820a49484fbdd860355e69a35fbc29be233570c983c902dff6b",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Arabic-v3/G12S_Arabic-v3.himma",
+      "truefalse": 36,
       "min_teacher": 46,
-      "changes": "أُضيفت: الغربة والاغتراب في الأدب المهجريّ؛ الصفحات 3–37 (كانت 3–17)؛ 276 سؤالاً (كانت 110).",
+      "changes": "أُضيفت: فنّ الرواية؛ الصفحات 3–56 (كانت 3–37)؛ 373 سؤالاً (كانت 276).",
       "history": [
+        {
+          "version": 3,
+          "date": "2026-12-21",
+          "changes": "أُضيفت: فنّ الرواية؛ الصفحات 3–56 (كانت 3–37)؛ 373 سؤالاً (كانت 276)."
+        },
         {
           "version": 2,
           "date": "2026-12-21",
