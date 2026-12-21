@@ -252,11 +252,12 @@
       "family": "physics",
       "subject": "الفيزياء",
       "units": [
-        "الكهرباء والمغناطيسيّة"
+        "الكهرباء والمغناطيسيّة",
+        "الميكانيك والطاقة"
       ],
       "pages": [
         3,
-        26
+        78
       ],
       "book_pages": 94,
       "review": [
@@ -264,23 +265,28 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 120 سؤالاً؛ المستويات 20/50/30 (الهدف 20/50/30)؛ الأنماط 50/15/15/20 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 310 سؤالاً؛ المستويات 20/50/30 (الهدف 20/50/30)؛ الأنماط 50/15/15/20 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
-      "mcq": 83,
-      "essay": 4,
-      "version": 1,
-      "content_id": "d785aa5cea34b6de20b9ec8f53e02757eda338b85220bd5d9495471e6c32b179",
-      "date": "2026-12-20",
-      "size": 495335,
-      "sha256": "dff60041de7e2d0b03d7388a29255abe3413cdaa38336dedc05706e43ce1c518",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Physics-v1/G9_Physics-v1.himma",
-      "numeric": 16,
+      "mcq": 211,
+      "essay": 9,
+      "version": 2,
+      "content_id": "8536974ae9d6556aacdb21c679e054b768caa610df9c8886504ca7f425bbafc4",
+      "date": "2026-12-21",
+      "size": 907289,
+      "sha256": "625717a0bdbf95eed353376f2d5fbece887b84a54413619e3c6f321882976ff9",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Physics-v2/G9_Physics-v2.himma",
+      "numeric": 54,
       "min_teacher": 46,
-      "truefalse": 17,
-      "changes": "الإصدار الأول: الصفحات 3–26، 120 سؤالاً.",
+      "truefalse": 36,
+      "changes": "أُضيفت: الميكانيك والطاقة؛ الصفحات 3–78 (كانت 3–26)؛ 310 سؤالاً (كانت 120).",
       "history": [
+        {
+          "version": 2,
+          "date": "2026-12-21",
+          "changes": "أُضيفت: الميكانيك والطاقة؛ الصفحات 3–78 (كانت 3–26)؛ 310 سؤالاً (كانت 120)."
+        },
         {
           "version": 1,
           "date": "2026-12-20",
