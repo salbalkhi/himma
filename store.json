@@ -791,11 +791,12 @@
       "family": "language",
       "subject": "اللغة العربية",
       "units": [
-        "قضايا وطنيّة وقوميّة"
+        "قضايا وطنيّة وقوميّة",
+        "الغربة والاغتراب في الأدب المهجريّ"
       ],
       "pages": [
         3,
-        17
+        37
       ],
       "book_pages": 110,
       "review": [
@@ -803,22 +804,27 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 110 سؤالاً؛ المستويات 18/51/31 (الهدف 20/50/30)؛ الأنماط 53/14/14/20 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 276 سؤالاً؛ المستويات 18/51/31 (الهدف 20/50/30)؛ الأنماط 53/14/13/20 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
-      "mcq": 90,
-      "essay": 10,
-      "version": 1,
-      "content_id": "bd4e0e8e37287c303b4d4c1f27f10001b63be8b94d0d007e5e57b2e4f7c0389f",
+      "mcq": 224,
+      "essay": 26,
+      "version": 2,
+      "content_id": "fa2ff8604f6aab2373c10e33cd4e2754480b8b4dc326e9823a796efe08b7e232",
       "date": "2026-12-21",
-      "size": 73691,
-      "sha256": "7640911471b6f59a108d3d952b8bf22adbc83ca7dec773f1516abf0ac3a42ee4",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Arabic-v1/G12S_Arabic-v1.himma",
-      "truefalse": 10,
+      "size": 180678,
+      "sha256": "8dfa5a975c28220c5f0cbe7ec376f73c141a084d91d3e89f8122a3384a8992e7",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Arabic-v2/G12S_Arabic-v2.himma",
+      "truefalse": 26,
       "min_teacher": 46,
-      "changes": "الإصدار الأول: الصفحات 3–17، 110 سؤالاً.",
+      "changes": "أُضيفت: الغربة والاغتراب في الأدب المهجريّ؛ الصفحات 3–37 (كانت 3–17)؛ 276 سؤالاً (كانت 110).",
       "history": [
+        {
+          "version": 2,
+          "date": "2026-12-21",
+          "changes": "أُضيفت: الغربة والاغتراب في الأدب المهجريّ؛ الصفحات 3–37 (كانت 3–17)؛ 276 سؤالاً (كانت 110)."
+        },
         {
           "version": 1,
           "date": "2026-12-21",
