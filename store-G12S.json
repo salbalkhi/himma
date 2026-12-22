@@ -257,23 +257,28 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 343 سؤالاً؛ المستويات 14/54/32 (الهدف 20/50/30)؛ الأنماط 55/14/10/20 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 386 سؤالاً؛ المستويات 14/54/32 (الهدف 20/50/30)؛ الأنماط 55/14/10/20 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
-      "mcq": 234,
-      "essay": 103,
-      "version": 8,
-      "content_id": "895124556133a88e6b129acabb08516c93b45a73a1d821d328830ec90947ca6e",
+      "mcq": 255,
+      "essay": 116,
+      "version": 9,
+      "content_id": "d93c30feac4a109b41d843beba3a02c26bae91396bbc0dba64ca664fe4b78dde",
       "date": "2026-12-22",
-      "size": 750907,
-      "sha256": "0a104d3af92d8556a79adec656c3dcf990de8900af43f3eec4f158ae08d98d94",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Math1-v8/G12S_Math1-v8.himma",
-      "numeric": 3,
+      "size": 776872,
+      "sha256": "4c7132c1504387d234f32e758445b98852642dabae91208a16f633e0a35f4542",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Math1-v9/G12S_Math1-v9.himma",
+      "numeric": 8,
       "min_teacher": 46,
-      "truefalse": 3,
-      "changes": "343 سؤالاً (كانت 297).",
+      "truefalse": 7,
+      "changes": "386 سؤالاً (كانت 343).",
       "history": [
+        {
+          "version": 9,
+          "date": "2026-12-22",
+          "changes": "386 سؤالاً (كانت 343)."
+        },
         {
           "version": 8,
           "date": "2026-12-22",
