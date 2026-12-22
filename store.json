@@ -1037,6 +1037,51 @@
           "changes": "الإصدار الأول: الصفحات 4–111، 251 سؤالاً."
         }
       ]
+    },
+    {
+      "id": "G9_Chemistry",
+      "status": "available",
+      "price": "free",
+      "title": "الكيمياء",
+      "grade": "G9",
+      "family": "chemistry",
+      "subject": "الكيمياء",
+      "units": [
+        "الكيمياء اللّاعضويّة"
+      ],
+      "pages": [
+        95,
+        118
+      ],
+      "book_pages": 180,
+      "review": [
+        {
+          "kind": "auto",
+          "reviewer": "محرك الحزم",
+          "scope": "الحزمة كاملة",
+          "result": "0 أخطاء و0 تحذيرات في 92 سؤالاً؛ المستويات 20/50/30 (الهدف 20/50/30)؛ الأنماط 58/15/8/20 (الهدف 50/15/15/20)"
+        }
+      ],
+      "specialist_reviewed": false,
+      "mcq": 38,
+      "essay": 42,
+      "version": 1,
+      "content_id": "b7f81ec4698bc0aef16685277acea0029ac2e323afc9773e991d8fc6ad0ebb3c",
+      "date": "2026-12-22",
+      "size": 91192,
+      "sha256": "f70035fd9f562e0bec3582c679dbe6d98fa9ced5599ddc37927371711e2f9fb3",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Chemistry-v1/G9_Chemistry-v1.himma",
+      "numeric": 4,
+      "min_teacher": 46,
+      "truefalse": 8,
+      "changes": "الإصدار الأول: الصفحات 95–118، 92 سؤالاً.",
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-22",
+          "changes": "الإصدار الأول: الصفحات 95–118، 92 سؤالاً."
+        }
+      ]
     }
   ],
   "families": [

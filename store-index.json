@@ -6,8 +6,8 @@
       "id": "G9",
       "label": "التاسع الأساسي",
       "file": "store-G9.json",
-      "rev": "5caac35b8a2d4363",
-      "count": 6
+      "rev": "faf45bf22cfe76a3",
+      "count": 7
     },
     {
       "id": "G12S",
@@ -213,6 +213,18 @@
       "family": "biology",
       "version": 5,
       "date": "2026-12-22",
+      "specialist_reviewed": false
+    },
+    {
+      "id": "G9_Chemistry",
+      "status": "available",
+      "title": "الكيمياء",
+      "subject": "الكيمياء",
+      "grade": "G9",
+      "family": "chemistry",
+      "version": 1,
+      "date": "2026-12-22",
+      "min_teacher": 46,
       "specialist_reviewed": false
     }
   ],
