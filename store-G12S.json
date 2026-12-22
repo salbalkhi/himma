@@ -260,7 +260,7 @@
       ],
       "pages": [
         7,
-        146
+        164
       ],
       "book_pages": 232,
       "review": [
@@ -268,23 +268,28 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 415 سؤالاً؛ المستويات 14/54/32 (الهدف 20/50/30)؛ الأنماط 55/14/10/20 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 463 سؤالاً؛ المستويات 14/54/32 (الهدف 20/50/30)؛ الأنماط 55/14/10/21 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
-      "mcq": 269,
-      "essay": 125,
-      "version": 10,
-      "content_id": "ccc359a95a1db9fdd16934ec87ecfd8694249e966da170013b22634470c7a5e1",
+      "mcq": 291,
+      "essay": 143,
+      "version": 11,
+      "content_id": "34c41c09477d7c6c3d337638543b0b1e646b35bf4a7e9e6c198f1b1f4fd88200",
       "date": "2026-12-22",
-      "size": 890835,
-      "sha256": "001da89804ffa55edab2c181f75953aa6243b659013cb2af5b1665f8144470d4",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Math1-v10/G12S_Math1-v10.himma",
-      "numeric": 12,
+      "size": 971379,
+      "sha256": "c6b413247baf80265318505ab3a56f086dc987f3c5bbf03cf8fc8dc26298d28e",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Math1-v11/G12S_Math1-v11.himma",
+      "numeric": 17,
       "min_teacher": 46,
-      "truefalse": 9,
-      "changes": "الصفحات 7–146 (كانت 12–146)؛ 415 سؤالاً (كانت 386).",
+      "truefalse": 12,
+      "changes": "الصفحات 7–164 (كانت 7–146)؛ 463 سؤالاً (كانت 415).",
       "history": [
+        {
+          "version": 11,
+          "date": "2026-12-22",
+          "changes": "الصفحات 7–164 (كانت 7–146)؛ 463 سؤالاً (كانت 415)."
+        },
         {
           "version": 10,
           "date": "2026-12-22",
