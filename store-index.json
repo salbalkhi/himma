@@ -6,8 +6,8 @@
       "id": "G9",
       "label": "التاسع الأساسي",
       "file": "store-G9.json",
-      "rev": "d1059089a47e3a63",
-      "count": 5
+      "rev": "944c98cbd8879955",
+      "count": 6
     },
     {
       "id": "G12S",
@@ -201,6 +201,17 @@
       "version": 4,
       "date": "2026-12-21",
       "min_teacher": 46,
+      "specialist_reviewed": false
+    },
+    {
+      "id": "G9_Biology",
+      "status": "available",
+      "title": "علم الأحياء والأرض",
+      "subject": "علم الأحياء والأرض",
+      "grade": "G9",
+      "family": "biology",
+      "version": 1,
+      "date": "2026-12-22",
       "specialist_reviewed": false
     }
   ],
