@@ -387,7 +387,7 @@
       ],
       "pages": [
         95,
-        118
+        132
       ],
       "book_pages": 180,
       "review": [
@@ -395,23 +395,28 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 92 سؤالاً؛ المستويات 20/50/30 (الهدف 20/50/30)؛ الأنماط 58/15/8/20 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 150 سؤالاً؛ المستويات 20/50/30 (الهدف 20/50/30)؛ الأنماط 57/15/8/20 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
-      "mcq": 38,
-      "essay": 42,
-      "version": 1,
-      "content_id": "b7f81ec4698bc0aef16685277acea0029ac2e323afc9773e991d8fc6ad0ebb3c",
+      "mcq": 60,
+      "essay": 70,
+      "version": 2,
+      "content_id": "4c61297a5b8af23bedaa6c46c25ea7bf4787fe7b6d5a07170779c860c67cbeb5",
       "date": "2026-12-22",
-      "size": 91192,
-      "sha256": "f70035fd9f562e0bec3582c679dbe6d98fa9ced5599ddc37927371711e2f9fb3",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Chemistry-v1/G9_Chemistry-v1.himma",
-      "numeric": 4,
+      "size": 137026,
+      "sha256": "adf58dabdfe0f06f874311b09618de461656c1ff88502cbe1df0094c58eb1967",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Chemistry-v2/G9_Chemistry-v2.himma",
+      "numeric": 7,
       "min_teacher": 46,
-      "truefalse": 8,
-      "changes": "الإصدار الأول: الصفحات 95–118، 92 سؤالاً.",
+      "truefalse": 13,
+      "changes": "الصفحات 95–132 (كانت 95–118)؛ 150 سؤالاً (كانت 92).",
       "history": [
+        {
+          "version": 2,
+          "date": "2026-12-22",
+          "changes": "الصفحات 95–132 (كانت 95–118)؛ 150 سؤالاً (كانت 92)."
+        },
         {
           "version": 1,
           "date": "2026-12-22",
