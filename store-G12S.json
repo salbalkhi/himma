@@ -257,11 +257,12 @@
         "التوابع: الاشتقاق",
         "نهاية متتالية",
         "التابع اللوغاريتمي",
-        "التابع الأسّي"
+        "التابع الأسّي",
+        "التكامل والتوابع الأصلية"
       ],
       "pages": [
         7,
-        198
+        216
       ],
       "book_pages": 232,
       "review": [
@@ -269,23 +270,28 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 567 سؤالاً؛ المستويات 14/55/32 (الهدف 20/50/30)؛ الأنماط 55/14/10/21 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 632 سؤالاً؛ المستويات 14/55/31 (الهدف 20/50/30)؛ الأنماط 55/14/10/21 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
-      "mcq": 347,
-      "essay": 177,
-      "version": 13,
-      "content_id": "558d7fed7434d96a39900e3d0177dbbb23342e8b9c1ab1fc1053092f8aa11dce",
+      "mcq": 384,
+      "essay": 192,
+      "version": 14,
+      "content_id": "7351aedcc3a96dfd49503686770110bb4315540661bc3611bc7bdbdb76e4ccf2",
       "date": "2026-12-22",
-      "size": 1174604,
-      "sha256": "bdcc1fd1d0b53b835b250dda848fa9a401128a8931725c6dadee7eb74864f761",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Math1-v13/G12S_Math1-v13.himma",
-      "numeric": 24,
+      "size": 1209049,
+      "sha256": "6a2036cbacba9aa879fdbdca6a860c53a40d65fa33e55b8d2275e0e9e870b375",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Math1-v14/G12S_Math1-v14.himma",
+      "numeric": 33,
       "min_teacher": 46,
-      "truefalse": 19,
-      "changes": "الصفحات 7–198 (كانت 7–181)؛ 567 سؤالاً (كانت 519).",
+      "truefalse": 23,
+      "changes": "أُضيفت: التكامل والتوابع الأصلية؛ الصفحات 7–216 (كانت 7–198)؛ 632 سؤالاً (كانت 567).",
       "history": [
+        {
+          "version": 14,
+          "date": "2026-12-22",
+          "changes": "أُضيفت: التكامل والتوابع الأصلية؛ الصفحات 7–216 (كانت 7–198)؛ 632 سؤالاً (كانت 567)."
+        },
         {
           "version": 13,
           "date": "2026-12-22",
