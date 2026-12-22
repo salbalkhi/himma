@@ -6,7 +6,7 @@
       "id": "G9",
       "label": "التاسع الأساسي",
       "file": "store-G9.json",
-      "rev": "ce12ffedf762d59b",
+      "rev": "1b8e3e798dc40403",
       "count": 7
     },
     {
@@ -222,7 +222,7 @@
       "subject": "الكيمياء",
       "grade": "G9",
       "family": "chemistry",
-      "version": 4,
+      "version": 5,
       "date": "2026-12-22",
       "min_teacher": 46,
       "specialist_reviewed": false

@@ -384,11 +384,12 @@
       "subject": "الكيمياء",
       "units": [
         "الكيمياء اللّاعضويّة",
-        "الكيمياء العضوية"
+        "الكيمياء العضوية",
+        "الكيمياء النّوويّة"
       ],
       "pages": [
         95,
-        170
+        180
       ],
       "book_pages": 180,
       "review": [
@@ -396,23 +397,28 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 342 سؤالاً؛ المستويات 20/50/30 (الهدف 20/50/30)؛ الأنماط 57/15/8/20 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 377 سؤالاً؛ المستويات 20/50/30 (الهدف 20/50/30)؛ الأنماط 57/15/8/20 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
-      "mcq": 136,
-      "essay": 162,
-      "version": 4,
-      "content_id": "4c1efe0b29ce9c44c4a20accd7e6c5350aa5f3fbb8eba292d92dee5d0a8d784c",
+      "mcq": 151,
+      "essay": 177,
+      "version": 5,
+      "content_id": "7823e9e30ec3af26ec20845bb4cb51281b1e25127f4e4812e4250b1d4222e0b2",
       "date": "2026-12-22",
-      "size": 326695,
-      "sha256": "5427ba1641c2accc41a6ea46404999c05b3eb3c9bb2eb862c0fbb8d3c3932c65",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Chemistry-v4/G9_Chemistry-v4.himma",
-      "numeric": 16,
+      "size": 407699,
+      "sha256": "6a4f0e46a344dcf3b0c8a7abbb6c7df888035cf3c76a164975803bc847ead7f4",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Chemistry-v5/G9_Chemistry-v5.himma",
+      "numeric": 18,
       "min_teacher": 46,
-      "truefalse": 28,
-      "changes": "أُضيفت: الكيمياء العضوية؛ الصفحات 95–170 (كانت 95–146)؛ 342 سؤالاً (كانت 228).",
+      "truefalse": 31,
+      "changes": "أُضيفت: الكيمياء النّوويّة؛ الصفحات 95–180 (كانت 95–170)؛ 377 سؤالاً (كانت 342).",
       "history": [
+        {
+          "version": 5,
+          "date": "2026-12-22",
+          "changes": "أُضيفت: الكيمياء النّوويّة؛ الصفحات 95–180 (كانت 95–170)؛ 377 سؤالاً (كانت 342)."
+        },
         {
           "version": 4,
           "date": "2026-12-22",
