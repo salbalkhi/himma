@@ -1063,11 +1063,12 @@
       "family": "chemistry",
       "subject": "الكيمياء",
       "units": [
-        "الكيمياء اللّاعضويّة"
+        "الكيمياء اللّاعضويّة",
+        "الكيمياء العضوية"
       ],
       "pages": [
         95,
-        146
+        170
       ],
       "book_pages": 180,
       "review": [
@@ -1075,23 +1076,28 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 228 سؤالاً؛ المستويات 20/50/30 (الهدف 20/50/30)؛ الأنماط 57/15/8/20 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 342 سؤالاً؛ المستويات 20/50/30 (الهدف 20/50/30)؛ الأنماط 57/15/8/20 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
-      "mcq": 90,
-      "essay": 108,
-      "version": 3,
-      "content_id": "01d8d1f46116134b69ed0f72966d6f90e042b3d841b03fd27719be3f764ef5e1",
+      "mcq": 136,
+      "essay": 162,
+      "version": 4,
+      "content_id": "4c1efe0b29ce9c44c4a20accd7e6c5350aa5f3fbb8eba292d92dee5d0a8d784c",
       "date": "2026-12-22",
-      "size": 219216,
-      "sha256": "19368deeb6d6f7ed49599d4a9987376ba7b1bd68178176a44aaf59526117d274",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Chemistry-v3/G9_Chemistry-v3.himma",
-      "numeric": 12,
+      "size": 326695,
+      "sha256": "5427ba1641c2accc41a6ea46404999c05b3eb3c9bb2eb862c0fbb8d3c3932c65",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Chemistry-v4/G9_Chemistry-v4.himma",
+      "numeric": 16,
       "min_teacher": 46,
-      "truefalse": 18,
-      "changes": "الصفحات 95–146 (كانت 95–132)؛ 228 سؤالاً (كانت 150).",
+      "truefalse": 28,
+      "changes": "أُضيفت: الكيمياء العضوية؛ الصفحات 95–170 (كانت 95–146)؛ 342 سؤالاً (كانت 228).",
       "history": [
+        {
+          "version": 4,
+          "date": "2026-12-22",
+          "changes": "أُضيفت: الكيمياء العضوية؛ الصفحات 95–170 (كانت 95–146)؛ 342 سؤالاً (كانت 228)."
+        },
         {
           "version": 3,
           "date": "2026-12-22",
