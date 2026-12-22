@@ -319,11 +319,12 @@
       "subject": "علم الأحياء والأرض",
       "units": [
         "الدعامة والتنسيق",
-        "وظائف التغذية"
+        "وظائف التغذية",
+        "علم الوراثة والتكاثر"
       ],
       "pages": [
         4,
-        175
+        215
       ],
       "book_pages": 232,
       "review": [
@@ -331,20 +332,25 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 449 سؤالاً؛ المستويات 22/49/29 (الهدف 20/50/30)؛ الأنماط 51/14/15/20 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 547 سؤالاً؛ المستويات 21/49/30 (الهدف 20/50/30)؛ الأنماط 51/15/15/20 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
-      "mcq": 300,
-      "essay": 149,
-      "version": 3,
-      "content_id": "fc16b1a43f83c409499afb268d216f1c9ad41a44872fd85d0199b748131a83fb",
+      "mcq": 364,
+      "essay": 183,
+      "version": 4,
+      "content_id": "0e8f8df983979a5bb43fe82b9db24ca9cc689ce63106fbd5a9eae9e58f7363e4",
       "date": "2026-12-22",
-      "size": 1810976,
-      "sha256": "c52180d79d5c2b4fcd6c4c558cbfadfaf807cf861c7dea1b5740841057ffd4ed",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Biology-v3/G9_Biology-v3.himma",
-      "changes": "أُضيفت: وظائف التغذية؛ الصفحات 4–175 (كانت 4–111)؛ 449 سؤالاً (كانت 275).",
+      "size": 2622553,
+      "sha256": "723a119a1545e658095da208a52cdecdad52452d85a36f8cb9377cf83185448b",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Biology-v4/G9_Biology-v4.himma",
+      "changes": "أُضيفت: علم الوراثة والتكاثر؛ الصفحات 4–215 (كانت 4–175)؛ 547 سؤالاً (كانت 449).",
       "history": [
+        {
+          "version": 4,
+          "date": "2026-12-22",
+          "changes": "أُضيفت: علم الوراثة والتكاثر؛ الصفحات 4–215 (كانت 4–175)؛ 547 سؤالاً (كانت 449)."
+        },
         {
           "version": 3,
           "date": "2026-12-22",
