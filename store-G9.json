@@ -134,7 +134,7 @@
       ],
       "pages": [
         7,
-        127
+        135
       ],
       "book_pages": 140,
       "review": [
@@ -142,22 +142,27 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 294 سؤالاً؛ المستويات 24/53/23 (الهدف 20/50/30)؛ الأنماط 60/12/12/16 (الهدف 50/15/15/20)؛ الآيات منقولة آلياً من المصدر العثماني ومطابَقة حرفاً بحرف"
+          "result": "0 أخطاء و0 تحذيرات في 333 سؤالاً؛ المستويات 23/53/24 (الهدف 20/50/30)؛ الأنماط 60/12/12/16 (الهدف 50/15/15/20)؛ الآيات منقولة آلياً من المصدر العثماني ومطابَقة حرفاً بحرف"
         }
       ],
       "specialist_reviewed": false,
-      "mcq": 203,
-      "essay": 59,
-      "version": 8,
-      "content_id": "9e33f2d584eaaec931d7d733a5bde63d8fd8334059cede5288a63921b53a6f7a",
+      "mcq": 227,
+      "essay": 68,
+      "version": 9,
+      "content_id": "96130dccd4959a6a1fb370b9c3d1868220c4e9714a1f1bf9afe6287f255b46ff",
       "date": "2026-12-22",
-      "size": 172294,
-      "sha256": "26ac2c5688b00ca26d034914b20b03ffd3e4cfc5fcdd9ccbd299f5e7150276b2",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Islamic-v8/G9_Islamic-v8.himma",
-      "truefalse": 32,
+      "size": 195281,
+      "sha256": "dbd188eb7f6f4c790a6d42cca426749aee1b714e2a6fe10da02da1adcab70195",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Islamic-v9/G9_Islamic-v9.himma",
+      "truefalse": 38,
       "min_teacher": 46,
-      "changes": "294 سؤالاً (كانت 286).",
+      "changes": "الصفحات 7–135 (كانت 7–127)؛ 333 سؤالاً (كانت 294).",
       "history": [
+        {
+          "version": 9,
+          "date": "2026-12-22",
+          "changes": "الصفحات 7–135 (كانت 7–127)؛ 333 سؤالاً (كانت 294)."
+        },
         {
           "version": 8,
           "date": "2026-12-22",
