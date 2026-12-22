@@ -318,11 +318,12 @@
       "family": "biology",
       "subject": "علم الأحياء والأرض",
       "units": [
-        "الدعامة والتنسيق"
+        "الدعامة والتنسيق",
+        "وظائف التغذية"
       ],
       "pages": [
         4,
-        111
+        175
       ],
       "book_pages": 232,
       "review": [
@@ -330,20 +331,25 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 275 سؤالاً؛ المستويات 23/49/29 (الهدف 20/50/30)؛ الأنماط 52/14/14/20 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 449 سؤالاً؛ المستويات 22/49/29 (الهدف 20/50/30)؛ الأنماط 51/14/15/20 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
-      "mcq": 186,
-      "essay": 89,
-      "version": 2,
-      "content_id": "a48ed2717eadcec4c1d7539f9c2bc2c3b94ca4c7cb28301495b63b883f960ec3",
+      "mcq": 300,
+      "essay": 149,
+      "version": 3,
+      "content_id": "fc16b1a43f83c409499afb268d216f1c9ad41a44872fd85d0199b748131a83fb",
       "date": "2026-12-22",
-      "size": 1073329,
-      "sha256": "a3a09990f1529548767da962e89312c4407771fa8cdd556763fff24c51c092ed",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Biology-v2/G9_Biology-v2.himma",
-      "changes": "275 سؤالاً (كانت 251).",
+      "size": 1810976,
+      "sha256": "c52180d79d5c2b4fcd6c4c558cbfadfaf807cf861c7dea1b5740841057ffd4ed",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Biology-v3/G9_Biology-v3.himma",
+      "changes": "أُضيفت: وظائف التغذية؛ الصفحات 4–175 (كانت 4–111)؛ 449 سؤالاً (كانت 275).",
       "history": [
+        {
+          "version": 3,
+          "date": "2026-12-22",
+          "changes": "أُضيفت: وظائف التغذية؛ الصفحات 4–175 (كانت 4–111)؛ 449 سؤالاً (كانت 275)."
+        },
         {
           "version": 2,
           "date": "2026-12-22",
