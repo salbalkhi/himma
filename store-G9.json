@@ -330,20 +330,25 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 251 سؤالاً؛ المستويات 19/50/31 (الهدف 20/50/30)؛ الأنماط 49/15/16/21 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 275 سؤالاً؛ المستويات 23/49/29 (الهدف 20/50/30)؛ الأنماط 52/14/14/20 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
-      "mcq": 165,
-      "essay": 86,
-      "version": 1,
-      "content_id": "4c293fc4ee6a7c547062b9cae67bc9ef9164c3cf868721a256e3537298f19dcc",
+      "mcq": 186,
+      "essay": 89,
+      "version": 2,
+      "content_id": "a48ed2717eadcec4c1d7539f9c2bc2c3b94ca4c7cb28301495b63b883f960ec3",
       "date": "2026-12-22",
-      "size": 1059549,
-      "sha256": "08f2c6b6d2e6361186ed7173f684a8de5808d496e89780e4e652621b65c36552",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Biology-v1/G9_Biology-v1.himma",
-      "changes": "الإصدار الأول: الصفحات 4–111، 251 سؤالاً.",
+      "size": 1073329,
+      "sha256": "a3a09990f1529548767da962e89312c4407771fa8cdd556763fff24c51c092ed",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Biology-v2/G9_Biology-v2.himma",
+      "changes": "275 سؤالاً (كانت 251).",
       "history": [
+        {
+          "version": 2,
+          "date": "2026-12-22",
+          "changes": "275 سؤالاً (كانت 251)."
+        },
         {
           "version": 1,
           "date": "2026-12-22",
