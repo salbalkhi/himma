@@ -254,7 +254,7 @@
         "التابع اللوغاريتمي"
       ],
       "pages": [
-        12,
+        7,
         146
       ],
       "book_pages": 232,
@@ -263,23 +263,28 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 386 سؤالاً؛ المستويات 14/54/32 (الهدف 20/50/30)؛ الأنماط 55/14/10/20 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 415 سؤالاً؛ المستويات 14/54/32 (الهدف 20/50/30)؛ الأنماط 55/14/10/20 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
-      "mcq": 255,
-      "essay": 116,
-      "version": 9,
-      "content_id": "d93c30feac4a109b41d843beba3a02c26bae91396bbc0dba64ca664fe4b78dde",
+      "mcq": 269,
+      "essay": 125,
+      "version": 10,
+      "content_id": "ccc359a95a1db9fdd16934ec87ecfd8694249e966da170013b22634470c7a5e1",
       "date": "2026-12-22",
-      "size": 776872,
-      "sha256": "4c7132c1504387d234f32e758445b98852642dabae91208a16f633e0a35f4542",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Math1-v9/G12S_Math1-v9.himma",
-      "numeric": 8,
+      "size": 890835,
+      "sha256": "001da89804ffa55edab2c181f75953aa6243b659013cb2af5b1665f8144470d4",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Math1-v10/G12S_Math1-v10.himma",
+      "numeric": 12,
       "min_teacher": 46,
-      "truefalse": 7,
-      "changes": "386 سؤالاً (كانت 343).",
+      "truefalse": 9,
+      "changes": "الصفحات 7–146 (كانت 12–146)؛ 415 سؤالاً (كانت 386).",
       "history": [
+        {
+          "version": 10,
+          "date": "2026-12-22",
+          "changes": "الصفحات 7–146 (كانت 12–146)؛ 415 سؤالاً (كانت 386)."
+        },
         {
           "version": 9,
           "date": "2026-12-22",
