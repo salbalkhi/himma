@@ -236,20 +236,25 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 251 سؤالاً؛ المستويات 17/53/31 (الهدف 20/50/30)؛ الأنماط 53/15/12/20 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 268 سؤالاً؛ المستويات 16/53/31 (الهدف 20/50/30)؛ الأنماط 54/14/12/20 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
       "mcq": 210,
-      "essay": 41,
-      "version": 4,
-      "content_id": "1f7cba841c88cabeb5073e2301822e99c66b6c2a761b446e72998557b7eb8703",
+      "essay": 58,
+      "version": 5,
+      "content_id": "c595690f1ea1434985390ee155e32900616ebcf33006b7635714ebe6fee0081b",
       "date": "2026-12-22",
-      "size": 291089,
-      "sha256": "3b26fddb3e903057f6c7305b6f35b019d11d519b5ff13be33ba0fe8940ef16a5",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Math1-v4/G12S_Math1-v4.himma",
-      "changes": "251 سؤالاً (كانت 225).",
+      "size": 370735,
+      "sha256": "2bcf3e30f7d88b2274803a11cdd15e3104f1a55ef9a2cf6110c3159d0a98cbc9",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Math1-v5/G12S_Math1-v5.himma",
+      "changes": "268 سؤالاً (كانت 251).",
       "history": [
+        {
+          "version": 5,
+          "date": "2026-12-22",
+          "changes": "268 سؤالاً (كانت 251)."
+        },
         {
           "version": 4,
           "date": "2026-12-22",

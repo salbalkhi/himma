@@ -13,7 +13,7 @@
       "id": "G12S",
       "label": "البكالوريا العلمي",
       "file": "store-G12S.json",
-      "rev": "ec2fab07d919089d",
+      "rev": "9c115e1fe743fe6a",
       "count": 11
     }
   ],
@@ -106,7 +106,7 @@
       "subject": "الرياضيات – الجزء الأول",
       "grade": "G12S",
       "family": "math",
-      "version": 4,
+      "version": 5,
       "date": "2026-12-22",
       "specialist_reviewed": false
     },
