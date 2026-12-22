@@ -462,7 +462,7 @@
       ],
       "pages": [
         7,
-        216
+        230
       ],
       "book_pages": 232,
       "review": [
@@ -470,23 +470,28 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 632 سؤالاً؛ المستويات 14/55/31 (الهدف 20/50/30)؛ الأنماط 55/14/10/21 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 669 سؤالاً؛ المستويات 14/54/32 (الهدف 20/50/30)؛ الأنماط 55/14/10/21 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
-      "mcq": 384,
-      "essay": 192,
-      "version": 14,
-      "content_id": "7351aedcc3a96dfd49503686770110bb4315540661bc3611bc7bdbdb76e4ccf2",
+      "mcq": 396,
+      "essay": 209,
+      "version": 15,
+      "content_id": "c3fa4e22647de76ea185b4e50d992104126417a75b25e1ee13e30da9a312caaa",
       "date": "2026-12-22",
-      "size": 1209049,
-      "sha256": "6a2036cbacba9aa879fdbdca6a860c53a40d65fa33e55b8d2275e0e9e870b375",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Math1-v14/G12S_Math1-v14.himma",
-      "numeric": 33,
+      "size": 1478063,
+      "sha256": "a0255ae3f11b3e4c25a083e87f0f026e673ce602242549f1530bb6c0a00f22e3",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Math1-v15/G12S_Math1-v15.himma",
+      "numeric": 39,
       "min_teacher": 46,
-      "truefalse": 23,
-      "changes": "أُضيفت: التكامل والتوابع الأصلية؛ الصفحات 7–216 (كانت 7–198)؛ 632 سؤالاً (كانت 567).",
+      "truefalse": 25,
+      "changes": "الصفحات 7–230 (كانت 7–216)؛ 669 سؤالاً (كانت 632).",
       "history": [
+        {
+          "version": 15,
+          "date": "2026-12-22",
+          "changes": "الصفحات 7–230 (كانت 7–216)؛ 669 سؤالاً (كانت 632)."
+        },
         {
           "version": 14,
           "date": "2026-12-22",
