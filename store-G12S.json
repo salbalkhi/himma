@@ -168,7 +168,7 @@
       ],
       "pages": [
         8,
-        159
+        162
       ],
       "book_pages": 164,
       "review": [
@@ -176,22 +176,27 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 698 سؤالاً؛ المستويات 22/50/28 (الهدف 20/50/30)؛ الأنماط 58/12/12/18 (الهدف 50/15/15/20)؛ الآيات منقولة آلياً من المصدر العثماني ومطابَقة حرفاً بحرف"
+          "result": "0 أخطاء و0 تحذيرات في 750 سؤالاً؛ المستويات 22/50/28 (الهدف 20/50/30)؛ الأنماط 58/12/12/17 (الهدف 50/15/15/20)؛ الآيات منقولة آلياً من المصدر العثماني ومطابَقة حرفاً بحرف"
         }
       ],
       "specialist_reviewed": false,
-      "mcq": 474,
-      "essay": 148,
-      "version": 10,
-      "content_id": "b5fbe4620d05be100fd41c4426c5467c87f441150c9120214d1714111c5e0fc2",
+      "mcq": 507,
+      "essay": 160,
+      "version": 11,
+      "content_id": "75344db559f0a3bc6eb893881df98a1bee19fe697e4f6ac2a19b6a90f20641ef",
       "date": "2026-12-22",
-      "size": 387451,
-      "sha256": "e1e0dcce65f7a97afaf7f3c949313a0f9a071def454ab3b1dc249d7be001bf68",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Islamic-v10/G12S_Islamic-v10.himma",
-      "truefalse": 76,
+      "size": 414920,
+      "sha256": "0fc0ac6d90e2b5481b533827910deb6a06cee5fdaed91798f6abb9d1948063ab",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Islamic-v11/G12S_Islamic-v11.himma",
+      "truefalse": 83,
       "min_teacher": 46,
-      "changes": "أُضيفت: العلاقات الدولية؛ 698 سؤالاً (كانت 629).",
+      "changes": "الصفحات 8–162 (كانت 8–159)؛ 750 سؤالاً (كانت 698).",
       "history": [
+        {
+          "version": 11,
+          "date": "2026-12-22",
+          "changes": "الصفحات 8–162 (كانت 8–159)؛ 750 سؤالاً (كانت 698)."
+        },
         {
           "version": 10,
           "date": "2026-12-22",

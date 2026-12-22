@@ -13,7 +13,7 @@
       "id": "G12S",
       "label": "البكالوريا العلمي",
       "file": "store-G12S.json",
-      "rev": "7d726318cd6aaddf",
+      "rev": "c82c4254e011d812",
       "count": 11
     }
   ],
@@ -94,7 +94,7 @@
       "subject": "التربية الإسلامية",
       "grade": "G12S",
       "family": "religion",
-      "version": 10,
+      "version": 11,
       "date": "2026-12-22",
       "min_teacher": 46,
       "specialist_reviewed": false
