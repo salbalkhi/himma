@@ -461,11 +461,15 @@
         "Unit 3: A More Comfortable Life",
         "Unit 4: Transport and Tourism",
         "Focus on Science",
-        "The Happy Fisherman"
+        "The Happy Fisherman",
+        "Unit 5: Make up Your Mind",
+        "Unit 6: Exciting Challenge",
+        "Focus on Chemistry",
+        "Review 1"
       ],
       "pages": [
         4,
-        26
+        40
       ],
       "book_pages": 80,
       "review": [
@@ -473,22 +477,27 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 177 سؤالاً؛ المستويات 20/50/31 (الهدف 20/50/30)؛ الأنماط 45/17/14/24 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 290 سؤالاً؛ المستويات 20/49/31 (الهدف 20/50/30)؛ الأنماط 45/17/14/24 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
-      "mcq": 125,
-      "essay": 34,
-      "version": 2,
-      "content_id": "1dcd969f423516ebb38e60d488954518d1e39f39ab152d479caf686687ffe61a",
+      "mcq": 203,
+      "essay": 57,
+      "version": 3,
+      "content_id": "968d7ff1972074b19beda314ab93c4779b40c20b1aa76754572421202c69600c",
       "date": "2026-12-23",
-      "size": 91230,
-      "sha256": "f45f843a6ea5e8f69d1b2040a92bf582400ba3088b5a1dafa7997d84b76ac65b",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_English-v2/G9_English-v2.himma",
-      "truefalse": 18,
+      "size": 149643,
+      "sha256": "ffd437a4943cdacb6d0c01c7525c3fab7f97c1dce36bf7aa155b08dc48a60814",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_English-v3/G9_English-v3.himma",
+      "truefalse": 30,
       "min_teacher": 46,
-      "changes": "أُضيفت: Unit 3: A More Comfortable Life، Unit 4: Transport and Tourism، Focus on Science، The Happy Fisherman؛ الصفحات 4–26 (كانت 4–12)؛ 177 سؤالاً (كانت 78).",
+      "changes": "أُضيفت: Unit 5: Make up Your Mind، Unit 6: Exciting Challenge، Focus on Chemistry، Review 1؛ الصفحات 4–40 (كانت 4–26)؛ 290 سؤالاً (كانت 177).",
       "history": [
+        {
+          "version": 3,
+          "date": "2026-12-23",
+          "changes": "أُضيفت: Unit 5: Make up Your Mind، Unit 6: Exciting Challenge، Focus on Chemistry، Review 1؛ الصفحات 4–40 (كانت 4–26)؛ 290 سؤالاً (كانت 177)."
+        },
         {
           "version": 2,
           "date": "2026-12-23",
