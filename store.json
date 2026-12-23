@@ -227,7 +227,7 @@
       ],
       "pages": [
         3,
-        131
+        160
       ],
       "book_pages": 268,
       "review": [
@@ -235,22 +235,27 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 332 سؤالاً؛ المستويات 18/50/32 (الهدف 20/50/30)؛ الأنماط 58/13/8/22 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 398 سؤالاً؛ المستويات 18/50/33 (الهدف 20/50/30)؛ الأنماط 58/14/8/21 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
-      "mcq": 170,
-      "essay": 142,
-      "version": 6,
-      "content_id": "1ded7767700dab736ba849531df0ebef8c2511e5d6045d85adfb06d843946f3e",
+      "mcq": 202,
+      "essay": 173,
+      "version": 7,
+      "content_id": "b22ff98598ebda93d3274e331ee8c9dd06fe9637bc0fd6a650032c89ab575e62",
       "date": "2026-12-23",
-      "size": 1847812,
-      "sha256": "379caf496192a694e2e67ac34004cde0af29e5d83c6f08e1c6f12fd1711a7f9c",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Physics-v6/G12S_Physics-v6.himma",
-      "numeric": 20,
+      "size": 2202935,
+      "sha256": "08c460979a6d606625a765814e523c9a2626d88f93865712af824490d26808ae",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Physics-v7/G12S_Physics-v7.himma",
+      "numeric": 23,
       "min_teacher": 15,
-      "changes": "332 سؤالاً (كانت 296).",
+      "changes": "الصفحات 3–160 (كانت 3–131)؛ 398 سؤالاً (كانت 332).",
       "history": [
+        {
+          "version": 7,
+          "date": "2026-12-23",
+          "changes": "الصفحات 3–160 (كانت 3–131)؛ 398 سؤالاً (كانت 332)."
+        },
         {
           "version": 6,
           "date": "2026-12-23",
