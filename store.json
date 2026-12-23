@@ -1137,6 +1137,51 @@
           "changes": "الإصدار الأول: الصفحات 95–118، 92 سؤالاً."
         }
       ]
+    },
+    {
+      "id": "G9_English",
+      "status": "available",
+      "price": "free",
+      "title": "Emar – English Series",
+      "grade": "G9",
+      "family": "language",
+      "subject": "اللغة الإنكليزية",
+      "units": [
+        "Unit 1: Work Together to Make it Better",
+        "Unit 2: Creativity & Initiatives"
+      ],
+      "pages": [
+        4,
+        12
+      ],
+      "book_pages": 80,
+      "review": [
+        {
+          "kind": "auto",
+          "reviewer": "محرك الحزم",
+          "scope": "الحزمة كاملة",
+          "result": "0 أخطاء و0 تحذيرات في 78 سؤالاً؛ المستويات 21/49/31 (الهدف 20/50/30)؛ الأنماط 45/18/14/23 (الهدف 50/15/15/20)"
+        }
+      ],
+      "specialist_reviewed": false,
+      "mcq": 56,
+      "essay": 16,
+      "version": 1,
+      "content_id": "aaa9f50112e6a426b02e9dd9d9d00048da2283f2f198898573e553af56adda01",
+      "date": "2026-12-23",
+      "size": 40816,
+      "sha256": "ad474a4082123f965e08ec5cf725fe884344f7ba2373b5c9a7bea7d6e19a7ae3",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_English-v1/G9_English-v1.himma",
+      "truefalse": 6,
+      "min_teacher": 46,
+      "changes": "الإصدار الأول: الصفحات 4–12، 78 سؤالاً.",
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-23",
+          "changes": "الإصدار الأول: الصفحات 4–12، 78 سؤالاً."
+        }
+      ]
     }
   ],
   "families": [

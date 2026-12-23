@@ -6,8 +6,8 @@
       "id": "G9",
       "label": "التاسع الأساسي",
       "file": "store-G9.json",
-      "rev": "99d0995ec9786256",
-      "count": 7
+      "rev": "3812cf059646ef1c",
+      "count": 8
     },
     {
       "id": "G12S",
@@ -224,6 +224,18 @@
       "family": "chemistry",
       "version": 5,
       "date": "2026-12-22",
+      "min_teacher": 46,
+      "specialist_reviewed": false
+    },
+    {
+      "id": "G9_English",
+      "status": "available",
+      "title": "Emar – English Series",
+      "subject": "اللغة الإنكليزية",
+      "grade": "G9",
+      "family": "language",
+      "version": 1,
+      "date": "2026-12-23",
       "min_teacher": 46,
       "specialist_reviewed": false
     }
