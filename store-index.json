@@ -13,7 +13,7 @@
       "id": "G12S",
       "label": "البكالوريا العلمي",
       "file": "store-G12S.json",
-      "rev": "967eee4acc6686ad",
+      "rev": "0a7a9745f0ea54f6",
       "count": 11
     }
   ],
@@ -71,7 +71,7 @@
       "subject": "الفيزياء",
       "grade": "G12S",
       "family": "physics",
-      "version": 9,
+      "version": 10,
       "date": "2026-12-23",
       "min_teacher": 15,
       "specialist_reviewed": false
