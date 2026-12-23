@@ -124,22 +124,27 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 261 سؤالاً؛ المستويات 18/50/31 (الهدف 20/50/30)؛ الأنماط 55/14/10/21 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 296 سؤالاً؛ المستويات 18/50/32 (الهدف 20/50/30)؛ الأنماط 56/14/8/21 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
       "mcq": 170,
-      "essay": 79,
-      "version": 4,
-      "content_id": "bbdd449b041244851c6e1db9cd9cb7ba6e72cf19c1208bcd2827a75eb8b43fc4",
+      "essay": 110,
+      "version": 5,
+      "content_id": "f6a6f9649addfde6aaa4008c8e798b897b272c7bea81edcb5efbd00e4ba08faf",
       "date": "2026-12-23",
-      "size": 915538,
-      "sha256": "c1f9c0130c69cbfed717a81b9d57e4545bc80753de10f3ad11a991adcbee46e2",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Physics-v4/G12S_Physics-v4.himma",
-      "numeric": 12,
+      "size": 1436344,
+      "sha256": "7dc3660864807f3f331abaf5699f30cacb54ac6c06f9b2d1afce892a234189cc",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Physics-v5/G12S_Physics-v5.himma",
+      "numeric": 16,
       "min_teacher": 15,
-      "changes": "261 سؤالاً (كانت 230).",
+      "changes": "296 سؤالاً (كانت 261).",
       "history": [
+        {
+          "version": 5,
+          "date": "2026-12-23",
+          "changes": "296 سؤالاً (كانت 261)."
+        },
         {
           "version": 4,
           "date": "2026-12-23",
