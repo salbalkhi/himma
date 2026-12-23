@@ -898,11 +898,12 @@
       "subject": "الفيزياء",
       "units": [
         "الكهرباء والمغناطيسيّة",
-        "الميكانيك والطاقة"
+        "الميكانيك والطاقة",
+        "الأمواج والاهتزازات"
       ],
       "pages": [
         3,
-        78
+        94
       ],
       "book_pages": 94,
       "review": [
@@ -910,23 +911,28 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 310 سؤالاً؛ المستويات 20/50/30 (الهدف 20/50/30)؛ الأنماط 50/15/15/20 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 410 سؤالاً؛ المستويات 20/50/30 (الهدف 20/50/30)؛ الأنماط 50/15/15/20 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
-      "mcq": 211,
-      "essay": 9,
-      "version": 2,
-      "content_id": "8536974ae9d6556aacdb21c679e054b768caa610df9c8886504ca7f425bbafc4",
-      "date": "2026-12-21",
-      "size": 907289,
-      "sha256": "625717a0bdbf95eed353376f2d5fbece887b84a54413619e3c6f321882976ff9",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Physics-v2/G9_Physics-v2.himma",
-      "numeric": 54,
+      "mcq": 278,
+      "essay": 12,
+      "version": 3,
+      "content_id": "40c88aa2daa86c30341850ab1f7fd146d0ba7af96b7c7df704a66e02ea46d268",
+      "date": "2026-12-23",
+      "size": 1177612,
+      "sha256": "975ef81222f5ec9c5a5e2e6a6b2b6f82b039d13f2a126f0c7821a578fe1ad50a",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Physics-v3/G9_Physics-v3.himma",
+      "numeric": 69,
       "min_teacher": 46,
-      "truefalse": 36,
-      "changes": "أُضيفت: الميكانيك والطاقة؛ الصفحات 3–78 (كانت 3–26)؛ 310 سؤالاً (كانت 120).",
+      "truefalse": 51,
+      "changes": "أُضيفت: الأمواج والاهتزازات؛ الصفحات 3–94 (كانت 3–78)؛ 410 سؤالاً (كانت 310).",
       "history": [
+        {
+          "version": 3,
+          "date": "2026-12-23",
+          "changes": "أُضيفت: الأمواج والاهتزازات؛ الصفحات 3–94 (كانت 3–78)؛ 410 سؤالاً (كانت 310)."
+        },
         {
           "version": 2,
           "date": "2026-12-21",
