@@ -1181,11 +1181,14 @@
         "Review 1",
         "Unit 7: Critical Moments",
         "Unit 8: At Risk",
-        "The Boastful Turtle"
+        "The Boastful Turtle",
+        "Unit 9: Stay Positive",
+        "Unit 10: Time Waits for No One",
+        "Focus on Social Studies"
       ],
       "pages": [
         4,
-        54
+        64
       ],
       "book_pages": 80,
       "review": [
@@ -1193,22 +1196,27 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 371 سؤالاً؛ المستويات 20/49/31 (الهدف 20/50/30)؛ الأنماط 45/18/14/24 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 461 سؤالاً؛ المستويات 20/49/31 (الهدف 20/50/30)؛ الأنماط 45/17/14/24 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
-      "mcq": 258,
-      "essay": 74,
-      "version": 4,
-      "content_id": "a0e69084daf3762386f9618301fe309c861f00b5ac601adc7e8813a52361e101",
+      "mcq": 322,
+      "essay": 91,
+      "version": 5,
+      "content_id": "88c04c838ac6a5d2904995c7929411a4238b84010cf6c8eeeb1f9de8c9752032",
       "date": "2026-12-23",
-      "size": 191324,
-      "sha256": "f171e083de0cb2f2675fd2e4885ccf237b5723156fbec91bb951568caae15903",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_English-v4/G9_English-v4.himma",
-      "truefalse": 39,
+      "size": 236928,
+      "sha256": "06375d11ba0bb3a349a85a813255796d890ff34ac723386f825d5b349d1fcd81",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_English-v5/G9_English-v5.himma",
+      "truefalse": 48,
       "min_teacher": 46,
-      "changes": "أُضيفت: Unit 7: Critical Moments، Unit 8: At Risk، The Boastful Turtle؛ الصفحات 4–54 (كانت 4–40)؛ 371 سؤالاً (كانت 290).",
+      "changes": "أُضيفت: Unit 9: Stay Positive، Unit 10: Time Waits for No One، Focus on Social Studies؛ الصفحات 4–64 (كانت 4–54)؛ 461 سؤالاً (كانت 371).",
       "history": [
+        {
+          "version": 5,
+          "date": "2026-12-23",
+          "changes": "أُضيفت: Unit 9: Stay Positive، Unit 10: Time Waits for No One، Focus on Social Studies؛ الصفحات 4–64 (كانت 4–54)؛ 461 سؤالاً (كانت 371)."
+        },
         {
           "version": 4,
           "date": "2026-12-23",
