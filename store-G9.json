@@ -465,11 +465,14 @@
         "Unit 5: Make up Your Mind",
         "Unit 6: Exciting Challenge",
         "Focus on Chemistry",
-        "Review 1"
+        "Review 1",
+        "Unit 7: Critical Moments",
+        "Unit 8: At Risk",
+        "The Boastful Turtle"
       ],
       "pages": [
         4,
-        40
+        54
       ],
       "book_pages": 80,
       "review": [
@@ -477,22 +480,27 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 290 سؤالاً؛ المستويات 20/49/31 (الهدف 20/50/30)؛ الأنماط 45/17/14/24 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 371 سؤالاً؛ المستويات 20/49/31 (الهدف 20/50/30)؛ الأنماط 45/18/14/24 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
-      "mcq": 203,
-      "essay": 57,
-      "version": 3,
-      "content_id": "968d7ff1972074b19beda314ab93c4779b40c20b1aa76754572421202c69600c",
+      "mcq": 258,
+      "essay": 74,
+      "version": 4,
+      "content_id": "a0e69084daf3762386f9618301fe309c861f00b5ac601adc7e8813a52361e101",
       "date": "2026-12-23",
-      "size": 149643,
-      "sha256": "ffd437a4943cdacb6d0c01c7525c3fab7f97c1dce36bf7aa155b08dc48a60814",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_English-v3/G9_English-v3.himma",
-      "truefalse": 30,
+      "size": 191324,
+      "sha256": "f171e083de0cb2f2675fd2e4885ccf237b5723156fbec91bb951568caae15903",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_English-v4/G9_English-v4.himma",
+      "truefalse": 39,
       "min_teacher": 46,
-      "changes": "أُضيفت: Unit 5: Make up Your Mind، Unit 6: Exciting Challenge، Focus on Chemistry، Review 1؛ الصفحات 4–40 (كانت 4–26)؛ 290 سؤالاً (كانت 177).",
+      "changes": "أُضيفت: Unit 7: Critical Moments، Unit 8: At Risk، The Boastful Turtle؛ الصفحات 4–54 (كانت 4–40)؛ 371 سؤالاً (كانت 290).",
       "history": [
+        {
+          "version": 4,
+          "date": "2026-12-23",
+          "changes": "أُضيفت: Unit 7: Critical Moments، Unit 8: At Risk، The Boastful Turtle؛ الصفحات 4–54 (كانت 4–40)؛ 371 سؤالاً (كانت 290)."
+        },
         {
           "version": 3,
           "date": "2026-12-23",
