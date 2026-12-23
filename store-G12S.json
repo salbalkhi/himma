@@ -656,16 +656,21 @@
       "specialist_reviewed": false,
       "mcq": 96,
       "essay": 12,
-      "version": 1,
-      "content_id": "e03520eacf2c36fd5eee40151f896d29143a924374fb7dc407a7e837e651b608",
-      "date": "2026-12-19",
-      "size": 955709,
-      "sha256": "293551f4e1302d3e71f6b991edfdb172787ad5eac87fc4b0cf8e77cafc92ebc0",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Biology-v1/G12S_Biology-v1.himma",
+      "version": 2,
+      "content_id": "b86811a8104e4b0cd1c140900dc67f3fdc95c690f982111f5e74751753896b46",
+      "date": "2026-12-23",
+      "size": 930449,
+      "sha256": "ffb17c8256a87149c4bd08a912ebdd79c25ac289732f7334c663a45967d80945",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Biology-v2/G12S_Biology-v2.himma",
       "truefalse": 24,
       "min_teacher": 46,
-      "changes": "الإصدار الأول: الصفحات 8–65، 132 سؤالاً.",
+      "changes": "تصحيحات في الأسئلة.",
       "history": [
+        {
+          "version": 2,
+          "date": "2026-12-23",
+          "changes": "تصحيحات في الأسئلة."
+        },
         {
           "version": 1,
           "date": "2026-12-19",
