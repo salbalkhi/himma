@@ -6,7 +6,7 @@
       "id": "G9",
       "label": "التاسع الأساسي",
       "file": "store-G9.json",
-      "rev": "015c719912b82715",
+      "rev": "d98d654250108e10",
       "count": 8
     },
     {
@@ -235,7 +235,7 @@
       "subject": "اللغة الإنكليزية",
       "grade": "G9",
       "family": "language",
-      "version": 5,
+      "version": 6,
       "date": "2026-12-23",
       "min_teacher": 46,
       "specialist_reviewed": false

@@ -471,11 +471,16 @@
         "The Boastful Turtle",
         "Unit 9: Stay Positive",
         "Unit 10: Time Waits for No One",
-        "Focus on Social Studies"
+        "Focus on Social Studies",
+        "Unit 11: Ready to Contact?",
+        "Unit 12: Silent, yet Talking!",
+        "Focus on Chemistry",
+        "Three Wishes",
+        "Review 2"
       ],
       "pages": [
         4,
-        64
+        80
       ],
       "book_pages": 80,
       "review": [
@@ -483,22 +488,27 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 461 سؤالاً؛ المستويات 20/49/31 (الهدف 20/50/30)؛ الأنماط 45/17/14/24 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 590 سؤالاً؛ المستويات 20/49/31 (الهدف 20/50/30)؛ الأنماط 45/17/14/24 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
-      "mcq": 322,
-      "essay": 91,
-      "version": 5,
-      "content_id": "88c04c838ac6a5d2904995c7929411a4238b84010cf6c8eeeb1f9de8c9752032",
+      "mcq": 412,
+      "essay": 115,
+      "version": 6,
+      "content_id": "476129674b7bf0fea15ca2a1a12f268e01971d8fe11b35881c383f68e1a07a65",
       "date": "2026-12-23",
-      "size": 236928,
-      "sha256": "06375d11ba0bb3a349a85a813255796d890ff34ac723386f825d5b349d1fcd81",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_English-v5/G9_English-v5.himma",
-      "truefalse": 48,
+      "size": 303003,
+      "sha256": "01c8e1ef7f2d2c8a78fb7af2efcb4ff97b1400fe7886a24d5f4f4375c1bd1b93",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_English-v6/G9_English-v6.himma",
+      "truefalse": 63,
       "min_teacher": 46,
-      "changes": "أُضيفت: Unit 9: Stay Positive، Unit 10: Time Waits for No One، Focus on Social Studies؛ الصفحات 4–64 (كانت 4–54)؛ 461 سؤالاً (كانت 371).",
+      "changes": "أُضيفت: Unit 11: Ready to Contact?، Unit 12: Silent, yet Talking!، Three Wishes، Review 2؛ الصفحات 4–80 (كانت 4–64)؛ 590 سؤالاً (كانت 461).",
       "history": [
+        {
+          "version": 6,
+          "date": "2026-12-23",
+          "changes": "أُضيفت: Unit 11: Ready to Contact?، Unit 12: Silent, yet Talking!، Three Wishes، Review 2؛ الصفحات 4–80 (كانت 4–64)؛ 590 سؤالاً (كانت 461)."
+        },
         {
           "version": 5,
           "date": "2026-12-23",
