@@ -1317,11 +1317,12 @@
       "subject": "اللغة الفرنسية",
       "units": [
         "Unité 1 : Mon entourage",
-        "Unité 2 : Je suis solidaire"
+        "Unité 2 : Je suis solidaire",
+        "Unité 3 : La culture"
       ],
       "pages": [
         5,
-        32
+        46
       ],
       "book_pages": 92,
       "review": [
@@ -1329,22 +1330,27 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 119 سؤالاً؛ المستويات 23/47/30 (الهدف 20/50/30)؛ الأنماط 55/13/13/20 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 178 سؤالاً؛ المستويات 23/46/31 (الهدف 20/50/30)؛ الأنماط 54/13/12/20 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
-      "mcq": 81,
-      "essay": 16,
-      "version": 2,
-      "content_id": "8f51153801536521a519a596afacd96a52dd269396b0ad73799cc5024e14f5d6",
+      "mcq": 121,
+      "essay": 24,
+      "version": 3,
+      "content_id": "d2dc6a23e9cec7ebefb47ce61b13a134bbba82619ce5e62778f354e5a1b59a8c",
       "date": "2026-12-24",
-      "size": 66526,
-      "sha256": "ebac03861e60349eda329a6a15c7cc2a8caa999acc07b2cd94dbe6dd8b9d390b",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_French-v2/G9_French-v2.himma",
-      "truefalse": 22,
+      "size": 98728,
+      "sha256": "d6217fbc8d0be0464a36e1968320154bde961e90041c8c49877f23070a678538",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_French-v3/G9_French-v3.himma",
+      "truefalse": 33,
       "min_teacher": 46,
-      "changes": "أُضيفت: Unité 2 : Je suis solidaire؛ الصفحات 5–32 (كانت 5–18)؛ 119 سؤالاً (كانت 60).",
+      "changes": "أُضيفت: Unité 3 : La culture؛ الصفحات 5–46 (كانت 5–32)؛ 178 سؤالاً (كانت 119).",
       "history": [
+        {
+          "version": 3,
+          "date": "2026-12-24",
+          "changes": "أُضيفت: Unité 3 : La culture؛ الصفحات 5–46 (كانت 5–32)؛ 178 سؤالاً (كانت 119)."
+        },
         {
           "version": 2,
           "date": "2026-12-24",
