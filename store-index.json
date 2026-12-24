@@ -13,7 +13,7 @@
       "id": "G12S",
       "label": "البكالوريا العلمي",
       "file": "store-G12S.json",
-      "rev": "9409db90629b3f70",
+      "rev": "930fa0e752e052c3",
       "count": 11
     }
   ],
@@ -176,7 +176,7 @@
       "subject": "علم الأحياء",
       "grade": "G12S",
       "family": "biology",
-      "version": 3,
+      "version": 4,
       "date": "2026-12-24",
       "min_teacher": 46,
       "specialist_reviewed": false
