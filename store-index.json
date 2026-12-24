@@ -6,7 +6,7 @@
       "id": "G9",
       "label": "التاسع الأساسي",
       "file": "store-G9.json",
-      "rev": "f9637b753b672a04",
+      "rev": "da3c1528ad5abc9b",
       "count": 10
     },
     {
@@ -247,7 +247,7 @@
       "subject": "اللغة الفرنسية",
       "grade": "G9",
       "family": "language",
-      "version": 1,
+      "version": 2,
       "date": "2026-12-24",
       "min_teacher": 46,
       "specialist_reviewed": false

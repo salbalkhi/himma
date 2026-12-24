@@ -565,11 +565,12 @@
       "family": "language",
       "subject": "اللغة الفرنسية",
       "units": [
-        "Unité 1 : Mon entourage"
+        "Unité 1 : Mon entourage",
+        "Unité 2 : Je suis solidaire"
       ],
       "pages": [
         5,
-        18
+        32
       ],
       "book_pages": 92,
       "review": [
@@ -577,22 +578,27 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 60 سؤالاً؛ المستويات 23/47/30 (الهدف 20/50/30)؛ الأنماط 53/15/12/20 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 119 سؤالاً؛ المستويات 23/47/30 (الهدف 20/50/30)؛ الأنماط 55/13/13/20 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
-      "mcq": 41,
-      "essay": 8,
-      "version": 1,
-      "content_id": "8b9315b0f07e6ad7fb10653de2dffa8d2858cfdf61945ad06a6c68b0735c0315",
+      "mcq": 81,
+      "essay": 16,
+      "version": 2,
+      "content_id": "8f51153801536521a519a596afacd96a52dd269396b0ad73799cc5024e14f5d6",
       "date": "2026-12-24",
-      "size": 33668,
-      "sha256": "e0aa6cc4a9fd76d650408cccb29e9bd28c1e8c2cca3e117057628c7343edd95f",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_French-v1/G9_French-v1.himma",
-      "truefalse": 11,
+      "size": 66526,
+      "sha256": "ebac03861e60349eda329a6a15c7cc2a8caa999acc07b2cd94dbe6dd8b9d390b",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_French-v2/G9_French-v2.himma",
+      "truefalse": 22,
       "min_teacher": 46,
-      "changes": "الإصدار الأول: الصفحات 5–18، 60 سؤالاً.",
+      "changes": "أُضيفت: Unité 2 : Je suis solidaire؛ الصفحات 5–32 (كانت 5–18)؛ 119 سؤالاً (كانت 60).",
       "history": [
+        {
+          "version": 2,
+          "date": "2026-12-24",
+          "changes": "أُضيفت: Unité 2 : Je suis solidaire؛ الصفحات 5–32 (كانت 5–18)؛ 119 سؤالاً (كانت 60)."
+        },
         {
           "version": 1,
           "date": "2026-12-24",
