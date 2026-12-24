@@ -6,8 +6,8 @@
       "id": "G9",
       "label": "التاسع الأساسي",
       "file": "store-G9.json",
-      "rev": "1dee5a0200e6984d",
-      "count": 9
+      "rev": "f9637b753b672a04",
+      "count": 10
     },
     {
       "id": "G12S",
@@ -247,6 +247,18 @@
       "subject": "اللغة الفرنسية",
       "grade": "G9",
       "family": "language",
+      "version": 1,
+      "date": "2026-12-24",
+      "min_teacher": 46,
+      "specialist_reviewed": false
+    },
+    {
+      "id": "G9_Geography",
+      "status": "available",
+      "title": "الجغرافية",
+      "subject": "الجغرافية",
+      "grade": "G9",
+      "family": "social",
       "version": 1,
       "date": "2026-12-24",
       "min_teacher": 46,

@@ -1345,6 +1345,50 @@
           "changes": "الإصدار الأول: الصفحات 5–18، 60 سؤالاً."
         }
       ]
+    },
+    {
+      "id": "G9_Geography",
+      "status": "available",
+      "price": "free",
+      "title": "الجغرافية",
+      "grade": "G9",
+      "family": "social",
+      "subject": "الجغرافية",
+      "units": [
+        "الوطن العربيّ (موقعه وأقاليمه، ومكانة سورية فيه)"
+      ],
+      "pages": [
+        8,
+        32
+      ],
+      "book_pages": 176,
+      "review": [
+        {
+          "kind": "auto",
+          "reviewer": "محرك الحزم",
+          "scope": "الحزمة كاملة",
+          "result": "0 أخطاء و0 تحذيرات في 52 سؤالاً؛ المستويات 23/54/23 (الهدف 20/50/30)؛ الأنماط 56/12/13/19 (الهدف 50/15/15/20)"
+        }
+      ],
+      "specialist_reviewed": false,
+      "mcq": 30,
+      "essay": 13,
+      "version": 1,
+      "content_id": "3cdca555798598897ec8cbb0d354ea2630738e10f3c721f1c412fdeae4225061",
+      "date": "2026-12-24",
+      "size": 1849627,
+      "sha256": "0f4fff3d66589d08bfaad2534b9050c48b8d5322def7a8f2785c7add65e494a8",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Geography-v1/G9_Geography-v1.himma",
+      "truefalse": 9,
+      "min_teacher": 46,
+      "changes": "الإصدار الأول: الصفحات 8–32، 52 سؤالاً.",
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-24",
+          "changes": "الإصدار الأول: الصفحات 8–32، 52 سؤالاً."
+        }
+      ]
     }
   ],
   "families": [
