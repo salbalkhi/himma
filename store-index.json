@@ -6,8 +6,8 @@
       "id": "G9",
       "label": "التاسع الأساسي",
       "file": "store-G9.json",
-      "rev": "ede7235d4148e884",
-      "count": 8
+      "rev": "1dee5a0200e6984d",
+      "count": 9
     },
     {
       "id": "G12S",
@@ -237,6 +237,18 @@
       "family": "language",
       "version": 6,
       "date": "2026-12-23",
+      "min_teacher": 46,
+      "specialist_reviewed": false
+    },
+    {
+      "id": "G9_French",
+      "status": "available",
+      "title": "Imar – Méthode de français",
+      "subject": "اللغة الفرنسية",
+      "grade": "G9",
+      "family": "language",
+      "version": 1,
+      "date": "2026-12-24",
       "min_teacher": 46,
       "specialist_reviewed": false
     }

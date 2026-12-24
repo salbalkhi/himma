@@ -555,6 +555,50 @@
           "changes": "الإصدار الأول: الصفحات 4–12، 78 سؤالاً."
         }
       ]
+    },
+    {
+      "id": "G9_French",
+      "status": "available",
+      "price": "free",
+      "title": "Imar – Méthode de français",
+      "grade": "G9",
+      "family": "language",
+      "subject": "اللغة الفرنسية",
+      "units": [
+        "Unité 1 : Mon entourage"
+      ],
+      "pages": [
+        5,
+        18
+      ],
+      "book_pages": 92,
+      "review": [
+        {
+          "kind": "auto",
+          "reviewer": "محرك الحزم",
+          "scope": "الحزمة كاملة",
+          "result": "0 أخطاء و0 تحذيرات في 60 سؤالاً؛ المستويات 23/47/30 (الهدف 20/50/30)؛ الأنماط 53/15/12/20 (الهدف 50/15/15/20)"
+        }
+      ],
+      "specialist_reviewed": false,
+      "mcq": 41,
+      "essay": 8,
+      "version": 1,
+      "content_id": "8b9315b0f07e6ad7fb10653de2dffa8d2858cfdf61945ad06a6c68b0735c0315",
+      "date": "2026-12-24",
+      "size": 33668,
+      "sha256": "e0aa6cc4a9fd76d650408cccb29e9bd28c1e8c2cca3e117057628c7343edd95f",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_French-v1/G9_French-v1.himma",
+      "truefalse": 11,
+      "min_teacher": 46,
+      "changes": "الإصدار الأول: الصفحات 5–18، 60 سؤالاً.",
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-24",
+          "changes": "الإصدار الأول: الصفحات 5–18، 60 سؤالاً."
+        }
+      ]
     }
   ]
 }
