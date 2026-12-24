@@ -27,22 +27,27 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 217 سؤالاً؛ المستويات 19/49/32 (الهدف 20/50/30)؛ الأنماط 51/16/12/21 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 231 سؤالاً؛ المستويات 19/48/33 (الهدف 20/50/30)؛ الأنماط 50/16/11/23 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
       "mcq": 170,
-      "essay": 20,
-      "version": 5,
-      "content_id": "e9ff821c0cbfb0d216f2c8e4eb64ac6d102b0184bcf668e6d79285907e5e544b",
+      "essay": 26,
+      "version": 6,
+      "content_id": "10c3f677404823588fc89583e50c7c39e42d53beea869592941ea0795f95f3d0",
       "date": "2026-12-24",
-      "size": 288052,
-      "sha256": "c4b1e8499958e285304b60259480287805601e7fe0c3eb5a1635e9fe809f958f",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Algebra-v5/G9_Algebra-v5.himma",
-      "numeric": 27,
+      "size": 326816,
+      "sha256": "8426fd48b206c06aa2941aed0b2823415f420562231c92d333d5db80a457c753",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Algebra-v6/G9_Algebra-v6.himma",
+      "numeric": 35,
       "min_teacher": 15,
-      "changes": "217 سؤالاً (كانت 213).",
+      "changes": "231 سؤالاً (كانت 217).",
       "history": [
+        {
+          "version": 6,
+          "date": "2026-12-24",
+          "changes": "231 سؤالاً (كانت 217)."
+        },
         {
           "version": 5,
           "date": "2026-12-24",
