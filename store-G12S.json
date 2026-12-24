@@ -656,22 +656,27 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 132 سؤالاً؛ المستويات 18/45/36 (الهدف 20/50/30)؛ الأنماط 55/14/14/18 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 197 سؤالاً؛ المستويات 23/48/29 (الهدف 20/50/30)؛ الأنماط 61/9/9/20 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
       "mcq": 96,
-      "essay": 12,
-      "version": 2,
-      "content_id": "b86811a8104e4b0cd1c140900dc67f3fdc95c690f982111f5e74751753896b46",
-      "date": "2026-12-23",
-      "size": 930449,
-      "sha256": "ffb17c8256a87149c4bd08a912ebdd79c25ac289732f7334c663a45967d80945",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Biology-v2/G12S_Biology-v2.himma",
+      "essay": 77,
+      "version": 3,
+      "content_id": "27eb9b94618ec037971b8e60a58706006cb8767bbc028e2d1d3eee59bb6e72eb",
+      "date": "2026-12-24",
+      "size": 1071507,
+      "sha256": "dc9f797e5d102ab1efa452b0c0be52b362afc67e61c2f46d22d9c4399ba3ab29",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Biology-v3/G12S_Biology-v3.himma",
       "truefalse": 24,
       "min_teacher": 46,
-      "changes": "تصحيحات في الأسئلة.",
+      "changes": "197 سؤالاً (كانت 132).",
       "history": [
+        {
+          "version": 3,
+          "date": "2026-12-24",
+          "changes": "197 سؤالاً (كانت 132)."
+        },
         {
           "version": 2,
           "date": "2026-12-23",
