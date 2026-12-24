@@ -1,37 +1,25 @@
 {
   "teacher": {
-    "versionCode": 47,
-    "versionName": "0.21.2",
-    "url": "https://github.com/salbalkhi/himma/releases/download/teacher-v0.21.2/himma-teacher-0.21.2.apk",
-    "sha256": "0f41517a79f1e6b51ee22f88bbd2f56292bbd25715c3005fe5b82b70b83aa1a5",
-    "size": 14691018,
+    "versionCode": 50,
+    "versionName": "0.24.0",
+    "url": "https://github.com/salbalkhi/himma/releases/download/teacher-v0.24.0/himma-teacher-0.24.0.apk",
+    "sha256": "3736f867629c4ce79d5cbaab4f83e0f77f21f37a07b8b411d275a7834e2b066b",
+    "size": 14708473,
     "notes": [
-      "إصلاح: في التصحيح الذكي، العلامة الكاملة لبند من 0.75 (مثل حزمة العربي) صارت تُقبل وتُعتمد؛ كانت تظهر 0.8 فتُرفض.",
-      "العلامات تظهر بمنزلتين عشريتين عند الحاجة (0.75 بدل 0.8)."
+      "جديد: «إعادة فتح الامتحان» لطالب سلّم أو انتهى وقته. من شاشة متابعة الامتحان اضغط ⋮ بجانب اسمه، ثم اختر الدقائق الإضافية.",
+      "يكمل الطالب من حيث توقف وتبقى إجاباته، ويعود إليه ما بقي من وقته عند التسليم مع الدقائق التي أضفتها."
     ],
     "min_client_api": 1,
     "min_versionCode": 0,
-    "beta": {
-      "versionCode": 50,
-      "versionName": "0.24.0",
-      "url": "https://github.com/salbalkhi/himma/releases/download/teacher-v0.24.0/himma-teacher-0.24.0.apk",
-      "sha256": "3736f867629c4ce79d5cbaab4f83e0f77f21f37a07b8b411d275a7834e2b066b",
-      "size": 14708473,
-      "notes": [
-        "جديد: «إعادة فتح الامتحان» لطالب سلّم أو انتهى وقته. من شاشة متابعة الامتحان اضغط ⋮ بجانب اسمه، ثم اختر الدقائق الإضافية.",
-        "يكمل الطالب من حيث توقف وتبقى إجاباته، ويعود إليه ما بقي من وقته عند التسليم مع الدقائق التي أضفتها."
-      ],
-      "min_client_api": 1,
-      "min_versionCode": 0
-    },
     "previous": {
-      "versionCode": 46,
-      "versionName": "0.21.1",
-      "url": "https://github.com/salbalkhi/himma/releases/download/teacher-v0.21.1/himma-teacher-0.21.1.apk",
-      "sha256": "3b7a4ac23f07225e45b4134ac4f99a4c2fa8fb66a556e611bc46439bcb2735dd",
-      "size": 14691022,
+      "versionCode": 47,
+      "versionName": "0.21.2",
+      "url": "https://github.com/salbalkhi/himma/releases/download/teacher-v0.21.2/himma-teacher-0.21.2.apk",
+      "sha256": "0f41517a79f1e6b51ee22f88bbd2f56292bbd25715c3005fe5b82b70b83aa1a5",
+      "size": 14691018,
       "notes": [
-        "يحمل تطبيق التلفاز 0.8.1 بنص أوضح لشاشة «لا اتصال»."
+        "إصلاح: في التصحيح الذكي، العلامة الكاملة لبند من 0.75 (مثل حزمة العربي) صارت تُقبل وتُعتمد؛ كانت تظهر 0.8 فتُرفض.",
+        "العلامات تظهر بمنزلتين عشريتين عند الحاجة (0.75 بدل 0.8)."
       ],
       "min_client_api": 1,
       "min_versionCode": 0
