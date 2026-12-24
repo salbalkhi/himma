@@ -649,6 +649,50 @@
           "changes": "الإصدار الأول: الصفحات 8–32، 52 سؤالاً."
         }
       ]
+    },
+    {
+      "id": "G9_History",
+      "status": "available",
+      "price": "free",
+      "title": "التاريخ",
+      "grade": "G9",
+      "family": "social",
+      "subject": "التاريخ",
+      "units": [
+        "سورية منذ الحرب العالمية الأولى حتى الوقت الحاضر"
+      ],
+      "pages": [
+        11,
+        32
+      ],
+      "book_pages": 123,
+      "review": [
+        {
+          "kind": "auto",
+          "reviewer": "محرك الحزم",
+          "scope": "الحزمة كاملة",
+          "result": "0 أخطاء و0 تحذيرات في 83 سؤالاً؛ المستويات 22/47/31 (الهدف 20/50/30)؛ الأنماط 54/11/10/25 (الهدف 50/15/15/20)"
+        }
+      ],
+      "specialist_reviewed": false,
+      "mcq": 38,
+      "essay": 31,
+      "version": 1,
+      "content_id": "dccf7c94716626c1d5bd52cddd7d6adef31703e728270eedc2293c1186130145",
+      "date": "2026-12-24",
+      "size": 1164517,
+      "sha256": "8e0ead883ad148d260bfd2733dddf98f98b8920b46b8b33fb36cbc584753ae5f",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_History-v1/G9_History-v1.himma",
+      "truefalse": 14,
+      "min_teacher": 46,
+      "changes": "الإصدار الأول: الصفحات 11–32، 83 سؤالاً.",
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-24",
+          "changes": "الإصدار الأول: الصفحات 11–32، 83 سؤالاً."
+        }
+      ]
     }
   ]
 }

@@ -6,8 +6,8 @@
       "id": "G9",
       "label": "التاسع الأساسي",
       "file": "store-G9.json",
-      "rev": "da3c1528ad5abc9b",
-      "count": 10
+      "rev": "fb0ed824668317f8",
+      "count": 11
     },
     {
       "id": "G12S",
@@ -257,6 +257,18 @@
       "status": "available",
       "title": "الجغرافية",
       "subject": "الجغرافية",
+      "grade": "G9",
+      "family": "social",
+      "version": 1,
+      "date": "2026-12-24",
+      "min_teacher": 46,
+      "specialist_reviewed": false
+    },
+    {
+      "id": "G9_History",
+      "status": "available",
+      "title": "التاريخ",
+      "subject": "التاريخ",
       "grade": "G9",
       "family": "social",
       "version": 1,
