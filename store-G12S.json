@@ -537,11 +537,12 @@
         "الكيمياء النّوويّة",
         "الغازات",
         "حركيّة التّفاعلات الكيميائيّة",
-        "الكيمياء التّحليليّة"
+        "الكيمياء التّحليليّة",
+        "الكيمياء العضويّة"
       ],
       "pages": [
         3,
-        121
+        183
       ],
       "book_pages": 184,
       "review": [
@@ -549,23 +550,28 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 296 سؤالاً؛ المستويات 16/45/40 (الهدف 20/50/30)؛ الأنماط 48/17/11/24 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 450 سؤالاً؛ المستويات 16/45/39 (الهدف 20/50/30)؛ الأنماط 48/17/12/24 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
-      "mcq": 154,
-      "essay": 75,
-      "version": 4,
-      "content_id": "0c71fb72c89a6a63ba3e76eb6f1d72ea6d0c75cfc01b340ae0cf62f786b41eaa",
-      "date": "2026-12-24",
-      "size": 2284369,
-      "sha256": "6d6d6dd62b60670b53ed104abed88f772b809e31e4fd70460dbf1b0140bc4a6e",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Chemistry-v4/G12S_Chemistry-v4.himma",
-      "numeric": 44,
+      "mcq": 246,
+      "essay": 115,
+      "version": 5,
+      "content_id": "409a5baf8fb42aaddc286527d3c7a61bad8a8d36c9d72efcdd854c06a0272879",
+      "date": "2026-12-25",
+      "size": 2658447,
+      "sha256": "7ad342277fdcfcfdf6d4f56beb7a2d317788d8735a5d9446eb507d73ef6c0105",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Chemistry-v5/G12S_Chemistry-v5.himma",
+      "numeric": 54,
       "min_teacher": 46,
-      "truefalse": 23,
-      "changes": "أُضيفت: الكيمياء التّحليليّة؛ الصفحات 3–121 (كانت 3–75)؛ 296 سؤالاً (كانت 167).",
+      "truefalse": 35,
+      "changes": "أُضيفت: الكيمياء العضويّة؛ الصفحات 3–183 (كانت 3–121)؛ 450 سؤالاً (كانت 296).",
       "history": [
+        {
+          "version": 5,
+          "date": "2026-12-25",
+          "changes": "أُضيفت: الكيمياء العضويّة؛ الصفحات 3–183 (كانت 3–121)؛ 450 سؤالاً (كانت 296)."
+        },
         {
           "version": 4,
           "date": "2026-12-24",
