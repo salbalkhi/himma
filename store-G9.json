@@ -15,11 +15,12 @@
         "الأعداد والكسور",
         "قوى الأعداد العادية - الحساب بالرموز",
         "معادلات ومتراجحات",
-        "جمل المعادلات"
+        "جمل المعادلات",
+        "التابع"
       ],
       "pages": [
         6,
-        76
+        93
       ],
       "book_pages": 116,
       "review": [
@@ -27,22 +28,27 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 245 سؤالاً؛ المستويات 18/48/33 (الهدف 20/50/30)؛ الأنماط 50/16/10/24 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 289 سؤالاً؛ المستويات 19/48/34 (الهدف 20/50/30)؛ الأنماط 51/16/10/24 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
-      "mcq": 170,
-      "essay": 32,
-      "version": 7,
-      "content_id": "7ae0adc581fbcf2f491a45a17d25b67862bd8274e2743654dcf9f945703d84ad",
+      "mcq": 200,
+      "essay": 38,
+      "version": 8,
+      "content_id": "9d52b8e3f2c1fc1e076febc73b4f37b1525508ae9d44f7e59d7ce2a7508f188f",
       "date": "2026-12-25",
-      "size": 535537,
-      "sha256": "4e1b19e94059534f364c0ada2971f2491dc2a289e4dde1cd5374191ad1f3966f",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Algebra-v7/G9_Algebra-v7.himma",
-      "numeric": 43,
+      "size": 1183346,
+      "sha256": "d7e59f2a28abd3087c336f3c665bc4ef609e3407178618e7e839b6281568191d",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Algebra-v8/G9_Algebra-v8.himma",
+      "numeric": 51,
       "min_teacher": 15,
-      "changes": "245 سؤالاً (كانت 231).",
+      "changes": "أُضيفت: التابع؛ الصفحات 6–93 (كانت 6–76)؛ 289 سؤالاً (كانت 245).",
       "history": [
+        {
+          "version": 8,
+          "date": "2026-12-25",
+          "changes": "أُضيفت: التابع؛ الصفحات 6–93 (كانت 6–76)؛ 289 سؤالاً (كانت 245)."
+        },
         {
           "version": 7,
           "date": "2026-12-25",
