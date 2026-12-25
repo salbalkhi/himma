@@ -1351,11 +1351,12 @@
         "Unité 2 : Je suis solidaire",
         "Unité 3 : La culture",
         "Unité 4 : .com",
-        "Unité 5 : Je me sens bien"
+        "Unité 5 : Je me sens bien",
+        "Unité 6 : J'ai besoin de toi !"
       ],
       "pages": [
         5,
-        74
+        88
       ],
       "book_pages": 92,
       "review": [
@@ -1363,22 +1364,27 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 297 سؤالاً؛ المستويات 22/46/31 (الهدف 20/50/30)؛ الأنماط 55/13/12/20 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 355 سؤالاً؛ المستويات 22/47/31 (الهدف 20/50/30)؛ الأنماط 54/13/12/20 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
-      "mcq": 202,
-      "essay": 40,
-      "version": 5,
-      "content_id": "978a888eecd61b37baf5c39652bc77a1c929bc026afa8fc0442af4026ef02edb",
+      "mcq": 241,
+      "essay": 48,
+      "version": 6,
+      "content_id": "9fe66cc8d342e9801e71615bef5c2cfe158c36837d06c76acd253f5931a3ff05",
       "date": "2026-12-25",
-      "size": 158284,
-      "sha256": "058aaa0c6bde44ea77ad06d3b1678e94a68ddcffda8a154e8ac09843b708fee0",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_French-v5/G9_French-v5.himma",
-      "truefalse": 55,
+      "size": 189117,
+      "sha256": "7470573fa5dd8eec8776366c5c04bdccc0a09e446fd32a90344544d7c6d2f7c3",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_French-v6/G9_French-v6.himma",
+      "truefalse": 66,
       "min_teacher": 46,
-      "changes": "أُضيفت: Unité 5 : Je me sens bien؛ الصفحات 5–74 (كانت 5–60)؛ 297 سؤالاً (كانت 237).",
+      "changes": "أُضيفت: Unité 6 : J'ai besoin de toi !؛ الصفحات 5–88 (كانت 5–74)؛ 355 سؤالاً (كانت 297).",
       "history": [
+        {
+          "version": 6,
+          "date": "2026-12-25",
+          "changes": "أُضيفت: Unité 6 : J'ai besoin de toi !؛ الصفحات 5–88 (كانت 5–74)؛ 355 سؤالاً (كانت 297)."
+        },
         {
           "version": 5,
           "date": "2026-12-25",
