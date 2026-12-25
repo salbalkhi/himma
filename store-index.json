@@ -6,7 +6,7 @@
       "id": "G9",
       "label": "التاسع الأساسي",
       "file": "store-G9.json",
-      "rev": "0608710debff1417",
+      "rev": "e739587b37a29116",
       "count": 11
     },
     {
@@ -259,7 +259,7 @@
       "subject": "الجغرافية",
       "grade": "G9",
       "family": "social",
-      "version": 3,
+      "version": 4,
       "date": "2026-12-25",
       "min_teacher": 46,
       "specialist_reviewed": false
