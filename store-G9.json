@@ -637,11 +637,12 @@
       "family": "social",
       "subject": "الجغرافية",
       "units": [
-        "الوطن العربيّ (موقعه وأقاليمه، ومكانة سورية فيه)"
+        "الوطن العربيّ (موقعه وأقاليمه، ومكانة سورية فيه)",
+        "الموارد الطبيعيّة والبيئات في الوطن العربيّ وسورية"
       ],
       "pages": [
         8,
-        32
+        84
       ],
       "book_pages": 176,
       "review": [
@@ -649,22 +650,27 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 52 سؤالاً؛ المستويات 23/54/23 (الهدف 20/50/30)؛ الأنماط 56/12/13/19 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 164 سؤالاً؛ المستويات 20/55/25 (الهدف 20/50/30)؛ الأنماط 55/11/15/20 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
-      "mcq": 30,
-      "essay": 13,
-      "version": 1,
-      "content_id": "3cdca555798598897ec8cbb0d354ea2630738e10f3c721f1c412fdeae4225061",
-      "date": "2026-12-24",
-      "size": 1849627,
-      "sha256": "0f4fff3d66589d08bfaad2534b9050c48b8d5322def7a8f2785c7add65e494a8",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Geography-v1/G9_Geography-v1.himma",
-      "truefalse": 9,
+      "mcq": 93,
+      "essay": 46,
+      "version": 2,
+      "content_id": "8dd56159350a27ae6e24068ddc798e85f7291089f34ca9bd0768c06f8a164228",
+      "date": "2026-12-25",
+      "size": 4001067,
+      "sha256": "eef02ddc813bd8b3c78e590f8dad209b4e7d55302809b6392b1667181edb5fc7",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Geography-v2/G9_Geography-v2.himma",
+      "truefalse": 25,
       "min_teacher": 46,
-      "changes": "الإصدار الأول: الصفحات 8–32، 52 سؤالاً.",
+      "changes": "أُضيفت: الموارد الطبيعيّة والبيئات في الوطن العربيّ وسورية؛ الصفحات 8–84 (كانت 8–32)؛ 164 سؤالاً (كانت 52).",
       "history": [
+        {
+          "version": 2,
+          "date": "2026-12-25",
+          "changes": "أُضيفت: الموارد الطبيعيّة والبيئات في الوطن العربيّ وسورية؛ الصفحات 8–84 (كانت 8–32)؛ 164 سؤالاً (كانت 52)."
+        },
         {
           "version": 1,
           "date": "2026-12-24",
