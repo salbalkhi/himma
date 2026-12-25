@@ -6,7 +6,7 @@
       "id": "G9",
       "label": "التاسع الأساسي",
       "file": "store-G9.json",
-      "rev": "86a4b3ea48fbe793",
+      "rev": "f2dda2f0ed47d435",
       "count": 11
     },
     {
@@ -271,8 +271,8 @@
       "subject": "التاريخ",
       "grade": "G9",
       "family": "social",
-      "version": 1,
-      "date": "2026-12-24",
+      "version": 2,
+      "date": "2026-12-25",
       "min_teacher": 46,
       "specialist_reviewed": false
     }
