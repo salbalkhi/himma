@@ -6,7 +6,7 @@
       "id": "G9",
       "label": "التاسع الأساسي",
       "file": "store-G9.json",
-      "rev": "615b668d6d72e246",
+      "rev": "e66e04d79304cbf9",
       "count": 11
     },
     {
@@ -47,8 +47,8 @@
       "subject": "الرياضيات – الجبر",
       "grade": "G9",
       "family": "math",
-      "version": 6,
-      "date": "2026-12-24",
+      "version": 7,
+      "date": "2026-12-25",
       "min_teacher": 15,
       "specialist_reviewed": false
     },
@@ -247,7 +247,7 @@
       "subject": "اللغة الفرنسية",
       "grade": "G9",
       "family": "language",
-      "version": 6,
+      "version": 5,
       "date": "2026-12-25",
       "min_teacher": 46,
       "specialist_reviewed": false

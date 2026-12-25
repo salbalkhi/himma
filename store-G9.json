@@ -27,22 +27,27 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 231 سؤالاً؛ المستويات 19/48/33 (الهدف 20/50/30)؛ الأنماط 50/16/11/23 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 245 سؤالاً؛ المستويات 18/48/33 (الهدف 20/50/30)؛ الأنماط 50/16/10/24 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
       "mcq": 170,
-      "essay": 26,
-      "version": 6,
-      "content_id": "10c3f677404823588fc89583e50c7c39e42d53beea869592941ea0795f95f3d0",
-      "date": "2026-12-24",
-      "size": 326816,
-      "sha256": "8426fd48b206c06aa2941aed0b2823415f420562231c92d333d5db80a457c753",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Algebra-v6/G9_Algebra-v6.himma",
-      "numeric": 35,
+      "essay": 32,
+      "version": 7,
+      "content_id": "7ae0adc581fbcf2f491a45a17d25b67862bd8274e2743654dcf9f945703d84ad",
+      "date": "2026-12-25",
+      "size": 535537,
+      "sha256": "4e1b19e94059534f364c0ada2971f2491dc2a289e4dde1cd5374191ad1f3966f",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Algebra-v7/G9_Algebra-v7.himma",
+      "numeric": 43,
       "min_teacher": 15,
-      "changes": "231 سؤالاً (كانت 217).",
+      "changes": "245 سؤالاً (كانت 231).",
       "history": [
+        {
+          "version": 7,
+          "date": "2026-12-25",
+          "changes": "245 سؤالاً (كانت 231)."
+        },
         {
           "version": 6,
           "date": "2026-12-24",
@@ -579,12 +584,11 @@
         "Unité 2 : Je suis solidaire",
         "Unité 3 : La culture",
         "Unité 4 : .com",
-        "Unité 5 : Je me sens bien",
-        "Unité 6 : J'ai besoin de toi !"
+        "Unité 5 : Je me sens bien"
       ],
       "pages": [
         5,
-        88
+        74
       ],
       "book_pages": 92,
       "review": [
@@ -592,27 +596,22 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 355 سؤالاً؛ المستويات 22/47/31 (الهدف 20/50/30)؛ الأنماط 54/13/12/20 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 297 سؤالاً؛ المستويات 22/46/31 (الهدف 20/50/30)؛ الأنماط 55/13/12/20 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
-      "mcq": 241,
-      "essay": 48,
-      "version": 6,
-      "content_id": "9fe66cc8d342e9801e71615bef5c2cfe158c36837d06c76acd253f5931a3ff05",
+      "mcq": 202,
+      "essay": 40,
+      "version": 5,
+      "content_id": "978a888eecd61b37baf5c39652bc77a1c929bc026afa8fc0442af4026ef02edb",
       "date": "2026-12-25",
-      "size": 189117,
-      "sha256": "216dcebe4b97457750da18f61f5b2c16332473da1d1fc0908ece1a7c436e589d",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_French-v6/G9_French-v6.himma",
-      "truefalse": 66,
+      "size": 158284,
+      "sha256": "058aaa0c6bde44ea77ad06d3b1678e94a68ddcffda8a154e8ac09843b708fee0",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_French-v5/G9_French-v5.himma",
+      "truefalse": 55,
       "min_teacher": 46,
-      "changes": "أُضيفت: Unité 6 : J'ai besoin de toi !؛ الصفحات 5–88 (كانت 5–74)؛ 355 سؤالاً (كانت 297).",
+      "changes": "أُضيفت: Unité 5 : Je me sens bien؛ الصفحات 5–74 (كانت 5–60)؛ 297 سؤالاً (كانت 237).",
       "history": [
-        {
-          "version": 6,
-          "date": "2026-12-25",
-          "changes": "أُضيفت: Unité 6 : J'ai besoin de toi !؛ الصفحات 5–88 (كانت 5–74)؛ 355 سؤالاً (كانت 297)."
-        },
         {
           "version": 5,
           "date": "2026-12-25",
