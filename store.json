@@ -1335,11 +1335,12 @@
         "Unité 1 : Mon entourage",
         "Unité 2 : Je suis solidaire",
         "Unité 3 : La culture",
-        "Unité 4 : .com"
+        "Unité 4 : .com",
+        "Unité 5 : Je me sens bien"
       ],
       "pages": [
         5,
-        60
+        74
       ],
       "book_pages": 92,
       "review": [
@@ -1347,22 +1348,27 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 237 سؤالاً؛ المستويات 23/46/31 (الهدف 20/50/30)؛ الأنماط 54/14/12/20 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 297 سؤالاً؛ المستويات 22/46/31 (الهدف 20/50/30)؛ الأنماط 55/13/12/20 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
-      "mcq": 161,
-      "essay": 32,
-      "version": 4,
-      "content_id": "374fc464767326b2957f698e289ebe4e5584c6b2127caf4a641c55325a5da740",
+      "mcq": 202,
+      "essay": 40,
+      "version": 5,
+      "content_id": "978a888eecd61b37baf5c39652bc77a1c929bc026afa8fc0442af4026ef02edb",
       "date": "2026-12-25",
-      "size": 127619,
-      "sha256": "e9d17d6392f61620db717d2da12302d8ea69cbb1f46d3b3950816fb59df07a75",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_French-v4/G9_French-v4.himma",
-      "truefalse": 44,
+      "size": 158284,
+      "sha256": "058aaa0c6bde44ea77ad06d3b1678e94a68ddcffda8a154e8ac09843b708fee0",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_French-v5/G9_French-v5.himma",
+      "truefalse": 55,
       "min_teacher": 46,
-      "changes": "أُضيفت: Unité 4 : .com؛ الصفحات 5–60 (كانت 5–46)؛ 237 سؤالاً (كانت 178).",
+      "changes": "أُضيفت: Unité 5 : Je me sens bien؛ الصفحات 5–74 (كانت 5–60)؛ 297 سؤالاً (كانت 237).",
       "history": [
+        {
+          "version": 5,
+          "date": "2026-12-25",
+          "changes": "أُضيفت: Unité 5 : Je me sens bien؛ الصفحات 5–74 (كانت 5–60)؛ 297 سؤالاً (كانت 237)."
+        },
         {
           "version": 4,
           "date": "2026-12-25",
