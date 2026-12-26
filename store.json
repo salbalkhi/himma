@@ -114,11 +114,12 @@
         "قوى الأعداد العادية - الحساب بالرموز",
         "معادلات ومتراجحات",
         "جمل المعادلات",
-        "التابع"
+        "التابع",
+        "مبادئ الاحتمال والإحصاء"
       ],
       "pages": [
         6,
-        93
+        116
       ],
       "book_pages": 116,
       "review": [
@@ -126,22 +127,27 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 289 سؤالاً؛ المستويات 19/48/34 (الهدف 20/50/30)؛ الأنماط 51/16/10/24 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 350 سؤالاً؛ المستويات 19/48/33 (الهدف 20/50/30)؛ الأنماط 51/16/11/23 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
-      "mcq": 200,
-      "essay": 38,
-      "version": 8,
-      "content_id": "9d52b8e3f2c1fc1e076febc73b4f37b1525508ae9d44f7e59d7ce2a7508f188f",
-      "date": "2026-12-25",
-      "size": 1183346,
-      "sha256": "d7e59f2a28abd3087c336f3c665bc4ef609e3407178618e7e839b6281568191d",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Algebra-v8/G9_Algebra-v8.himma",
-      "numeric": 51,
+      "mcq": 245,
+      "essay": 44,
+      "version": 9,
+      "content_id": "fbe9b06303f3ba424702b7bd50194984b3b1e4375c7e62786a7222d254ae37f9",
+      "date": "2026-12-26",
+      "size": 1698112,
+      "sha256": "52f2a5d3bb0866f46645d1f2889294c7755cbe1b3ad6ddb5dcedcea833ebfd02",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Algebra-v9/G9_Algebra-v9.himma",
+      "numeric": 61,
       "min_teacher": 15,
-      "changes": "أُضيفت: التابع؛ الصفحات 6–93 (كانت 6–76)؛ 289 سؤالاً (كانت 245).",
+      "changes": "أُضيفت: مبادئ الاحتمال والإحصاء؛ الصفحات 6–116 (كانت 6–93)؛ 350 سؤالاً (كانت 289).",
       "history": [
+        {
+          "version": 9,
+          "date": "2026-12-26",
+          "changes": "أُضيفت: مبادئ الاحتمال والإحصاء؛ الصفحات 6–116 (كانت 6–93)؛ 350 سؤالاً (كانت 289)."
+        },
         {
           "version": 8,
           "date": "2026-12-25",
