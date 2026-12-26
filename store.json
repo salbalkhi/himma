@@ -15,11 +15,12 @@
         "Unit 2: Success",
         "Unit 3: Medicine",
         "Unit 4: Engineering",
-        "Unit 5: Civil Rights"
+        "Unit 5: Civil Rights",
+        "Unit 6: United Nations"
       ],
       "pages": [
         8,
-        58
+        64
       ],
       "book_pages": 128,
       "review": [
@@ -27,20 +28,25 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 205 سؤالاً؛ المستويات 20/51/29 (الهدف 20/50/30)؛ الأنماط 51/15/15/20 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 254 سؤالاً؛ المستويات 20/51/29 (الهدف 20/50/30)؛ الأنماط 51/15/15/19 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
-      "mcq": 200,
-      "essay": 5,
-      "version": 4,
-      "content_id": "0e75befc1a5f009f7765a4fa24ff3dca0ed50d9869b2a7c2cf4760024e9ab443",
-      "date": "2026-12-14",
-      "size": 88135,
-      "sha256": "0d49efb9850735b5ebe50c560f6d895dec49c638af6dfd5e42453dd41d683f7b",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_English-v4/G12S_English-v4.himma",
-      "changes": "تحديث الاسم أو سجل المراجعة.",
+      "mcq": 237,
+      "essay": 17,
+      "version": 5,
+      "content_id": "bc8e78d7a3c69945cf601351dde999186f444a30040f4cba6c38508b727f7aac",
+      "date": "2026-12-26",
+      "size": 120771,
+      "sha256": "5537813c48b4cbc2e56a06a8b2e1d6397b16c3b01a45765d3caee65d0124d41e",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_English-v5/G12S_English-v5.himma",
+      "changes": "أُضيفت: Unit 6: United Nations؛ الصفحات 8–64 (كانت 8–58)؛ 254 سؤالاً (كانت 205).",
       "history": [
+        {
+          "version": 5,
+          "date": "2026-12-26",
+          "changes": "أُضيفت: Unit 6: United Nations؛ الصفحات 8–64 (كانت 8–58)؛ 254 سؤالاً (كانت 205)."
+        },
         {
           "version": 4,
           "date": "2026-12-14",
