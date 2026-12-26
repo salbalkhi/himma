@@ -657,11 +657,12 @@
       "subject": "علم الأحياء",
       "units": [
         "الوحدة الأولى",
-        "الوحدة الثانية"
+        "الوحدة الثانية",
+        "الوحدة الثالثة"
       ],
       "pages": [
         8,
-        213
+        248
       ],
       "book_pages": 287,
       "review": [
@@ -669,23 +670,28 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 689 سؤالاً؛ المستويات 16/50/34 (الهدف 20/50/30)؛ الأنماط 60/10/9/21 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 757 سؤالاً؛ المستويات 16/51/33 (الهدف 20/50/30)؛ الأنماط 59/10/9/21 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
-      "mcq": 340,
-      "essay": 259,
-      "version": 10,
-      "content_id": "296e1453461abca84116a11493468bd6af932cf610e6477b7828c58cd3af86d4",
+      "mcq": 375,
+      "essay": 277,
+      "version": 11,
+      "content_id": "acd8f76ca5b305368f65f28e3adc2a13d9a26f956092316e8ea965f9021b6d41",
       "date": "2026-12-26",
-      "size": 2801260,
-      "sha256": "5edf72aace1b872c7353865639e6e0664ddd5a024897f12ea1a1b85ff7c985c4",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Biology-v10/G12S_Biology-v10.himma",
-      "numeric": 4,
+      "size": 2973622,
+      "sha256": "656dcfc1da48402df01863bff99a13fa5635b67462fdace7b4c7493f12701c5f",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Biology-v11/G12S_Biology-v11.himma",
+      "numeric": 9,
       "min_teacher": 46,
-      "truefalse": 86,
-      "changes": "الصفحات 8–213 (كانت 8–207)؛ 689 سؤالاً (كانت 649).",
+      "truefalse": 96,
+      "changes": "أُضيفت: الوحدة الثالثة؛ الصفحات 8–248 (كانت 8–213)؛ 757 سؤالاً (كانت 689).",
       "history": [
+        {
+          "version": 11,
+          "date": "2026-12-26",
+          "changes": "أُضيفت: الوحدة الثالثة؛ الصفحات 8–248 (كانت 8–213)؛ 757 سؤالاً (كانت 689)."
+        },
         {
           "version": 10,
           "date": "2026-12-26",
