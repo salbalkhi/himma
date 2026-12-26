@@ -803,20 +803,25 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 647 سؤالاً؛ المستويات 19/53/27 (الهدف 20/50/30)؛ الأنماط 55/14/13/18 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 661 سؤالاً؛ المستويات 20/53/26 (الهدف 20/50/30)؛ الأنماط 56/13/13/18 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
       "mcq": 580,
-      "essay": 67,
-      "version": 6,
-      "content_id": "fc1bef7e2628489c7ca254cbcf56dc82fc7adbcd7fbdb0354db2323dfe7e0309",
+      "essay": 81,
+      "version": 7,
+      "content_id": "e5d70279fe6acc009bdcd3729e06a8e8c4368436f0161985249ee23415fff76c",
       "date": "2026-12-26",
-      "size": 418894,
-      "sha256": "e5649915149bc88deda62810c7680db66629933ede6bc30a4708b489a4a850b4",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Arabic-v6/G9_Arabic-v6.himma",
-      "changes": "أُضيفت: ظواهرُ إنسانيّةٌ؛ الصفحات 3–199 (كانت 3–176)؛ 647 سؤالاً (كانت 557).",
+      "size": 425843,
+      "sha256": "5bef985e512baf6a803f95eee09139402d504408c0fa6a1fd4b487b25d69fde3",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Arabic-v7/G9_Arabic-v7.himma",
+      "changes": "661 سؤالاً (كانت 647).",
       "history": [
+        {
+          "version": 7,
+          "date": "2026-12-26",
+          "changes": "661 سؤالاً (كانت 647)."
+        },
         {
           "version": 6,
           "date": "2026-12-26",
