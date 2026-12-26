@@ -661,7 +661,7 @@
       ],
       "pages": [
         8,
-        167
+        187
       ],
       "book_pages": 287,
       "review": [
@@ -669,23 +669,28 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 526 سؤالاً؛ المستويات 17/49/34 (الهدف 20/50/30)؛ الأنماط 60/9/9/21 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 588 سؤالاً؛ المستويات 16/50/34 (الهدف 20/50/30)؛ الأنماط 60/9/9/21 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
-      "mcq": 255,
-      "essay": 206,
-      "version": 7,
-      "content_id": "53a6caf84a91f5d5a0e95e79cf56aa9ae7945f6c8df77379f96ee5ff03b19054",
-      "date": "2026-12-25",
-      "size": 2339115,
-      "sha256": "e28565fbc85edfaabda3a70cda934f264cd7b3039fafa41e7f30e4d4a1dc2633",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Biology-v7/G12S_Biology-v7.himma",
-      "numeric": 1,
+      "mcq": 286,
+      "essay": 228,
+      "version": 8,
+      "content_id": "6e67d4db0a29ac361c2c2c434ec531503d2dd543d048d4ff0314539862def99b",
+      "date": "2026-12-26",
+      "size": 2567924,
+      "sha256": "2c37ba5421f2a47570ebc6b1f6b2ef9c66f82d773455e442e5c4656dd8cb02d6",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Biology-v8/G12S_Biology-v8.himma",
+      "numeric": 2,
       "min_teacher": 46,
-      "truefalse": 64,
-      "changes": "الصفحات 8–167 (كانت 8–147)؛ 526 سؤالاً (كانت 464).",
+      "truefalse": 72,
+      "changes": "الصفحات 8–187 (كانت 8–167)؛ 588 سؤالاً (كانت 526).",
       "history": [
+        {
+          "version": 8,
+          "date": "2026-12-26",
+          "changes": "الصفحات 8–187 (كانت 8–167)؛ 588 سؤالاً (كانت 526)."
+        },
         {
           "version": 7,
           "date": "2026-12-25",
