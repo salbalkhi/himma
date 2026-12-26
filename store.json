@@ -788,11 +788,12 @@
       "units": [
         "ثقافةٌ وفنون",
         "القضايا الوطنيَّةُ والقوميَّةُ",
-        "من بناةِ الحياة"
+        "من بناةِ الحياة",
+        "مِنْ تُرَاثِنَا"
       ],
       "pages": [
         3,
-        108
+        147
       ],
       "book_pages": 200,
       "review": [
@@ -800,20 +801,25 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 330 سؤالاً؛ المستويات 19/54/27 (الهدف 20/50/30)؛ الأنماط 55/13/14/18 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 455 سؤالاً؛ المستويات 19/54/27 (الهدف 20/50/30)؛ الأنماط 55/13/14/18 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
-      "mcq": 300,
-      "essay": 30,
-      "version": 3,
-      "content_id": "4dae44503b7ff3ad89ba5ada2ab86ca474c8aea3555ba37d5c6401bf78ac85ad",
-      "date": "2026-12-20",
-      "size": 209910,
-      "sha256": "4c820b51c7a1ea4eede1c0d06d8938979e8c934edf7f67bffaafd9c0f302062f",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Arabic-v3/G9_Arabic-v3.himma",
-      "changes": "أُضيفت: من بناةِ الحياة؛ الصفحات 3–108 (كانت 3–74)؛ 330 سؤالاً (كانت 219).",
+      "mcq": 410,
+      "essay": 45,
+      "version": 4,
+      "content_id": "08c968076708e7419f0ffa3cba60919cc8e233a00e136044edb9319a631cac0b",
+      "date": "2026-12-26",
+      "size": 293901,
+      "sha256": "893bf9cda190a794d2a0be7d74b3d9de49879b62a12521222fde6de5e78946ef",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Arabic-v4/G9_Arabic-v4.himma",
+      "changes": "أُضيفت: مِنْ تُرَاثِنَا؛ الصفحات 3–147 (كانت 3–108)؛ 455 سؤالاً (كانت 330).",
       "history": [
+        {
+          "version": 4,
+          "date": "2026-12-26",
+          "changes": "أُضيفت: مِنْ تُرَاثِنَا؛ الصفحات 3–147 (كانت 3–108)؛ 455 سؤالاً (كانت 330)."
+        },
         {
           "version": 3,
           "date": "2026-12-20",
