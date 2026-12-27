@@ -35,20 +35,25 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 564 سؤالاً؛ المستويات 19/51/29 (الهدف 20/50/30)؛ الأنماط 51/16/14/19 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 651 سؤالاً؛ المستويات 19/52/29 (الهدف 20/50/30)؛ الأنماط 54/14/12/19 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
-      "mcq": 469,
-      "essay": 95,
-      "version": 11,
-      "content_id": "91b44857f39c089826e08189e3c68ccc487e209c61c981a42782e2c4192b2c4c",
+      "mcq": 499,
+      "essay": 152,
+      "version": 12,
+      "content_id": "158352fa9f797b000056bd2fb11bd8e0534b5b0c164152062b7c09f0fb92df9a",
       "date": "2026-12-27",
-      "size": 335380,
-      "sha256": "fa9a413100d418c6880640c1856133d60c2b8923269965494b2ab4cce983a6cd",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_English-v11/G12S_English-v11.himma",
-      "changes": "أُضيفت: Unit 12: Digital Literacy؛ الصفحات 8–125 (كانت 8–115)؛ 564 سؤالاً (كانت 506).",
+      "size": 400185,
+      "sha256": "072806fd43bc20299478d5793950013bd836c257a73ad135d39fd1077f70b2e7",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_English-v12/G12S_English-v12.himma",
+      "changes": "651 سؤالاً (كانت 564).",
       "history": [
+        {
+          "version": 12,
+          "date": "2026-12-27",
+          "changes": "651 سؤالاً (كانت 564)."
+        },
         {
           "version": 11,
           "date": "2026-12-27",

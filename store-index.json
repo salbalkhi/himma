@@ -13,7 +13,7 @@
       "id": "G12S",
       "label": "البكالوريا العلمي",
       "file": "store-G12S.json",
-      "rev": "1aa50d60a2029f4b",
+      "rev": "0563f5384b69aeec",
       "count": 11
     }
   ],
@@ -25,7 +25,7 @@
       "subject": "اللغة الإنكليزية",
       "grade": "G12S",
       "family": "language",
-      "version": 11,
+      "version": 12,
       "date": "2026-12-27",
       "specialist_reviewed": false
     },
