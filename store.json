@@ -19,11 +19,12 @@
         "Unit 6: United Nations",
         "Unit 7: Microorganisms",
         "Unit 8: Facts about the Human Body",
-        "Unit 9: Citizenship"
+        "Unit 9: Citizenship",
+        "Unit 10: Culture Shock"
       ],
       "pages": [
         8,
-        96
+        106
       ],
       "book_pages": 128,
       "review": [
@@ -31,20 +32,25 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 405 سؤالاً؛ المستويات 19/51/29 (الهدف 20/50/30)؛ الأنماط 51/15/14/19 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 453 سؤالاً؛ المستويات 19/51/29 (الهدف 20/50/30)؛ الأنماط 51/15/14/19 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
-      "mcq": 350,
-      "essay": 55,
-      "version": 8,
-      "content_id": "55ac574e35ee3c15b0e714a53cdfe5988c9fdcf8c454e96d5a9f6d6e0127ead6",
+      "mcq": 386,
+      "essay": 67,
+      "version": 9,
+      "content_id": "3efedd2c7ca3dbbc4cc0271da54b055c8e49111dab17ddb43ddf9c699d6cd550",
       "date": "2026-12-27",
-      "size": 223162,
-      "sha256": "9cbd39aa458dfda4991931aa73dab7674cf00a2f0dc999c54ef8109f5db4ab2a",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_English-v8/G12S_English-v8.himma",
-      "changes": "أُضيفت: Unit 9: Citizenship؛ الصفحات 8–96 (كانت 8–83)؛ 405 سؤالاً (كانت 356).",
+      "size": 256534,
+      "sha256": "35609f3173aefa1d9a27ede0c481df7773a976b3b58e2e98ed94a92b5bd4950a",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_English-v9/G12S_English-v9.himma",
+      "changes": "أُضيفت: Unit 10: Culture Shock؛ الصفحات 8–106 (كانت 8–96)؛ 453 سؤالاً (كانت 405).",
       "history": [
+        {
+          "version": 9,
+          "date": "2026-12-27",
+          "changes": "أُضيفت: Unit 10: Culture Shock؛ الصفحات 8–106 (كانت 8–96)؛ 453 سؤالاً (كانت 405)."
+        },
         {
           "version": 8,
           "date": "2026-12-27",
