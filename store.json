@@ -18,11 +18,12 @@
         "Unit 5: Civil Rights",
         "Unit 6: United Nations",
         "Unit 7: Microorganisms",
-        "Unit 8: Facts about the Human Body"
+        "Unit 8: Facts about the Human Body",
+        "Unit 9: Citizenship"
       ],
       "pages": [
         8,
-        83
+        96
       ],
       "book_pages": 128,
       "review": [
@@ -30,20 +31,25 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 356 سؤالاً؛ المستويات 19/51/29 (الهدف 20/50/30)؛ الأنماط 51/15/14/19 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 405 سؤالاً؛ المستويات 19/51/29 (الهدف 20/50/30)؛ الأنماط 51/15/14/19 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
-      "mcq": 313,
-      "essay": 43,
-      "version": 7,
-      "content_id": "c4d2a465e3a32f0eb1fb5a57832b5cd9fdc8532ee3b618141bccd31bf6b5c6cf",
+      "mcq": 350,
+      "essay": 55,
+      "version": 8,
+      "content_id": "55ac574e35ee3c15b0e714a53cdfe5988c9fdcf8c454e96d5a9f6d6e0127ead6",
       "date": "2026-12-27",
-      "size": 189510,
-      "sha256": "2332d0417021e2ff6f41039e4ae18a4e8361fac65f909432b4989db7e678b406",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_English-v7/G12S_English-v7.himma",
-      "changes": "أُضيفت: Unit 8: Facts about the Human Body؛ الصفحات 8–83 (كانت 8–73)؛ 356 سؤالاً (كانت 303).",
+      "size": 223162,
+      "sha256": "9cbd39aa458dfda4991931aa73dab7674cf00a2f0dc999c54ef8109f5db4ab2a",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_English-v8/G12S_English-v8.himma",
+      "changes": "أُضيفت: Unit 9: Citizenship؛ الصفحات 8–96 (كانت 8–83)؛ 405 سؤالاً (كانت 356).",
       "history": [
+        {
+          "version": 8,
+          "date": "2026-12-27",
+          "changes": "أُضيفت: Unit 9: Citizenship؛ الصفحات 8–96 (كانت 8–83)؛ 405 سؤالاً (كانت 356)."
+        },
         {
           "version": 7,
           "date": "2026-12-27",
