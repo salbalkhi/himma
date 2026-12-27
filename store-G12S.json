@@ -22,11 +22,12 @@
         "Unit 8: Facts about the Human Body",
         "Unit 9: Citizenship",
         "Unit 10: Culture Shock",
-        "Unit 11: Artificial Intelligence"
+        "Unit 11: Artificial Intelligence",
+        "Unit 12: Digital Literacy"
       ],
       "pages": [
         8,
-        115
+        125
       ],
       "book_pages": 128,
       "review": [
@@ -34,20 +35,25 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 506 سؤالاً؛ المستويات 19/51/29 (الهدف 20/50/30)؛ الأنماط 51/15/14/19 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 564 سؤالاً؛ المستويات 19/51/29 (الهدف 20/50/30)؛ الأنماط 51/16/14/19 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
-      "mcq": 426,
-      "essay": 80,
-      "version": 10,
-      "content_id": "b0cad8783fc21156cf5ab9209b04863a79726cc3a51049ae027e2ecf8950b2ed",
+      "mcq": 469,
+      "essay": 95,
+      "version": 11,
+      "content_id": "91b44857f39c089826e08189e3c68ccc487e209c61c981a42782e2c4192b2c4c",
       "date": "2026-12-27",
-      "size": 294480,
-      "sha256": "3e9b7d916a46fe8415f4838227b48403a434c7dbd59fc396ed587c8e2f72c64e",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_English-v10/G12S_English-v10.himma",
-      "changes": "أُضيفت: Unit 11: Artificial Intelligence؛ الصفحات 8–115 (كانت 8–106)؛ 506 سؤالاً (كانت 453).",
+      "size": 335380,
+      "sha256": "fa9a413100d418c6880640c1856133d60c2b8923269965494b2ab4cce983a6cd",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_English-v11/G12S_English-v11.himma",
+      "changes": "أُضيفت: Unit 12: Digital Literacy؛ الصفحات 8–125 (كانت 8–115)؛ 564 سؤالاً (كانت 506).",
       "history": [
+        {
+          "version": 11,
+          "date": "2026-12-27",
+          "changes": "أُضيفت: Unit 12: Digital Literacy؛ الصفحات 8–125 (كانت 8–115)؛ 564 سؤالاً (كانت 506)."
+        },
         {
           "version": 10,
           "date": "2026-12-27",
