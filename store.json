@@ -16,11 +16,12 @@
         "Unit 3: Medicine",
         "Unit 4: Engineering",
         "Unit 5: Civil Rights",
-        "Unit 6: United Nations"
+        "Unit 6: United Nations",
+        "Unit 7: Microorganisms"
       ],
       "pages": [
         8,
-        64
+        73
       ],
       "book_pages": 128,
       "review": [
@@ -28,20 +29,25 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 254 سؤالاً؛ المستويات 20/51/29 (الهدف 20/50/30)؛ الأنماط 51/15/15/19 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 303 سؤالاً؛ المستويات 20/51/29 (الهدف 20/50/30)؛ الأنماط 51/15/15/19 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
-      "mcq": 237,
-      "essay": 17,
-      "version": 5,
-      "content_id": "bc8e78d7a3c69945cf601351dde999186f444a30040f4cba6c38508b727f7aac",
-      "date": "2026-12-26",
-      "size": 120771,
-      "sha256": "5537813c48b4cbc2e56a06a8b2e1d6397b16c3b01a45765d3caee65d0124d41e",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_English-v5/G12S_English-v5.himma",
-      "changes": "أُضيفت: Unit 6: United Nations؛ الصفحات 8–64 (كانت 8–58)؛ 254 سؤالاً (كانت 205).",
+      "mcq": 274,
+      "essay": 29,
+      "version": 6,
+      "content_id": "8ed4694dfa50dfde2cc79da5a8e22cde33073a37b98db2c8ee04d679d896c1d8",
+      "date": "2026-12-27",
+      "size": 152788,
+      "sha256": "c8ff1a797f98cb73e34afdeb9b7f622521e34b8801cf082da517bada2a8974ff",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_English-v6/G12S_English-v6.himma",
+      "changes": "أُضيفت: Unit 7: Microorganisms؛ الصفحات 8–73 (كانت 8–64)؛ 303 سؤالاً (كانت 254).",
       "history": [
+        {
+          "version": 6,
+          "date": "2026-12-27",
+          "changes": "أُضيفت: Unit 7: Microorganisms؛ الصفحات 8–73 (كانت 8–64)؛ 303 سؤالاً (كانت 254)."
+        },
         {
           "version": 5,
           "date": "2026-12-26",
