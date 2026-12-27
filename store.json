@@ -20,11 +20,12 @@
         "Unit 7: Microorganisms",
         "Unit 8: Facts about the Human Body",
         "Unit 9: Citizenship",
-        "Unit 10: Culture Shock"
+        "Unit 10: Culture Shock",
+        "Unit 11: Artificial Intelligence"
       ],
       "pages": [
         8,
-        106
+        115
       ],
       "book_pages": 128,
       "review": [
@@ -32,20 +33,25 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 453 سؤالاً؛ المستويات 19/51/29 (الهدف 20/50/30)؛ الأنماط 51/15/14/19 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 506 سؤالاً؛ المستويات 19/51/29 (الهدف 20/50/30)؛ الأنماط 51/15/14/19 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
-      "mcq": 386,
-      "essay": 67,
-      "version": 9,
-      "content_id": "3efedd2c7ca3dbbc4cc0271da54b055c8e49111dab17ddb43ddf9c699d6cd550",
+      "mcq": 426,
+      "essay": 80,
+      "version": 10,
+      "content_id": "b0cad8783fc21156cf5ab9209b04863a79726cc3a51049ae027e2ecf8950b2ed",
       "date": "2026-12-27",
-      "size": 256534,
-      "sha256": "35609f3173aefa1d9a27ede0c481df7773a976b3b58e2e98ed94a92b5bd4950a",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_English-v9/G12S_English-v9.himma",
-      "changes": "أُضيفت: Unit 10: Culture Shock؛ الصفحات 8–106 (كانت 8–96)؛ 453 سؤالاً (كانت 405).",
+      "size": 294480,
+      "sha256": "3e9b7d916a46fe8415f4838227b48403a434c7dbd59fc396ed587c8e2f72c64e",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_English-v10/G12S_English-v10.himma",
+      "changes": "أُضيفت: Unit 11: Artificial Intelligence؛ الصفحات 8–115 (كانت 8–106)؛ 506 سؤالاً (كانت 453).",
       "history": [
+        {
+          "version": 10,
+          "date": "2026-12-27",
+          "changes": "أُضيفت: Unit 11: Artificial Intelligence؛ الصفحات 8–115 (كانت 8–106)؛ 506 سؤالاً (كانت 453)."
+        },
         {
           "version": 9,
           "date": "2026-12-27",
