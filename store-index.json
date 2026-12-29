@@ -13,7 +13,7 @@
       "id": "G12S",
       "label": "البكالوريا العلمي",
       "file": "store-G12S.json",
-      "rev": "aa5a615b4ac0b785",
+      "rev": "cd54f653b1238f80",
       "count": 11
     }
   ],
@@ -36,7 +36,7 @@
       "subject": "اللغة الفرنسية",
       "grade": "G12S",
       "family": "language",
-      "version": 6,
+      "version": 7,
       "date": "2026-12-29",
       "min_teacher": 46,
       "specialist_reviewed": false
