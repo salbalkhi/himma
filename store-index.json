@@ -13,7 +13,7 @@
       "id": "G12S",
       "label": "البكالوريا العلمي",
       "file": "store-G12S.json",
-      "rev": "0563f5384b69aeec",
+      "rev": "9f9f46d857ee2697",
       "count": 11
     }
   ],
@@ -130,8 +130,8 @@
       "subject": "الرياضيات – الجزء الثاني",
       "grade": "G12S",
       "family": "math",
-      "version": 2,
-      "date": "2026-12-14",
+      "version": 3,
+      "date": "2026-12-29",
       "min_teacher": 15,
       "specialist_reviewed": false
     },
