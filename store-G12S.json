@@ -925,7 +925,7 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 661 سؤالاً؛ المستويات 18/51/31 (الهدف 20/50/30)؛ الأنماط 52/14/14/20 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 681 سؤالاً؛ المستويات 18/51/31 (الهدف 20/50/30)؛ الأنماط 52/14/14/20 (الهدف 50/15/15/20)"
         },
         {
           "version": 5,
@@ -942,21 +942,34 @@
           "reviewer": "Claude (وكيل مراجعة مستقل)",
           "scope": "الوحدة الخامسة (ص 76–88)",
           "result": "حُلّت كل الأسئلة دون المفتاح وطابقت النتائج كل المفاتيح، وصُحّحت الملاحظات"
+        },
+        {
+          "version": 7,
+          "date": "2026-12-29",
+          "kind": "ai",
+          "reviewer": "Claude (وكيل مراجعة مستقل)",
+          "scope": "أسئلة أشكال النموذج الوزاري المضافة إلى الوحدتين الأولى والثانية (20 سؤالاً)",
+          "result": "حُلّت الأسئلة دون المفتاح وطابقت النتائج كل المفاتيح، وصُحّحت الملاحظات"
         }
       ],
       "specialist_reviewed": false,
-      "mcq": 536,
+      "mcq": 556,
       "essay": 61,
-      "version": 6,
-      "content_id": "4ea9188384193004eeab28622fb95493fe9e69bd7f87a25b6c29d280d9399472",
+      "version": 7,
+      "content_id": "5bddae2a13fb8ca0036377784bcc4d1dcc5027c79ba2b4244ecdfb33ecb94c06",
       "date": "2026-12-29",
-      "size": 411648,
-      "sha256": "42b2213492a1495518d6e5baedc24dfe28b805d2d712c9a9db1d2296b917576d",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Arabic-v6/G12S_Arabic-v6.himma",
+      "size": 424121,
+      "sha256": "ba6edb93ad6a2b55b8ebef1cf6a9b4552c61898d941310813ea0d4e1d1668c71",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Arabic-v7/G12S_Arabic-v7.himma",
       "truefalse": 64,
       "min_teacher": 46,
-      "changes": "أُضيفت: أدب القضايا الاجتماعيّة؛ الصفحات 3–88 (كانت 3–75)؛ 661 سؤالاً (كانت 539).",
+      "changes": "681 سؤالاً (كانت 661).",
       "history": [
+        {
+          "version": 7,
+          "date": "2026-12-29",
+          "changes": "681 سؤالاً (كانت 661)."
+        },
         {
           "version": 6,
           "date": "2026-12-29",
