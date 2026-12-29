@@ -113,11 +113,12 @@
         "Unité 2 : Chacun pour tous",
         "Unité 3 : Le salon, un espace culturel",
         "Unité 4 : La femme dans la littérature",
-        "Unité 5 : L'intelligence artificielle"
+        "Unité 5 : L'intelligence artificielle",
+        "Unité 6 : La conquête de l'Espace"
       ],
       "pages": [
         6,
-        94
+        111
       ],
       "book_pages": 120,
       "review": [
@@ -125,7 +126,7 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 222 سؤالاً؛ المستويات 19/50/31 (الهدف 20/50/30)؛ الأنماط 50/14/14/22 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 274 سؤالاً؛ المستويات 20/50/30 (الهدف 20/50/30)؛ الأنماط 50/15/14/22 (الهدف 50/15/15/20)"
         },
         {
           "version": 5,
@@ -134,21 +135,34 @@
           "reviewer": "Claude (وكيل مراجعة مستقل)",
           "scope": "الوحدة الخامسة (ص 77–94)",
           "result": "حُلّت الأسئلة دون المفتاح وطابقت النتائج المفاتيح، وصُحّحت الملاحظات"
+        },
+        {
+          "version": 6,
+          "date": "2026-12-29",
+          "kind": "ai",
+          "reviewer": "Claude (وكيل مراجعة مستقل)",
+          "scope": "الوحدة السادسة (ص 95–111)",
+          "result": "حُلّت الأسئلة دون المفتاح وطابقت النتائج المفاتيح، وصُحّحت الملاحظات"
         }
       ],
       "specialist_reviewed": false,
-      "mcq": 200,
-      "essay": 14,
-      "version": 5,
-      "content_id": "366d88bca25e113081a1ecd5c021e34b53a1526b86164478b6da360e4e46ff1f",
+      "mcq": 238,
+      "essay": 20,
+      "version": 6,
+      "content_id": "fb81cfc9e96db56685daaf352e6c1aeadb567b2484e053ea343b860804a3ae4c",
       "date": "2026-12-29",
-      "size": 131217,
-      "sha256": "16e3b78537583534a263b6815dff8edb30682e3d12bfea25b555001140b6801a",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_French-v5/G12S_French-v5.himma",
-      "truefalse": 8,
+      "size": 162225,
+      "sha256": "9265e358add10bce2c95e0ab55a4d26fd7db283cda9bfeabdb32eaf131f5d64e",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_French-v6/G12S_French-v6.himma",
+      "truefalse": 16,
       "min_teacher": 46,
-      "changes": "أُضيفت: Unité 5 : L'intelligence artificielle؛ الصفحات 6–94 (كانت 6–76)؛ 222 سؤالاً (كانت 168).",
+      "changes": "أُضيفت: Unité 6 : La conquête de l'Espace؛ الصفحات 6–111 (كانت 6–94)؛ 274 سؤالاً (كانت 222).",
       "history": [
+        {
+          "version": 6,
+          "date": "2026-12-29",
+          "changes": "أُضيفت: Unité 6 : La conquête de l'Espace؛ الصفحات 6–111 (كانت 6–94)؛ 274 سؤالاً (كانت 222)."
+        },
         {
           "version": 5,
           "date": "2026-12-29",
