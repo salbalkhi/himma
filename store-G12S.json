@@ -895,11 +895,12 @@
       "units": [
         "قضايا وطنيّة وقوميّة",
         "الغربة والاغتراب في الأدب المهجريّ",
-        "فنّ الرواية"
+        "فنّ الرواية",
+        "ظواهر وجدانيّة"
       ],
       "pages": [
         3,
-        56
+        75
       ],
       "book_pages": 110,
       "review": [
@@ -907,22 +908,35 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 373 سؤالاً؛ المستويات 18/51/31 (الهدف 20/50/30)؛ الأنماط 53/14/14/20 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 539 سؤالاً؛ المستويات 18/51/31 (الهدف 20/50/30)؛ الأنماط 53/14/14/20 (الهدف 50/15/15/20)"
+        },
+        {
+          "version": 5,
+          "date": "2026-12-29",
+          "kind": "ai",
+          "reviewer": "Claude (وكيل مراجعة مستقل)",
+          "scope": "الوحدة الرابعة (ص 57–75)",
+          "result": "حُلّت كل الأسئلة دون المفتاح وطابقت النتائج كل المفاتيح، وصُحّحت الملاحظات"
         }
       ],
       "specialist_reviewed": false,
-      "mcq": 304,
-      "essay": 33,
-      "version": 4,
-      "content_id": "bfdc24594a17a97573edfd4afab4ba43126e6b8a349cd0fec3d361a46f2e79ce",
-      "date": "2026-12-21",
-      "size": 240588,
-      "sha256": "f6e2c9f9e9f6d02e12b18a7b256e7d39d9bd2ff663252920f2c17e02c691876f",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Arabic-v4/G12S_Arabic-v4.himma",
-      "truefalse": 36,
+      "mcq": 438,
+      "essay": 49,
+      "version": 5,
+      "content_id": "63bed3af67beaca08884ba4faf2d496bcd39d52c4dc03423236d864157584dca",
+      "date": "2026-12-29",
+      "size": 341297,
+      "sha256": "5834b1055de51bd23a6d996804f0998ed22e6914d0d086836f7e2ddb151444d3",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Arabic-v5/G12S_Arabic-v5.himma",
+      "truefalse": 52,
       "min_teacher": 46,
-      "changes": "تصحيحات في الأسئلة.",
+      "changes": "أُضيفت: ظواهر وجدانيّة؛ الصفحات 3–75 (كانت 3–56)؛ 539 سؤالاً (كانت 373).",
       "history": [
+        {
+          "version": 5,
+          "date": "2026-12-29",
+          "changes": "أُضيفت: ظواهر وجدانيّة؛ الصفحات 3–75 (كانت 3–56)؛ 539 سؤالاً (كانت 373)."
+        },
         {
           "version": 4,
           "date": "2026-12-21",
