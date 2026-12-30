@@ -1292,23 +1292,36 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 410 سؤالاً؛ المستويات 20/50/30 (الهدف 20/50/30)؛ الأنماط 50/15/15/20 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 453 سؤالاً؛ المستويات 20/50/30 (الهدف 20/50/30)؛ الأنماط 51/15/13/21 (الهدف 50/15/15/20)"
+        },
+        {
+          "version": 4,
+          "date": "2026-12-30",
+          "kind": "ai",
+          "reviewer": "Claude (وكيل مراجعة مستقل)",
+          "scope": "الوحدة الأولى: 43 سؤالاً مكتوباً جديداً، وستة أسئلة سابقة أُصلحت",
+          "result": "حُلّت الأسئلة دون رؤية المفاتيح وطابقت الحلول كل المفاتيح؛ ثم عُدّل 22 سؤالاً، أُعيدت صياغة أحد عشر منها لأنها قريبة من تمارين الكتاب أو من أسئلة سابقة، وحُلّت المعدّلة من جديد"
         }
       ],
       "specialist_reviewed": false,
       "mcq": 278,
-      "essay": 12,
-      "version": 3,
-      "content_id": "40c88aa2daa86c30341850ab1f7fd146d0ba7af96b7c7df704a66e02ea46d268",
-      "date": "2026-12-23",
-      "size": 1177612,
-      "sha256": "975ef81222f5ec9c5a5e2e6a6b2b6f82b039d13f2a126f0c7821a578fe1ad50a",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Physics-v3/G9_Physics-v3.himma",
+      "essay": 55,
+      "version": 4,
+      "content_id": "02df53729a93edd482f9eac785b6a49ff8d877b23516c5098249d5a92f192e1e",
+      "date": "2026-12-30",
+      "size": 1421238,
+      "sha256": "92d75bccbdf59889fe5d6a4ad687ba9b3bad208ce83a5cdf31b1b9be2cda9e67",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Physics-v4/G9_Physics-v4.himma",
       "numeric": 69,
       "min_teacher": 46,
       "truefalse": 51,
-      "changes": "أُضيفت: الأمواج والاهتزازات؛ الصفحات 3–94 (كانت 3–78)؛ 410 سؤالاً (كانت 310).",
+      "changes": "453 سؤالاً (كانت 410).",
       "history": [
+        {
+          "version": 4,
+          "date": "2026-12-30",
+          "changes": "453 سؤالاً (كانت 410)."
+        },
         {
           "version": 3,
           "date": "2026-12-23",
