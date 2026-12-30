@@ -6,7 +6,7 @@
       "id": "G9",
       "label": "التاسع الأساسي",
       "file": "store-G9.json",
-      "rev": "add10423ad08e724",
+      "rev": "2f4e16ff1ef76b4b",
       "count": 11
     },
     {
@@ -189,7 +189,7 @@
       "subject": "الفيزياء",
       "grade": "G9",
       "family": "physics",
-      "version": 6,
+      "version": 7,
       "date": "2026-12-30",
       "min_teacher": 46,
       "specialist_reviewed": false
