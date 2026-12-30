@@ -6,7 +6,7 @@
       "id": "G9",
       "label": "التاسع الأساسي",
       "file": "store-G9.json",
-      "rev": "cbd87812cd0121b7",
+      "rev": "b84a57d9b0a537b1",
       "count": 11
     },
     {
@@ -60,8 +60,8 @@
       "subject": "الرياضيات – الهندسة",
       "grade": "G9",
       "family": "math",
-      "version": 7,
-      "date": "2026-12-25",
+      "version": 8,
+      "date": "2026-12-30",
       "min_teacher": 15,
       "specialist_reviewed": false
     },
