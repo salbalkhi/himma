@@ -381,21 +381,34 @@
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
           "result": "0 أخطاء و0 تحذيرات في 627 سؤالاً؛ المستويات 19/49/32 (الهدف 20/50/30)؛ الأنماط 57/14/7/21 (الهدف 50/15/15/20)"
+        },
+        {
+          "version": 11,
+          "date": "2026-12-30",
+          "kind": "ai",
+          "reviewer": "Claude (وكيل مراجعة مستقل)",
+          "scope": "خمسة أسئلة: أرقام الصيغة الثانية في سؤالي النواس الثقلي والكتلة النسبية، وهامش قبول التقريب في ثلاثة أسئلة عددية",
+          "result": "حُلّت الأسئلة من جديد وطابقت النتائج كل المفاتيح، وبقيت أجوبة الأخطاء الشائعة خارج هامش القبول"
         }
       ],
       "specialist_reviewed": false,
       "mcq": 315,
       "essay": 274,
-      "version": 10,
-      "content_id": "5d27f69af45f6b2e9dad873da1f34e0d5bb892116d06bbf4a3a9c294d966bd19",
-      "date": "2026-12-23",
-      "size": 2895418,
-      "sha256": "ecd2ec851fdfebb817890f8ed7f98473232d82f01ce03bd16c2fe888820b738c",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Physics-v10/G12S_Physics-v10.himma",
+      "version": 11,
+      "content_id": "974916ec2742f3c83d69b563c809c60bf859cbca5d85adb65102276442744024",
+      "date": "2026-12-30",
+      "size": 2895671,
+      "sha256": "724558e495363867f83f4f84ed5c2dd2fc5f2643d07697fcf89714ca42ad4c4b",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Physics-v11/G12S_Physics-v11.himma",
       "numeric": 38,
       "min_teacher": 15,
-      "changes": "أُضيفت: الفيزياء الفلكية؛ الصفحات 3–254 (كانت 3–218)؛ 627 سؤالاً (كانت 538).",
+      "changes": "تصحيحات في الأسئلة.",
       "history": [
+        {
+          "version": 11,
+          "date": "2026-12-30",
+          "changes": "تصحيحات في الأسئلة."
+        },
         {
           "version": 10,
           "date": "2026-12-23",
