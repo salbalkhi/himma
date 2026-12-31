@@ -1463,7 +1463,7 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 681 سؤالاً؛ المستويات 18/51/31 (الهدف 20/50/30)؛ الأنماط 52/14/14/20 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 694 سؤالاً؛ المستويات 18/52/31 (الهدف 20/50/30)؛ الأنماط 53/13/13/20 (الهدف 50/15/15/20)"
         },
         {
           "version": 5,
@@ -1492,17 +1492,22 @@
       ],
       "specialist_reviewed": false,
       "mcq": 556,
-      "essay": 61,
-      "version": 7,
-      "content_id": "5bddae2a13fb8ca0036377784bcc4d1dcc5027c79ba2b4244ecdfb33ecb94c06",
-      "date": "2026-12-29",
-      "size": 424121,
-      "sha256": "ba6edb93ad6a2b55b8ebef1cf6a9b4552c61898d941310813ea0d4e1d1668c71",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Arabic-v7/G12S_Arabic-v7.himma",
+      "essay": 74,
+      "version": 8,
+      "content_id": "7994b53392ea36dde7d321b7c44eca9e6ad28647ffc50418f83ab98ea19b2842",
+      "date": "2026-12-31",
+      "size": 437977,
+      "sha256": "505679b2f0294de5083dc9f0c65c9cbdef8747e56380370a6031aeb86921a2dc",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Arabic-v8/G12S_Arabic-v8.himma",
       "truefalse": 64,
       "min_teacher": 46,
-      "changes": "681 سؤالاً (كانت 661).",
+      "changes": "694 سؤالاً (كانت 681).",
       "history": [
+        {
+          "version": 8,
+          "date": "2026-12-31",
+          "changes": "694 سؤالاً (كانت 681)."
+        },
         {
           "version": 7,
           "date": "2026-12-29",
