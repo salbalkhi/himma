@@ -6,7 +6,7 @@
       "id": "G9",
       "label": "التاسع الأساسي",
       "file": "store-G9.json",
-      "rev": "6261095e1184a274",
+      "rev": "cabd0ff2f34486d0",
       "count": 11
     },
     {
@@ -143,7 +143,7 @@
       "subject": "اللغة العربية",
       "grade": "G9",
       "family": "language",
-      "version": 10,
+      "version": 11,
       "date": "2026-12-31",
       "specialist_reviewed": false
     },

@@ -1029,20 +1029,25 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 717 سؤالاً؛ المستويات 20/56/25 (الهدف 20/50/30)؛ الأنماط 59/12/12/16 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 737 سؤالاً؛ المستويات 19/56/25 (الهدف 20/50/30)؛ الأنماط 60/12/12/16 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
       "mcq": 590,
-      "essay": 127,
-      "version": 10,
-      "content_id": "f866e16f590ec9e2f320213fa965e206e2c2563620056d34ea1d3ce3b89e9793",
+      "essay": 147,
+      "version": 11,
+      "content_id": "2b33179e61bb2a9e17248313346eed2455d134b2427f17f5f8d538f7cd393249",
       "date": "2026-12-31",
-      "size": 472269,
-      "sha256": "c65cf26f21fc78673b411d86ffeae8a5b3d0f5fd2ecad5bc4a7263d82637a235",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Arabic-v10/G9_Arabic-v10.himma",
-      "changes": "717 سؤالاً (كانت 695).",
+      "size": 490703,
+      "sha256": "b4c6941f2888ea2de0f821674fbbc0e96982e50472a89236c813df630dc51846",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Arabic-v11/G9_Arabic-v11.himma",
+      "changes": "737 سؤالاً (كانت 717).",
       "history": [
+        {
+          "version": 11,
+          "date": "2026-12-31",
+          "changes": "737 سؤالاً (كانت 717)."
+        },
         {
           "version": 10,
           "date": "2026-12-31",
