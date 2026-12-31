@@ -330,16 +330,21 @@
       "specialist_reviewed": false,
       "mcq": 507,
       "essay": 160,
-      "version": 11,
-      "content_id": "75344db559f0a3bc6eb893881df98a1bee19fe697e4f6ac2a19b6a90f20641ef",
-      "date": "2026-12-22",
-      "size": 414920,
-      "sha256": "0fc0ac6d90e2b5481b533827910deb6a06cee5fdaed91798f6abb9d1948063ab",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Islamic-v11/G12S_Islamic-v11.himma",
+      "version": 12,
+      "content_id": "93285157c70ad83f49872cb18b954ae05c8ca161b252e1f5e74a53bb9e6e82f0",
+      "date": "2026-12-31",
+      "size": 414899,
+      "sha256": "48f2099a3f12869aeacbc9fd59275f564dc1a1dfd96f09d20a464ff818d4ec9f",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Islamic-v12/G12S_Islamic-v12.himma",
       "truefalse": 83,
       "min_teacher": 46,
-      "changes": "الصفحات 8–162 (كانت 8–159)؛ 750 سؤالاً (كانت 698).",
+      "changes": "تصحيحات في الأسئلة.",
       "history": [
+        {
+          "version": 12,
+          "date": "2026-12-31",
+          "changes": "تصحيحات في الأسئلة."
+        },
         {
           "version": 11,
           "date": "2026-12-22",
