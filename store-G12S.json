@@ -1000,16 +1000,21 @@
       "specialist_reviewed": false,
       "mcq": 556,
       "essay": 88,
-      "version": 9,
-      "content_id": "76d77128917eddd2adb2bbe5e9cbfb378f45d5ed7e607e214de93bec08099eac",
+      "version": 10,
+      "content_id": "4cc2e6a58388915b45ee8f805779c56bce47f1ffbc25b0e7bd18e12a30a71c3f",
       "date": "2026-12-31",
-      "size": 452865,
-      "sha256": "bcf70ee72e761d26bfc4c8d829494f54d48de41fb549faa3e37d442cfdc8c770",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Arabic-v9/G12S_Arabic-v9.himma",
+      "size": 452884,
+      "sha256": "e7a88485e33a5d96495a938740abdf990b1b0fbfdce72bb97ef3d34bb9ccedc1",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G12S_Arabic-v10/G12S_Arabic-v10.himma",
       "truefalse": 64,
       "min_teacher": 46,
-      "changes": "708 سؤالاً (كانت 694).",
+      "changes": "تصحيحات في الأسئلة.",
       "history": [
+        {
+          "version": 10,
+          "date": "2026-12-31",
+          "changes": "تصحيحات في الأسئلة."
+        },
         {
           "version": 9,
           "date": "2026-12-31",

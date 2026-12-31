@@ -13,7 +13,7 @@
       "id": "G12S",
       "label": "البكالوريا العلمي",
       "file": "store-G12S.json",
-      "rev": "a2b500370c17310a",
+      "rev": "55382409fccbbc66",
       "count": 11
     }
   ],
@@ -201,7 +201,7 @@
       "subject": "اللغة العربية",
       "grade": "G12S",
       "family": "language",
-      "version": 9,
+      "version": 10,
       "date": "2026-12-31",
       "min_teacher": 46,
       "specialist_reviewed": false
