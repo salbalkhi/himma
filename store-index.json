@@ -6,7 +6,7 @@
       "id": "G9",
       "label": "التاسع الأساسي",
       "file": "store-G9.json",
-      "rev": "058be9580c832ab5",
+      "rev": "a42ef792130328f8",
       "count": 11
     },
     {
@@ -84,7 +84,7 @@
       "subject": "التربية الإسلامية",
       "grade": "G9",
       "family": "religion",
-      "version": 12,
+      "version": 13,
       "date": "2026-12-31",
       "min_teacher": 46,
       "specialist_reviewed": false
