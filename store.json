@@ -1579,20 +1579,25 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 590 سؤالاً؛ المستويات 21/49/30 (الهدف 20/50/30)؛ الأنماط 51/15/15/20 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 598 سؤالاً؛ المستويات 22/49/29 (الهدف 20/50/30)؛ الأنماط 51/15/15/20 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
       "mcq": 392,
-      "essay": 198,
-      "version": 5,
-      "content_id": "bfc4d823f13805c06714f4f375d15faa0f332d507b873531439f69ec54ae0d14",
-      "date": "2026-12-22",
-      "size": 3146706,
-      "sha256": "3813a93025ce3a0547ca905ce90c362e9326b933c4f5635a86295a855c72fec4",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Biology-v5/G9_Biology-v5.himma",
-      "changes": "أُضيفت: النبات والبيئة؛ الصفحات 4–231 (كانت 4–215)؛ 590 سؤالاً (كانت 547).",
+      "essay": 206,
+      "version": 6,
+      "content_id": "28f7592b4116aaafe07205b43b01641b6f54fa23ad686cd46fff986e2e3b8738",
+      "date": "2027-01-01",
+      "size": 3150620,
+      "sha256": "ab2a8e460f9d4067c2840f8efc2ac3d4b3475703b1065bded3a36f36a501a274",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Biology-v6/G9_Biology-v6.himma",
+      "changes": "598 سؤالاً (كانت 590).",
       "history": [
+        {
+          "version": 6,
+          "date": "2027-01-01",
+          "changes": "598 سؤالاً (كانت 590)."
+        },
         {
           "version": 5,
           "date": "2026-12-22",
