@@ -1585,14 +1585,19 @@
       "specialist_reviewed": false,
       "mcq": 392,
       "essay": 206,
-      "version": 6,
-      "content_id": "28f7592b4116aaafe07205b43b01641b6f54fa23ad686cd46fff986e2e3b8738",
-      "date": "2027-01-01",
-      "size": 3150620,
-      "sha256": "ab2a8e460f9d4067c2840f8efc2ac3d4b3475703b1065bded3a36f36a501a274",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Biology-v6/G9_Biology-v6.himma",
-      "changes": "598 سؤالاً (كانت 590).",
+      "version": 7,
+      "content_id": "d90e730c869e1e612d75c282ce3d64be563c2fab72500e50dd97827999ae2414",
+      "date": "2027-01-02",
+      "size": 3153424,
+      "sha256": "74a241a9edc5921b23a47ba1277cefb95612723ab79afc98bfd263c3d31a3a8a",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Biology-v7/G9_Biology-v7.himma",
+      "changes": "تصحيحات في الأسئلة.",
       "history": [
+        {
+          "version": 7,
+          "date": "2027-01-02",
+          "changes": "تصحيحات في الأسئلة."
+        },
         {
           "version": 6,
           "date": "2027-01-01",
