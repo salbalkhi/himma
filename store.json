@@ -1585,14 +1585,19 @@
       "specialist_reviewed": false,
       "mcq": 392,
       "essay": 206,
-      "version": 7,
-      "content_id": "d90e730c869e1e612d75c282ce3d64be563c2fab72500e50dd97827999ae2414",
+      "version": 8,
+      "content_id": "4cf0fe39348c0504f8b2effe2719c10707b1d14a05f52b280479a9db76783473",
       "date": "2027-01-02",
-      "size": 3153424,
-      "sha256": "74a241a9edc5921b23a47ba1277cefb95612723ab79afc98bfd263c3d31a3a8a",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Biology-v7/G9_Biology-v7.himma",
+      "size": 3153556,
+      "sha256": "2f4f5f48d0aa303bb885ff7aba96418f93d213daecd7ba651d3093b530a54238",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_Biology-v8/G9_Biology-v8.himma",
       "changes": "تصحيحات في الأسئلة.",
       "history": [
+        {
+          "version": 8,
+          "date": "2027-01-02",
+          "changes": "تصحيحات في الأسئلة."
+        },
         {
           "version": 7,
           "date": "2027-01-02",

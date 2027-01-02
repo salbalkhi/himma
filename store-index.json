@@ -6,7 +6,7 @@
       "id": "G9",
       "label": "التاسع الأساسي",
       "file": "store-G9.json",
-      "rev": "c36728a62652b32b",
+      "rev": "b126fc7e7a6a654b",
       "count": 11
     },
     {
@@ -213,7 +213,7 @@
       "subject": "علم الأحياء والأرض",
       "grade": "G9",
       "family": "biology",
-      "version": 7,
+      "version": 8,
       "date": "2027-01-02",
       "specialist_reviewed": false
     },
