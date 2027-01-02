@@ -1948,22 +1948,27 @@
           "kind": "auto",
           "reviewer": "محرك الحزم",
           "scope": "الحزمة كاملة",
-          "result": "0 أخطاء و0 تحذيرات في 363 سؤالاً؛ المستويات 21/48/31 (الهدف 20/50/30)؛ الأنماط 57/11/9/23 (الهدف 50/15/15/20)"
+          "result": "0 أخطاء و0 تحذيرات في 368 سؤالاً؛ المستويات 21/48/31 (الهدف 20/50/30)؛ الأنماط 58/11/9/23 (الهدف 50/15/15/20)"
         }
       ],
       "specialist_reviewed": false,
       "mcq": 173,
-      "essay": 134,
-      "version": 5,
-      "content_id": "b0c2a0caf60e8a27fcfa2fbbef2923bcd5cbec1a7a6507c1a1698545ed6370d6",
-      "date": "2026-12-25",
-      "size": 7143711,
-      "sha256": "0384e8528602ee9b9d6b9b19a780aaa43d8ea06dcdb24c6a1bf29ee25d8d0a36",
-      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_History-v5/G9_History-v5.himma",
+      "essay": 139,
+      "version": 6,
+      "content_id": "fffaead2011cfb8b913b4c755288775e67b5b2bbd26fac1258cacd423f8d8f24",
+      "date": "2027-01-02",
+      "size": 7148267,
+      "sha256": "6a0e01737d1b0fee3ce25155d261fc5464b9b60f7ce310808222ef6010179b5c",
+      "url": "https://github.com/salbalkhi/himma/releases/download/pkg-G9_History-v6/G9_History-v6.himma",
       "truefalse": 56,
       "min_teacher": 46,
-      "changes": "أُضيفت: دول اتحاد المغرب العربي منذ الحرب العالمية الأولى حتى الوقت الحاضر؛ الصفحات 11–122 (كانت 11–96)؛ 363 سؤالاً (كانت 282).",
+      "changes": "368 سؤالاً (كانت 363).",
       "history": [
+        {
+          "version": 6,
+          "date": "2027-01-02",
+          "changes": "368 سؤالاً (كانت 363)."
+        },
         {
           "version": 5,
           "date": "2026-12-25",
